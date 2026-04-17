@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="Координаты" id="7">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Координаты</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КоординатыКонтекстноеМеню" id="8"/>
+			<AutoCommandBar name="КоординатыКоманднаяПанель" id="9"/>
+			<ExtendedTooltip name="КоординатыРасширеннаяПодсказка" id="10"/>
+			<SearchStringAddition name="КоординатыСтрокаПоиска" id="11">
+				<AdditionSource>
+					<Item>Координаты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КоординатыСтрокаПоискаКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="КоординатыСтрокаПоискаРасширеннаяПодсказка" id="13"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КоординатыСостояниеПросмотра" id="14">
+				<AdditionSource>
+					<Item>Координаты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КоординатыСостояниеПросмотраКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="КоординатыСостояниеПросмотраРасширеннаяПодсказка" id="16"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КоординатыУправлениеПоиском" id="17">
+				<AdditionSource>
+					<Item>Координаты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КоординатыУправлениеПоискомКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="КоординатыУправлениеПоискомРасширеннаяПодсказка" id="19"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="КоординатыНомерСтроки" id="20">
+					<DataPath>Объект.Координаты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КоординатыНомерСтрокиКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="КоординатыНомерСтрокиРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<InputField name="КоординатыТочка" id="23">
+					<DataPath>Объект.Координаты.Точка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КоординатыТочкаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="КоординатыТочкаРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="КоординатыШирота" id="26">
+					<DataPath>Объект.Координаты.Широта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КоординатыШиротаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="КоординатыШиротаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="КоординатыДолгота" id="29">
+					<DataPath>Объект.Координаты.Долгота</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КоординатыДолготаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="КоординатыДолготаРасширеннаяПодсказка" id="31"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.UVmarket_Полигоны</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

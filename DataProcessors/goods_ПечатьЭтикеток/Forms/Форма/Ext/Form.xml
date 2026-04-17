@@ -1,0 +1,1109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаИзменитьФорму" id="106">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+				<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="107"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="31">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<Page name="Группа2" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Печать маркировки и ШК</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<InputField name="ЗаказыДляПечати" id="53">
+							<DataPath>Объект.ЗаказыДляПечати</DataPath>
+							<ContextMenu name="ЗаказыДляПечатиКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="ЗаказыДляПечатиРасширеннаяПодсказка" id="55"/>
+						</InputField>
+						<UsualGroup name="ГруппаДопИнформация" id="78">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа доп информация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа доп информация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДопИнформацияРасширеннаяПодсказка" id="79"/>
+							<ChildItems>
+								<LabelField name="ИтогоЗаказов" id="80">
+									<DataPath>ИтогоЗаказов</DataPath>
+									<HorizontalAlign>Left</HorizontalAlign>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Format>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</Format>
+									<ContextMenu name="ИтогоЗаказовКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="ИтогоЗаказовРасширеннаяПодсказка" id="82"/>
+								</LabelField>
+								<LabelField name="ОтработаноЗаказов" id="83">
+									<DataPath>ОтработаноЗаказов</DataPath>
+									<HorizontalAlign>Left</HorizontalAlign>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Format>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</Format>
+									<ContextMenu name="ОтработаноЗаказовКонтекстноеМеню" id="84"/>
+									<ExtendedTooltip name="ОтработаноЗаказовРасширеннаяПодсказка" id="85"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаWB" id="111">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа WB</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа WB</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаWBРасширеннаяПодсказка" id="112"/>
+							<ChildItems>
+								<UsualGroup name="Группа5" id="127">
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="128"/>
+									<ChildItems>
+										<InputField name="ТекущаяПоставка" id="113">
+											<DataPath>ТекущаяПоставка</DataPath>
+											<ContextMenu name="ТекущаяПоставкаКонтекстноеМеню" id="114"/>
+											<ExtendedTooltip name="ТекущаяПоставкаРасширеннаяПодсказка" id="115"/>
+										</InputField>
+										<Button name="СоздатьНовуюПоставку" id="116">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.СоздатьНовуюПоставку</CommandName>
+											<ExtendedTooltip name="СоздатьНовуюПоставкуРасширеннаяПодсказка" id="117"/>
+										</Button>
+										<Button name="ЗапроситьПоставку" id="118">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ЗапроситьПоставку</CommandName>
+											<ExtendedTooltip name="ЗапроситьПоставкуРасширеннаяПодсказка" id="119"/>
+										</Button>
+										<Button name="ЗавершитьПоставку" id="120">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ЗавершитьПоставку</CommandName>
+											<ExtendedTooltip name="ЗавершитьПоставкуРасширеннаяПодсказка" id="121"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа6" id="129">
+									<Group>AlwaysHorizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="130"/>
+									<ChildItems>
+										<Button name="ДобавитьЗаказКПоставке" id="125">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ДобавитьЗаказКПоставке</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Добавить выделенные заказы к поставке</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ДобавитьЗаказКПоставкеРасширеннаяПодсказка" id="126"/>
+										</Button>
+										<Button name="ДобавитьВсеОтработанныеЗаказыКПоставке" id="131">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ДобавитьВсеОтработанныеЗаказыКПоставке</CommandName>
+											<ExtendedTooltip name="ДобавитьВсеОтработанныеЗаказыКПоставкеРасширеннаяПодсказка" id="132"/>
+										</Button>
+										<Button name="ПечатьПоставки" id="139">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ПечатьПоставки</CommandName>
+											<ExtendedTooltip name="ПечатьПоставкиРасширеннаяПодсказка" id="140"/>
+										</Button>
+										<Button name="ОтправитьМаркировку" id="144">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОтправитьМаркировку</CommandName>
+											<ExtendedTooltip name="ОтправитьМаркировкуРасширеннаяПодсказка" id="145"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ЗаказКлиента" id="1">
+							<DataPath>Объект.ЗаказКлиента</DataPath>
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<OpenButton>true</OpenButton>
+							<ContextMenu name="ЗаказКлиентаКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="ЗаказКлиентаРасширеннаяПодсказка" id="3"/>
+							<Events>
+								<Event name="OnChange">ЗаказКлиентаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<Button name="Команда1" id="45">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.Команда1</CommandName>
+							<ExtendedTooltip name="Команда1РасширеннаяПодсказка" id="46"/>
+						</Button>
+						<UsualGroup name="Группа4" id="67">
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="68"/>
+							<ChildItems>
+								<Button name="Печать" id="26">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Печать</CommandName>
+									<ExtendedTooltip name="ПечатьРасширеннаяПодсказка" id="27"/>
+								</Button>
+								<Button name="ПечатьСразу" id="76">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПечатьСразу</CommandName>
+									<ExtendedTooltip name="ПечатьСразуРасширеннаяПодсказка" id="77"/>
+								</Button>
+								<Button name="СортироватьТ" id="74">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СортироватьТ</CommandName>
+									<ExtendedTooltip name="СортироватьТРасширеннаяПодсказка" id="75"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаМаркировка" id="94">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Маркировка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа маркировка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<ExtendedTooltip name="ГруппаМаркировкаРасширеннаяПодсказка" id="95"/>
+							<ChildItems>
+								<Button name="ОтменитьПоследнююПечать" id="92">
+									<Type>UsualButton</Type>
+									<Visible>false</Visible>
+									<CommandName>Form.Command.ОтменитьПоследнююПечать</CommandName>
+									<ExtendedTooltip name="ОтменитьПоследнююПечатьРасширеннаяПодсказка" id="93"/>
+								</Button>
+								<Button name="ЗапроситьМаркировкуЗаказа" id="88">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗапроситьМаркировкуЗаказа</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Запросить для текущей строки</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗапроситьМаркировкуЗаказаРасширеннаяПодсказка" id="89"/>
+								</Button>
+								<Button name="ЗапроситьМаркировкуДляЗаказов" id="102">
+									<Type>UsualButton</Type>
+									<Width>15</Width>
+									<CommandName>Form.Command.ЗапроситьМаркировкуДляЗаказов</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Запросить для всех</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗапроситьМаркировкуДляЗаказовРасширеннаяПодсказка" id="103"/>
+								</Button>
+								<Button name="ОтменитьПоследнююПечатьИЗапроситьМаркировку" id="90">
+									<Type>UsualButton</Type>
+									<Visible>false</Visible>
+									<CommandName>Form.Command.ОтменитьПоследнююПечатьИЗапроситьМаркировку</CommandName>
+									<ExtendedTooltip name="ОтменитьПоследнююПечатьИЗапроситьМаркировкуРасширеннаяПодсказка" id="91"/>
+								</Button>
+								<Button name="Обновить" id="86">
+									<Type>UsualButton</Type>
+									<Width>11</Width>
+									<CommandName>Form.Command.Обновить</CommandName>
+									<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="87"/>
+								</Button>
+								<Button name="ВывестиСписок" id="104">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<Width>16</Width>
+									<CommandName>Form.Item.ТоварыДляПечати.StandardCommand.OutputList</CommandName>
+									<Picture>
+										<xr:Ref>StdPicture.OutputList</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="ВывестиСписокРасширеннаяПодсказка" id="105"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТоварыДляПечати" id="4">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ТоварыДляПечати</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТоварыДляПечатиКонтекстноеМеню" id="5"/>
+							<AutoCommandBar name="ТоварыДляПечатиКоманднаяПанель" id="6">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТоварыДляПечатиРасширеннаяПодсказка" id="7"/>
+							<SearchStringAddition name="ТоварыДляПечатиСтрокаПоиска" id="8">
+								<AdditionSource>
+									<Item>ТоварыДляПечати</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляПечатиСтрокаПоискаКонтекстноеМеню" id="9"/>
+								<ExtendedTooltip name="ТоварыДляПечатиСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТоварыДляПечатиСостояниеПросмотра" id="11">
+								<AdditionSource>
+									<Item>ТоварыДляПечати</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляПечатиСостояниеПросмотраКонтекстноеМеню" id="12"/>
+								<ExtendedTooltip name="ТоварыДляПечатиСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТоварыДляПечатиУправлениеПоиском" id="14">
+								<AdditionSource>
+									<Item>ТоварыДляПечати</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляПечатиУправлениеПоискомКонтекстноеМеню" id="15"/>
+								<ExtendedTooltip name="ТоварыДляПечатиУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">ТоварыДляПечатиПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ТоварыДляПечатиНомерСтроки" id="17">
+									<DataPath>Объект.ТоварыДляПечати.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиНомерСтрокиКонтекстноеМеню" id="18"/>
+									<ExtendedTooltip name="ТоварыДляПечатиНомерСтрокиРасширеннаяПодсказка" id="19"/>
+								</LabelField>
+								<PictureField name="ТоварыДляПечатиТоварЛегкойПромышлености" id="146">
+									<DataPath>Объект.ТоварыДляПечати.ТоварЛегкойПромышлености</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<TitleLocation>None</TitleLocation>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderPicture>
+										<xr:Ref>CommonPicture.UVmarket_МаркируемаяПродукцияШапка</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</HeaderPicture>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.UVmarket_МаркируемаяПродукцияШапка</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<ContextMenu name="ТоварыДляПечатиТоварЛегкойПромышленостиКонтекстноеМеню" id="147"/>
+									<ExtendedTooltip name="ТоварыДляПечатиТоварЛегкойПромышленостиРасширеннаяПодсказка" id="148"/>
+								</PictureField>
+								<CheckBoxField name="ТоварыДляПечатиОтработан" id="71">
+									<DataPath>Объект.ТоварыДляПечати.Отработан</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТоварыДляПечатиОтработанКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="ТоварыДляПечатиОтработанРасширеннаяПодсказка" id="73"/>
+									<Events>
+										<Event name="OnChange">ТоварыДляПечатиОтработанПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<CheckBoxField name="ТоварыДляПечатиВыбор" id="62">
+									<DataPath>Объект.ТоварыДляПечати.Выбор</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТоварыДляПечатиВыборКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="ТоварыДляПечатиВыборРасширеннаяПодсказка" id="64"/>
+									<Events>
+										<Event name="OnChange">ТоварыДляПечатиВыборПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ТоварыДляПечатиЗаказКлиента" id="56">
+									<DataPath>Объект.ТоварыДляПечати.ЗаказКлиента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиЗаказКлиентаКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ТоварыДляПечатиЗаказКлиентаРасширеннаяПодсказка" id="58"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиНоменклатура" id="20">
+									<DataPath>Объект.ТоварыДляПечати.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиНоменклатураКонтекстноеМеню" id="21"/>
+									<ExtendedTooltip name="ТоварыДляПечатиНоменклатураРасширеннаяПодсказка" id="22"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиХарактеристика" id="108">
+									<DataPath>Объект.ТоварыДляПечати.Характеристика</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиХарактеристикаКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ТоварыДляПечатиХарактеристикаРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиКоличество" id="28">
+									<DataPath>Объект.ТоварыДляПечати.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиКоличествоКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ТоварыДляПечатиКоличествоРасширеннаяПодсказка" id="30"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиШтрихКодWB" id="23">
+									<DataPath>Объект.ТоварыДляПечати.ШтрихКод</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиШтрихКодWBКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ТоварыДляПечатиШтрихКодWBРасширеннаяПодсказка" id="25"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиПоставка" id="136">
+									<DataPath>Объект.ТоварыДляПечати.Поставка</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиПоставкаКонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="ТоварыДляПечатиПоставкаРасширеннаяПодсказка" id="138"/>
+								</InputField>
+								<CheckBoxField name="ТоварыДляПечатиМаркировкаПолучена" id="96">
+									<DataPath>Объект.ТоварыДляПечати.МаркировкаПолучена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТоварыДляПечатиМаркировкаПолученаКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ТоварыДляПечатиМаркировкаПолученаРасширеннаяПодсказка" id="98"/>
+								</CheckBoxField>
+								<InputField name="ТоварыДляПечатиКодМаркировки" id="141">
+									<DataPath>Объект.ТоварыДляПечати.КодМаркировки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляПечатиКодМаркировкиКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ТоварыДляПечатиКодМаркировкиРасширеннаяПодсказка" id="143"/>
+								</InputField>
+								<InputField name="ТоварыДляПечатиНомерЗаказаМаркетплейс" id="99">
+									<DataPath>Объект.ТоварыДляПечати.НомерЗаказаМаркетплейс</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>25</Width>
+									<ContextMenu name="ТоварыДляПечатиНомерЗаказаМаркетплейсКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ТоварыДляПечатиНомерЗаказаМаркетплейсРасширеннаяПодсказка" id="101"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Группа3" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="36"/>
+					<ChildItems>
+						<InputField name="ШаблонЭтикетки" id="47">
+							<DataPath>ШаблонЭтикетки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Шаблон этикетки ШК</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ШаблонЭтикеткиКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="ШаблонЭтикеткиРасширеннаяПодсказка" id="49"/>
+						</InputField>
+						<InputField name="ПрограммаPDF" id="37">
+							<DataPath>Объект.ПрограммаPDF</DataPath>
+							<Visible>false</Visible>
+							<ContextMenu name="ПрограммаPDFКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ПрограммаPDFРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<InputField name="РазмерЭтикетки" id="50">
+							<DataPath>РазмерЭтикетки</DataPath>
+							<Visible>false</Visible>
+							<DropListButton>true</DropListButton>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>30/40</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:string">3040</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>40/50</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:string">4050</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="РазмерЭтикеткиКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="РазмерЭтикеткиРасширеннаяПодсказка" id="52"/>
+						</InputField>
+						<InputField name="ШаблонЭтикеткиМаркировки" id="59">
+							<DataPath>ШаблонЭтикеткиМаркировки</DataPath>
+							<ContextMenu name="ШаблонЭтикеткиМаркировкиКонтекстноеМеню" id="60"/>
+							<ExtendedTooltip name="ШаблонЭтикеткиМаркировкиРасширеннаяПодсказка" id="61"/>
+						</InputField>
+						<CheckBoxField name="ЭтоUVmarket" id="122">
+							<DataPath>ЭтоUVmarket</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЭтоUVmarketКонтекстноеМеню" id="123"/>
+							<ExtendedTooltip name="ЭтоUVmarketРасширеннаяПодсказка" id="124"/>
+						</CheckBoxField>
+						<InputField name="МагазинПоставки" id="133">
+							<DataPath>МагазинПоставки</DataPath>
+							<ContextMenu name="МагазинПоставкиКонтекстноеМеню" id="134"/>
+							<ExtendedTooltip name="МагазинПоставкиРасширеннаяПодсказка" id="135"/>
+						</InputField>
+						<Button name="СнятьВсе" id="69">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СнятьВсе</CommandName>
+							<ExtendedTooltip name="СнятьВсеРасширеннаяПодсказка" id="70"/>
+						</Button>
+						<Button name="ПроставитьВсе" id="65">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПроставитьВсе</CommandName>
+							<ExtendedTooltip name="ПроставитьВсеРасширеннаяПодсказка" id="66"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.goods_ПечатьЭтикеток</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Columns>
+				<AdditionalColumns table="Объект.ТоварыДляПечати">
+					<Column name="МаркировкаПолучена" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Маркировка получена</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="НомерЗаказаМаркетплейс" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Номер заказа маркетплейс</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>255</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ТоварЛегкойПромышлености" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Товар легкой промышлености</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ШаблонЭтикетки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шаблон этикетки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeId>215fd8cb-17d5-4b28-827d-27f6e0edc1b7</v8:TypeId>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РазмерЭтикетки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Размер этикетки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ШаблонЭтикеткиМаркировки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шаблон этикетки маркировки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeId>215fd8cb-17d5-4b28-827d-27f6e0edc1b7</v8:TypeId>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="Напр" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напр</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИтогоЗаказов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итого заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтработаноЗаказов" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отработано  заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УникальныйИдентификаторФормы" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уникальный идентификатор формы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НаПечать" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>На печать</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерСтрокиТовараДляПечати" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер строки товара для печати</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТекущаяПоставка" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущая поставка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МагазинПоставки" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин поставки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоUVmarket" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это uvmarket</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтправлятьСтатусСобранПриЗакрытииПоставки" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправлять статус собран при закрытии поставки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВерсияОбмена" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия обмена</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТоварыДляПечатиТоварЛегкойПромышлености</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemGroup">
+						<dcsset:groupType>AndGroup</dcsset:groupType>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляПечати.ТоварЛегкойПромышлености</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляПечати.КодМаркировки</dcsset:left>
+							<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТоварыДляПечатиТоварЛегкойПромышлености</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemGroup">
+						<dcsset:groupType>AndGroup</dcsset:groupType>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляПечати.ТоварЛегкойПромышлености</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляПечати.КодМаркировки</dcsset:left>
+							<dcsset:comparisonType>Filled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#39CC2B</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="Печать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Печать</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="Этик" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этик</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этик</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Этик</Action>
+		</Command>
+		<Command name="Команда1" id="3">
+			<Action>Команда1</Action>
+		</Command>
+		<Command name="СФГ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СФГ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СФГ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СФГ</Action>
+		</Command>
+		<Command name="ПроставитьВсе" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проставить все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проставить все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроставитьВсе</Action>
+		</Command>
+		<Command name="СнятьВсе" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СнятьВсе</Action>
+		</Command>
+		<Command name="СортироватьТ" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать Т</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>0:1c84ac8b-2c25-4db6-8ba4-3b6cd10d8e8e</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СортироватьТ</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ПечатьСразу" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать сразу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать сразу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>Space</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.PrintImmediately</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьСразу</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="Обновить" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>F5</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ЗапроситьМаркировкуЗаказа" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить маркировку заказа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить маркировку заказа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапроситьМаркировкуЗаказа</Action>
+		</Command>
+		<Command name="ОтменитьПоследнююПечатьИЗапроситьМаркировку" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить посл.печать и запросить маркировки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить последнюю печать и запросить маркировки для этих строк</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьПоследнююПечатьИЗапроситьМаркировку</Action>
+		</Command>
+		<Command name="ОтменитьПоследнююПечать" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить посл.печать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОтменитьПоследнююПечать</Action>
+		</Command>
+		<Command name="ЗапроситьМаркировкуДляЗаказов" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить маркировку для заказов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить маркировку для всех заказов, у которых маркировка не загружена</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапроситьМаркировкуДляЗаказов</Action>
+		</Command>
+		<Command name="СоздатьНовуюПоставку" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать поставку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новую поставку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьНовуюПоставку</Action>
+		</Command>
+		<Command name="ЗавершитьПоставку" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Завершить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Завершить поставку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗавершитьПоставку</Action>
+		</Command>
+		<Command name="ЗапроситьПоставку" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить поставку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапроситьПоставку</Action>
+		</Command>
+		<Command name="ДобавитьЗаказКПоставке" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить заказ к поставке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить заказ к поставке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьЗаказКПоставке</Action>
+		</Command>
+		<Command name="ДобавитьВсеОтработанныеЗаказыКПоставке" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить все отработанные заказы к поставке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить все отработанные заказы к поставке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьВсеОтработанныеЗаказыКПоставке</Action>
+		</Command>
+		<Command name="ПечатьПоставки" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать поставки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать поставки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьПоставки</Action>
+		</Command>
+		<Command name="ОтправитьМаркировку" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить маркировку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить маркировку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьМаркировку</Action>
+		</Command>
+	</Commands>
+</Form>

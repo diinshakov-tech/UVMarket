@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<DataProcessor uuid="59a3ed11-b60b-4e80-b8cb-3fec7cb8fa6b">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.UVmarket_Yandex" category="Object">
+				<xr:TypeId>d75e772c-5dc7-4ecd-ace6-7deb68f6f0cd</xr:TypeId>
+				<xr:ValueId>8c2ba8e5-2623-4354-8cd0-2e15e0e0f333</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.UVmarket_Yandex" category="Manager">
+				<xr:TypeId>4b19cc47-28f2-416d-b8ae-2c4a500d29fb</xr:TypeId>
+				<xr:ValueId>9f7f0929-60c7-4958-ba6f-ebcdaa91b11a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>UVmarket_Yandex</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>UVmarket: Yandex</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm>DataProcessor.UVmarket_Yandex.Form.ОсновныеНастройки</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>ОсновныеНастройки</Form>
+			<Form>Удалить_ФормаВыгрузкаОстатковИЦен</Form>
+			<Form>ФормаРеклама</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

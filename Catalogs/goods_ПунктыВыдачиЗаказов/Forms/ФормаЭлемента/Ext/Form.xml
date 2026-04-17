@@ -1,0 +1,705 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="89">
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="90"/>
+			<ChildItems>
+				<CheckBoxField name="Активный" id="7">
+					<DataPath>Объект.Активный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="АктивныйКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="АктивныйРасширеннаяПодсказка" id="9"/>
+				</CheckBoxField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Вид" id="221">
+					<DataPath>Объект.Вид</DataPath>
+					<Width>5</Width>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>МегаМаркет</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">МегаМаркет</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Достависта</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Достависта</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Купер</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Купер</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидКонтекстноеМеню" id="222"/>
+					<ExtendedTooltip name="ВидРасширеннаяПодсказка" id="223"/>
+					<Events>
+						<Event name="OnChange">ВидПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Магазин" id="104">
+					<DataPath>Объект.Магазин</DataPath>
+					<ContextMenu name="МагазинКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="106"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="id" id="10">
+			<DataPath>Объект.id</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="idКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="idРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="name" id="13">
+			<DataPath>Объект.name</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="nameКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="nameРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<UsualGroup name="Группа2" id="91">
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="92"/>
+		</UsualGroup>
+		<InputField name="timezone" id="16">
+			<DataPath>Объект.timezone</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="timezoneКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="timezoneРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="plain" id="19">
+			<DataPath>Объект.plain</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="plainКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="plainРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<UsualGroup name="Группа17" id="232">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа17РасширеннаяПодсказка" id="233"/>
+			<ChildItems>
+				<InputField name="postalCode" id="22">
+					<DataPath>Объект.postalCode</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="postalCodeКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="postalCodeРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="regionId" id="234">
+					<DataPath>Объект.regionId</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="regionIdКонтекстноеМеню" id="235"/>
+					<ExtendedTooltip name="regionIdРасширеннаяПодсказка" id="236"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="98">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="99"/>
+			<ChildItems>
+				<InputField name="lat" id="25">
+					<DataPath>Объект.lat</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="latКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="latРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="lon" id="28">
+					<DataPath>Объект.lon</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="lonКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="lonРасширеннаяПодсказка" id="30"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="metro" id="31">
+			<DataPath>Объект.metro</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="metroКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="metroРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<InputField name="tripDescription" id="34">
+			<DataPath>Объект.tripDescription</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="tripDescriptionКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="tripDescriptionРасширеннаяПодсказка" id="36"/>
+		</InputField>
+		<InputField name="caption" id="37">
+			<DataPath>Объект.caption</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="captionКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="captionРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<InputField name="imageUrl" id="40">
+			<DataPath>Объект.imageUrl</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="imageUrlКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="imageUrlРасширеннаяПодсказка" id="42"/>
+		</InputField>
+		<InputField name="contacts" id="43">
+			<DataPath>Объект.contacts</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="contactsКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="contactsРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<InputField name="address" id="46">
+			<DataPath>Объект.address</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="addressКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="addressРасширеннаяПодсказка" id="48"/>
+		</InputField>
+		<InputField name="schedule" id="49">
+			<DataPath>Объект.schedule</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="scheduleКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="scheduleРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<InputField name="legalInfo_Plain" id="52">
+			<DataPath>Объект.legalInfo_Plain</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="legalInfo_PlainКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="legalInfo_PlainРасширеннаяПодсказка" id="54"/>
+		</InputField>
+		<UsualGroup name="Группа5" id="102">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="103"/>
+			<ChildItems>
+				<InputField name="ВремяНаПодтверждениеЗаказа" id="107">
+					<DataPath>Объект.ВремяНаПодтверждениеЗаказа</DataPath>
+					<ContextMenu name="ВремяНаПодтверждениеЗаказаКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="ВремяНаПодтверждениеЗаказаРасширеннаяПодсказка" id="109"/>
+				</InputField>
+				<InputField name="durationHours" id="55">
+					<DataPath>Объект.durationHours</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="durationHoursКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="durationHoursРасширеннаяПодсказка" id="57"/>
+				</InputField>
+				<InputField name="reservationPeriodDays" id="58">
+					<DataPath>Объект.reservationPeriodDays</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="reservationPeriodDaysКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="reservationPeriodDaysРасширеннаяПодсказка" id="60"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="100">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="101"/>
+			<ChildItems>
+				<CheckBoxField name="Предоплата" id="144">
+					<DataPath>Объект.Предоплата</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПредоплатаКонтекстноеМеню" id="145"/>
+					<ExtendedTooltip name="ПредоплатаРасширеннаяПодсказка" id="146"/>
+				</CheckBoxField>
+				<CheckBoxField name="cash" id="61">
+					<DataPath>Объект.cash</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="cashКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="cashРасширеннаяПодсказка" id="63"/>
+				</CheckBoxField>
+				<CheckBoxField name="bankCards" id="64">
+					<DataPath>Объект.bankCards</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="bankCardsКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="bankCardsРасширеннаяПодсказка" id="66"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа15" id="210">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доставка (интеграция достависта)</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>None</Representation>
+			<ThroughAlign>DontUse</ThroughAlign>
+			<ExtendedTooltip name="Группа15РасширеннаяПодсказка" id="211"/>
+			<ChildItems>
+				<InputField name="ТипТранспорта" id="212">
+					<DataPath>Объект.ТипТранспорта</DataPath>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ТипТранспортаКонтекстноеМеню" id="213"/>
+					<ExtendedTooltip name="ТипТранспортаРасширеннаяПодсказка" id="214"/>
+				</InputField>
+				<UsualGroup name="Группа16" id="227">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа16РасширеннаяПодсказка" id="228"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация1" id="229">
+							<Visible>false</Visible>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Для юр. аккаунта значение пустое в способе оплаты</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Декорация1КонтекстноеМеню" id="230"/>
+							<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="231"/>
+						</LabelDecoration>
+						<InputField name="СпособОплаты" id="215">
+							<DataPath>Объект.СпособОплаты</DataPath>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="СпособОплатыКонтекстноеМеню" id="216"/>
+							<ExtendedTooltip name="СпособОплатыРасширеннаяПодсказка" id="217"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="ВремяДоОтменыДоставки" id="218">
+					<DataPath>Объект.ВремяДоОтменыДоставки</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Минут до отмены доставки</v8:content>
+						</v8:item>
+					</Title>
+					<Width>3</Width>
+					<ContextMenu name="ВремяДоОтменыДоставкиКонтекстноеМеню" id="219"/>
+					<ExtendedTooltip name="ВремяДоОтменыДоставкиРасширеннаяПодсказка" id="220"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа6" id="110">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="111"/>
+			<ChildItems>
+				<Pages name="Группа7" id="112">
+					<PagesRepresentation>TabsOnTop</PagesRepresentation>
+					<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="113"/>
+					<ChildItems>
+						<Page name="Группа8" id="114">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Комплектация и режим работы</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="115"/>
+							<ChildItems>
+								<Table name="КоплектацияИРежимРаботы" id="67">
+									<Representation>List</Representation>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>Объект.КомплектацияИРежимРаботы</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="КоплектацияИРежимРаботыКонтекстноеМеню" id="68"/>
+									<AutoCommandBar name="КоплектацияИРежимРаботыКоманднаяПанель" id="69">
+										<ChildItems>
+											<Button name="КоплектацияИРежимРаботыЗаполнитьСтандартно" id="96">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСтандартно</CommandName>
+												<ExtendedTooltip name="КоплектацияИРежимРаботыЗаполнитьСтандартноРасширеннаяПодсказка" id="97"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="КоплектацияИРежимРаботыРасширеннаяПодсказка" id="70"/>
+									<SearchStringAddition name="КоплектацияИРежимРаботыСтрокаПоиска" id="71">
+										<AdditionSource>
+											<Item>КоплектацияИРежимРаботы</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="КоплектацияИРежимРаботыСтрокаПоискаКонтекстноеМеню" id="72"/>
+										<ExtendedTooltip name="КоплектацияИРежимРаботыСтрокаПоискаРасширеннаяПодсказка" id="73"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="КоплектацияИРежимРаботыСостояниеПросмотра" id="74">
+										<AdditionSource>
+											<Item>КоплектацияИРежимРаботы</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="КоплектацияИРежимРаботыСостояниеПросмотраКонтекстноеМеню" id="75"/>
+										<ExtendedTooltip name="КоплектацияИРежимРаботыСостояниеПросмотраРасширеннаяПодсказка" id="76"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="КоплектацияИРежимРаботыУправлениеПоиском" id="77">
+										<AdditionSource>
+											<Item>КоплектацияИРежимРаботы</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="КоплектацияИРежимРаботыУправлениеПоискомКонтекстноеМеню" id="78"/>
+										<ExtendedTooltip name="КоплектацияИРежимРаботыУправлениеПоискомРасширеннаяПодсказка" id="79"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<LabelField name="КоплектацияИРежимРаботыНомерСтроки" id="80">
+											<DataPath>Объект.КомплектацияИРежимРаботы.LineNumber</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КоплектацияИРежимРаботыНомерСтрокиКонтекстноеМеню" id="81"/>
+											<ExtendedTooltip name="КоплектацияИРежимРаботыНомерСтрокиРасширеннаяПодсказка" id="82"/>
+										</LabelField>
+										<InputField name="КоплектацияИРежимРаботыВидГрафика" id="93">
+											<DataPath>Объект.КомплектацияИРежимРаботы.ВидГрафика</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КоплектацияИРежимРаботыВидГрафикаКонтекстноеМеню" id="94"/>
+											<ExtendedTooltip name="КоплектацияИРежимРаботыВидГрафикаРасширеннаяПодсказка" id="95"/>
+										</InputField>
+										<InputField name="КоплектацияИРежимРаботыДеньНедели" id="83">
+											<DataPath>Объект.КомплектацияИРежимРаботы.ДеньНедели</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КоплектацияИРежимРаботыДеньНеделиКонтекстноеМеню" id="84"/>
+											<ExtendedTooltip name="КоплектацияИРежимРаботыДеньНеделиРасширеннаяПодсказка" id="85"/>
+										</InputField>
+										<InputField name="КоплектацияИРежимРаботыРежимРаботы" id="86">
+											<DataPath>Объект.КомплектацияИРежимРаботы.РежимРаботы</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КоплектацияИРежимРаботыРежимРаботыКонтекстноеМеню" id="87"/>
+											<ExtendedTooltip name="КоплектацияИРежимРаботыРежимРаботыРасширеннаяПодсказка" id="88"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="Группа9" id="116">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Интервалы доставки</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="117"/>
+							<ChildItems>
+								<Table name="ИнтервалыДоставки" id="118">
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>Объект.ИнтервалыДоставки</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ИнтервалыДоставкиКонтекстноеМеню" id="119"/>
+									<AutoCommandBar name="ИнтервалыДоставкиКоманднаяПанель" id="120">
+										<ChildItems>
+											<Button name="ИнтервалыДоставкиЗаполнитьИнтервалыСтандартно" id="140">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьИнтервалыСтандартно</CommandName>
+												<ExtendedTooltip name="ИнтервалыДоставкиЗаполнитьИнтервалыСтандартноРасширеннаяПодсказка" id="141"/>
+											</Button>
+											<Button name="ИнтервалыДоставкиЗаполнитьСтандартПлюсДва" id="142">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСтандартПлюсДва</CommandName>
+												<ExtendedTooltip name="ИнтервалыДоставкиЗаполнитьСтандартПлюсДваРасширеннаяПодсказка" id="143"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ИнтервалыДоставкиРасширеннаяПодсказка" id="121"/>
+									<SearchStringAddition name="ИнтервалыДоставкиСтрокаПоиска" id="122">
+										<AdditionSource>
+											<Item>ИнтервалыДоставки</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ИнтервалыДоставкиСтрокаПоискаКонтекстноеМеню" id="123"/>
+										<ExtendedTooltip name="ИнтервалыДоставкиСтрокаПоискаРасширеннаяПодсказка" id="124"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ИнтервалыДоставкиСостояниеПросмотра" id="125">
+										<AdditionSource>
+											<Item>ИнтервалыДоставки</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ИнтервалыДоставкиСостояниеПросмотраКонтекстноеМеню" id="126"/>
+										<ExtendedTooltip name="ИнтервалыДоставкиСостояниеПросмотраРасширеннаяПодсказка" id="127"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ИнтервалыДоставкиУправлениеПоиском" id="128">
+										<AdditionSource>
+											<Item>ИнтервалыДоставки</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ИнтервалыДоставкиУправлениеПоискомКонтекстноеМеню" id="129"/>
+										<ExtendedTooltip name="ИнтервалыДоставкиУправлениеПоискомРасширеннаяПодсказка" id="130"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<LabelField name="ИнтервалыДоставкиНомерСтроки" id="131">
+											<DataPath>Объект.ИнтервалыДоставки.LineNumber</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ИнтервалыДоставкиНомерСтрокиКонтекстноеМеню" id="132"/>
+											<ExtendedTooltip name="ИнтервалыДоставкиНомерСтрокиРасширеннаяПодсказка" id="133"/>
+										</LabelField>
+										<InputField name="ИнтервалыДоставкиВремяС" id="134">
+											<DataPath>Объект.ИнтервалыДоставки.ВремяС</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ИнтервалыДоставкиВремяСКонтекстноеМеню" id="135"/>
+											<ExtendedTooltip name="ИнтервалыДоставкиВремяСРасширеннаяПодсказка" id="136"/>
+										</InputField>
+										<InputField name="ИнтервалыДоставкиВремяПо" id="137">
+											<DataPath>Объект.ИнтервалыДоставки.ВремяПо</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ИнтервалыДоставкиВремяПоКонтекстноеМеню" id="138"/>
+											<ExtendedTooltip name="ИнтервалыДоставкиВремяПоРасширеннаяПодсказка" id="139"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="Группа10" id="147">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обособленные настройки выгрузки </v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="148"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьОбособленныеНастройки" id="204">
+									<DataPath>Объект.ИспользоватьОбособленныеНастройки</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользоватьОбособленныеНастройкиКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ИспользоватьОбособленныеНастройкиРасширеннаяПодсказка" id="206"/>
+								</CheckBoxField>
+								<UsualGroup name="Группа14" id="202">
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="203"/>
+									<ChildItems>
+										<InputField name="ВидЦен" id="149">
+											<DataPath>Объект.ВидЦен</DataPath>
+											<ContextMenu name="ВидЦенКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="ВидЦенРасширеннаяПодсказка" id="151"/>
+										</InputField>
+										<InputField name="ВидЦенOLD" id="224">
+											<DataPath>Объект.ВидЦенOLD</DataPath>
+											<ContextMenu name="ВидЦенOLDКонтекстноеМеню" id="225"/>
+											<ExtendedTooltip name="ВидЦенOLDРасширеннаяПодсказка" id="226"/>
+										</InputField>
+										<CheckBoxField name="ТолькоСОстатком" id="199">
+											<DataPath>Объект.ТолькоСОстатком</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ТолькоСОстаткомКонтекстноеМеню" id="200"/>
+											<ExtendedTooltip name="ТолькоСОстаткомРасширеннаяПодсказка" id="201"/>
+										</CheckBoxField>
+										<InputField name="ВыгружатьНольЕслиКоличествоМеньше" id="207">
+											<DataPath>Объект.ВыгружатьНольЕслиКоличествоМеньше</DataPath>
+											<ContextMenu name="ВыгружатьНольЕслиКоличествоМеньшеКонтекстноеМеню" id="208"/>
+											<ExtendedTooltip name="ВыгружатьНольЕслиКоличествоМеньшеРасширеннаяПодсказка" id="209"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<Pages name="Группа11" id="152">
+									<PagesRepresentation>TabsOnTop</PagesRepresentation>
+									<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="153"/>
+									<ChildItems>
+										<Page name="Группа12" id="154">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Склады</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="155"/>
+											<ChildItems>
+												<Table name="СкладыОстатков" id="156">
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<DataPath>Объект.СкладыОстатков</DataPath>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="СкладыОстатковКонтекстноеМеню" id="157"/>
+													<AutoCommandBar name="СкладыОстатковКоманднаяПанель" id="158"/>
+													<ExtendedTooltip name="СкладыОстатковРасширеннаяПодсказка" id="159"/>
+													<SearchStringAddition name="СкладыОстатковСтрокаПоиска" id="160">
+														<AdditionSource>
+															<Item>СкладыОстатков</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="СкладыОстатковСтрокаПоискаКонтекстноеМеню" id="161"/>
+														<ExtendedTooltip name="СкладыОстатковСтрокаПоискаРасширеннаяПодсказка" id="162"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="СкладыОстатковСостояниеПросмотра" id="163">
+														<AdditionSource>
+															<Item>СкладыОстатков</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="СкладыОстатковСостояниеПросмотраКонтекстноеМеню" id="164"/>
+														<ExtendedTooltip name="СкладыОстатковСостояниеПросмотраРасширеннаяПодсказка" id="165"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="СкладыОстатковУправлениеПоиском" id="166">
+														<AdditionSource>
+															<Item>СкладыОстатков</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="СкладыОстатковУправлениеПоискомКонтекстноеМеню" id="167"/>
+														<ExtendedTooltip name="СкладыОстатковУправлениеПоискомРасширеннаяПодсказка" id="168"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<LabelField name="СкладыОстатковНомерСтроки" id="169">
+															<DataPath>Объект.СкладыОстатков.LineNumber</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="СкладыОстатковНомерСтрокиКонтекстноеМеню" id="170"/>
+															<ExtendedTooltip name="СкладыОстатковНомерСтрокиРасширеннаяПодсказка" id="171"/>
+														</LabelField>
+														<InputField name="СкладыОстатковСклад" id="172">
+															<DataPath>Объект.СкладыОстатков.Склад</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="СкладыОстатковСкладКонтекстноеМеню" id="173"/>
+															<ExtendedTooltip name="СкладыОстатковСкладРасширеннаяПодсказка" id="174"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</Page>
+										<Page name="Группа13" id="194">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группы номенклатуры</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="195"/>
+											<ChildItems>
+												<Table name="ГруппыНоменклатуры" id="175">
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<DataPath>Объект.ГруппыНоменклатуры</DataPath>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ГруппыНоменклатурыКонтекстноеМеню" id="176"/>
+													<AutoCommandBar name="ГруппыНоменклатурыКоманднаяПанель" id="177"/>
+													<ExtendedTooltip name="ГруппыНоменклатурыРасширеннаяПодсказка" id="178"/>
+													<SearchStringAddition name="ГруппыНоменклатурыСтрокаПоиска" id="179">
+														<AdditionSource>
+															<Item>ГруппыНоменклатуры</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ГруппыНоменклатурыСтрокаПоискаКонтекстноеМеню" id="180"/>
+														<ExtendedTooltip name="ГруппыНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="181"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ГруппыНоменклатурыСостояниеПросмотра" id="182">
+														<AdditionSource>
+															<Item>ГруппыНоменклатуры</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ГруппыНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="183"/>
+														<ExtendedTooltip name="ГруппыНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="184"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ГруппыНоменклатурыУправлениеПоиском" id="185">
+														<AdditionSource>
+															<Item>ГруппыНоменклатуры</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ГруппыНоменклатурыУправлениеПоискомКонтекстноеМеню" id="186"/>
+														<ExtendedTooltip name="ГруппыНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="187"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<LabelField name="ГруппыНоменклатурыНомерСтроки" id="188">
+															<DataPath>Объект.ГруппыНоменклатуры.LineNumber</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ГруппыНоменклатурыНомерСтрокиКонтекстноеМеню" id="189"/>
+															<ExtendedTooltip name="ГруппыНоменклатурыНомерСтрокиРасширеннаяПодсказка" id="190"/>
+														</LabelField>
+														<InputField name="ГруппыНоменклатурыГруппа" id="191">
+															<DataPath>Объект.ГруппыНоменклатуры.Группа</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ГруппыНоменклатурыГруппаКонтекстноеМеню" id="192"/>
+															<ExtendedTooltip name="ГруппыНоменклатурыГруппаРасширеннаяПодсказка" id="193"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</Page>
+									</ChildItems>
+								</Pages>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.goods_ПунктыВыдачиЗаказов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьСтандартно" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить стандартно</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить стандартно</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСтандартно</Action>
+		</Command>
+		<Command name="ЗаполнитьИнтервалыСтандартно" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить интервалы стандартно +1</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить интервалы стандартно</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьИнтервалыСтандартно</Action>
+		</Command>
+		<Command name="ЗаполнитьСтандартПлюсДва" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить стандарт + 2</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить стандарт плюс два</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСтандартПлюсДва</Action>
+		</Command>
+	</Commands>
+</Form>

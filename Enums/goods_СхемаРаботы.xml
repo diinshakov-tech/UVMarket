@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Enum uuid="e1c1c873-e06f-4870-9f84-61044e4e304f">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.goods_СхемаРаботы" category="Ref">
+				<xr:TypeId>930bca35-3c2f-400c-9cbb-59b7fc5763cf</xr:TypeId>
+				<xr:ValueId>ebfcf4fe-0141-4e45-9fdf-17445438ef18</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.goods_СхемаРаботы" category="Manager">
+				<xr:TypeId>403fbd8e-21b9-44b8-9ba3-7c8f31568e72</xr:TypeId>
+				<xr:ValueId>f5749fdd-02f4-41e2-81cc-304e2fd6d058</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.goods_СхемаРаботы" category="List">
+				<xr:TypeId>7aec1d7a-7bfa-4179-9578-0817807e873c</xr:TypeId>
+				<xr:ValueId>740f8bd5-88db-4a38-ba89-fec60a80ce4c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>goods_СхемаРаботы</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Goods схема работы</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="a13a61ef-6ef9-4b1b-bf7c-aada3a06de7e">
+				<Properties>
+					<Name>ВД</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ВИТРИНА + ДОСТАВКА</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1b22d7d8-6947-4823-b69e-a7d9ba3aa58e">
+				<Properties>
+					<Name>ВФ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ВИТРИНА + ФУЛФИЛМЕНТ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3a83703f-fe82-4ae3-83bf-2a3d9be3dea6">
+				<Properties>
+					<Name>ЗИЗ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЗАКАЖИ И ЗАБЕРИ (Самовывоз)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a8104005-4927-4f6b-926b-7a5085cb6ac5">
+				<Properties>
+					<Name>ВДСП</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ВИТРИНА + ДОСТАВКА СИЛАМИ ПРОДАВЦА</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7ab169cb-2cbe-4296-98e2-c8a54fdeef9a">
+				<Properties>
+					<Name>ЭД</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Экспресс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bb26f703-257b-4b87-9523-e40779da0da1">
+				<Properties>
+					<Name>ДКМ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка курьером маркетплейса</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="34b4ce5a-d5f4-4553-9de9-72d88e0c3e14">
+				<Properties>
+					<Name>rDBS</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>rDBS</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

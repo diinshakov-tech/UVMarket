@@ -1,0 +1,2010 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа4" id="64">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="65"/>
+			<ChildItems>
+				<Page name="Группа6" id="68">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рабочие места</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="69"/>
+					<ChildItems>
+						<UsualGroup name="Группа2" id="35">
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="36"/>
+							<ChildItems>
+								<Button name="ПрисвоитьСтатусИШК" id="62">
+									<Type>UsualButton</Type>
+									<Visible>false</Visible>
+									<CommandName>Form.Command.ПрисвоитьСтатусИШК</CommandName>
+									<ExtendedTooltip name="ПрисвоитьСтатусИШКРасширеннаяПодсказка" id="63"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа9" id="97">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отборы</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="98"/>
+							<ChildItems>
+								<InputField name="ПериодЗаказов" id="112">
+									<DataPath>ПериодЗаказов</DataPath>
+									<ContextMenu name="ПериодЗаказовКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ПериодЗаказовРасширеннаяПодсказка" id="114"/>
+									<Events>
+										<Event name="OnChange">ПериодЗаказовПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтборНомерЗаказа" id="99">
+									<DataPath>ОтборНомерЗаказа</DataPath>
+									<ContextMenu name="ОтборНомерЗаказаКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ОтборНомерЗаказаРасширеннаяПодсказка" id="101"/>
+									<Events>
+										<Event name="OnChange">ОтборНомерЗаказаПриИзменении</Event>
+										<Event name="EditTextChange">ОтборНомерЗаказаИзменениеТекстаРедактирования</Event>
+									</Events>
+								</InputField>
+								<InputField name="ВнутреннийНомер" id="368">
+									<DataPath>ВнутреннийНомер</DataPath>
+									<ContextMenu name="ВнутреннийНомерКонтекстноеМеню" id="369"/>
+									<ExtendedTooltip name="ВнутреннийНомерРасширеннаяПодсказка" id="370"/>
+									<Events>
+										<Event name="OnChange">ВнутреннийНомерПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтборСтатусы" id="102">
+									<DataPath>ОтборСтатусы</DataPath>
+									<ContextMenu name="ОтборСтатусыКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="ОтборСтатусыРасширеннаяПодсказка" id="104"/>
+									<Events>
+										<Event name="OnChange">ОтборСтатусыПриИзменении</Event>
+									</Events>
+								</InputField>
+								<Button name="Поиск" id="105">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Поиск</CommandName>
+									<ExtendedTooltip name="ПоискРасширеннаяПодсказка" id="106"/>
+								</Button>
+								<Button name="СброситьПоиск" id="107">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СброситьПоиск</CommandName>
+									<ExtendedTooltip name="СброситьПоискРасширеннаяПодсказка" id="108"/>
+								</Button>
+								<Button name="ТаблицаЗаказовОбновить" id="33">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Command.Обновить</CommandName>
+									<Picture>
+										<xr:Ref>StdPicture.Refresh</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="ТаблицаЗаказовОбновитьРасширеннаяПодсказка" id="34"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Pages name="Группа10" id="115">
+							<PagesRepresentation>TabsOnTop</PagesRepresentation>
+							<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="116"/>
+							<Events>
+								<Event name="OnCurrentPageChange">Группа10ПриСменеСтраницы</Event>
+							</Events>
+							<ChildItems>
+								<Page name="ГруппаОсновная" id="117">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Все</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа основная</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаОсновнаяРасширеннаяПодсказка" id="118"/>
+									<ChildItems>
+										<UsualGroup name="Группа11" id="364">
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="365"/>
+											<ChildItems>
+												<Button name="ПечатьЭтикетки1" id="360">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.ПечатьЭтикетки</CommandName>
+													<Font bold="true" kind="AutoFont"/>
+													<ExtendedTooltip name="ПечатьЭтикетки1РасширеннаяПодсказка" id="361"/>
+												</Button>
+												<Button name="ВыдатьЗаказ1" id="362">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.ВыдатьЗаказ</CommandName>
+													<Font bold="true" kind="AutoFont"/>
+													<ExtendedTooltip name="ВыдатьЗаказ1РасширеннаяПодсказка" id="363"/>
+												</Button>
+												<Button name="КурьерВЗале" id="366">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.КурьерВЗале</CommandName>
+													<Font bold="true" kind="AutoFont"/>
+													<ExtendedTooltip name="КурьерВЗалеРасширеннаяПодсказка" id="367"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<Table name="ТаблицаЗаказов" id="4">
+											<Representation>List</Representation>
+											<ReadOnly>true</ReadOnly>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказовКонтекстноеМеню" id="5"/>
+											<AutoCommandBar name="ТаблицаЗаказовКоманднаяПанель" id="6">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказовРасширеннаяПодсказка" id="7"/>
+											<SearchStringAddition name="ТаблицаЗаказовСтрокаПоиска" id="8">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказовСтрокаПоискаКонтекстноеМеню" id="9"/>
+												<ExtendedTooltip name="ТаблицаЗаказовСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказовСостояниеПросмотра" id="11">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказовСостояниеПросмотраКонтекстноеМеню" id="12"/>
+												<ExtendedTooltip name="ТаблицаЗаказовСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказовУправлениеПоиском" id="14">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказовУправлениеПоискомКонтекстноеМеню" id="15"/>
+												<ExtendedTooltip name="ТаблицаЗаказовУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказовНомерПП" id="43">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>5</Width>
+													<ContextMenu name="ТаблицаЗаказовНомерППКонтекстноеМеню" id="44"/>
+													<ExtendedTooltip name="ТаблицаЗаказовНомерППРасширеннаяПодсказка" id="45"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовЗаказ" id="17">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовЗаказКонтекстноеМеню" id="18"/>
+													<ExtendedTooltip name="ТаблицаЗаказовЗаказРасширеннаяПодсказка" id="19"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовНоменклатура" id="40">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовНоменклатураКонтекстноеМеню" id="41"/>
+													<ExtendedTooltip name="ТаблицаЗаказовНоменклатураРасширеннаяПодсказка" id="42"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовСтатус" id="26">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовСтатусКонтекстноеМеню" id="27"/>
+													<ExtendedTooltip name="ТаблицаЗаказовСтатусРасширеннаяПодсказка" id="28"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовВнешнийНомер" id="73">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовВнешнийНомерКонтекстноеМеню" id="74"/>
+													<ExtendedTooltip name="ТаблицаЗаказовВнешнийНомерРасширеннаяПодсказка" id="75"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовШтрихкод" id="20">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовШтрихкодКонтекстноеМеню" id="21"/>
+													<ExtendedTooltip name="ТаблицаЗаказовШтрихкодРасширеннаяПодсказка" id="22"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовНомерВнутренний" id="371">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовНомерВнутреннийКонтекстноеМеню" id="372"/>
+													<ExtendedTooltip name="ТаблицаЗаказовНомерВнутреннийРасширеннаяПодсказка" id="373"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовЯчейка" id="23">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовЯчейкаКонтекстноеМеню" id="24"/>
+													<ExtendedTooltip name="ТаблицаЗаказовЯчейкаРасширеннаяПодсказка" id="25"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказовПартнер" id="94">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказовПартнерКонтекстноеМеню" id="95"/>
+													<ExtendedTooltip name="ТаблицаЗаказовПартнерРасширеннаяПодсказка" id="96"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаНовые" id="119">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Новые</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа новые</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаНовыеРасширеннаяПодсказка" id="120"/>
+									<ChildItems>
+										<Button name="ПечатьЭтикетки" id="48">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ПечатьЭтикетки</CommandName>
+											<Font ref="style:NormalTextFont" height="18" bold="true" kind="StyleItem"/>
+											<ExtendedTooltip name="ПечатьЭтикеткиРасширеннаяПодсказка" id="49"/>
+										</Button>
+										<Table name="ТаблицаЗаказов1" id="127">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов1КонтекстноеМеню" id="128"/>
+											<AutoCommandBar name="ТаблицаЗаказов1КоманднаяПанель" id="129">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов1РасширеннаяПодсказка" id="130"/>
+											<SearchStringAddition name="ТаблицаЗаказов1СтрокаПоиска" id="131">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов1</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов1СтрокаПоискаКонтекстноеМеню" id="132"/>
+												<ExtendedTooltip name="ТаблицаЗаказов1СтрокаПоискаРасширеннаяПодсказка" id="133"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов1СостояниеПросмотра" id="134">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов1</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов1СостояниеПросмотраКонтекстноеМеню" id="135"/>
+												<ExtendedTooltip name="ТаблицаЗаказов1СостояниеПросмотраРасширеннаяПодсказка" id="136"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов1УправлениеПоиском" id="137">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов1</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов1УправлениеПоискомКонтекстноеМеню" id="138"/>
+												<ExtendedTooltip name="ТаблицаЗаказов1УправлениеПоискомРасширеннаяПодсказка" id="139"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов1НомерПП" id="152">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1НомерППКонтекстноеМеню" id="153"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1НомерППРасширеннаяПодсказка" id="154"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Заказ" id="140">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1ЗаказКонтекстноеМеню" id="141"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1ЗаказРасширеннаяПодсказка" id="142"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Штрихкод" id="143">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1ШтрихкодКонтекстноеМеню" id="144"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1ШтрихкодРасширеннаяПодсказка" id="145"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Ячейка" id="146">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1ЯчейкаКонтекстноеМеню" id="147"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1ЯчейкаРасширеннаяПодсказка" id="148"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Статус" id="149">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1СтатусКонтекстноеМеню" id="150"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1СтатусРасширеннаяПодсказка" id="151"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Номенклатура" id="155">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1НоменклатураКонтекстноеМеню" id="156"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1НоменклатураРасширеннаяПодсказка" id="157"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1ВнешнийНомер" id="158">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1ВнешнийНомерКонтекстноеМеню" id="159"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1ВнешнийНомерРасширеннаяПодсказка" id="160"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1НомерВнутренний" id="374">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1НомерВнутреннийКонтекстноеМеню" id="375"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1НомерВнутреннийРасширеннаяПодсказка" id="376"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов1Партнер" id="161">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов1ПартнерКонтекстноеМеню" id="162"/>
+													<ExtendedTooltip name="ТаблицаЗаказов1ПартнерРасширеннаяПодсказка" id="163"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаНаСборке" id="278">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>На сборке</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа на сборке</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаНаСборкеРасширеннаяПодсказка" id="279"/>
+									<ChildItems>
+										<Table name="ТаблицаЗаказов5" id="280">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов5КонтекстноеМеню" id="281"/>
+											<AutoCommandBar name="ТаблицаЗаказов5КоманднаяПанель" id="282">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов5РасширеннаяПодсказка" id="283"/>
+											<SearchStringAddition name="ТаблицаЗаказов5СтрокаПоиска" id="284">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов5</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов5СтрокаПоискаКонтекстноеМеню" id="285"/>
+												<ExtendedTooltip name="ТаблицаЗаказов5СтрокаПоискаРасширеннаяПодсказка" id="286"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов5СостояниеПросмотра" id="287">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов5</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов5СостояниеПросмотраКонтекстноеМеню" id="288"/>
+												<ExtendedTooltip name="ТаблицаЗаказов5СостояниеПросмотраРасширеннаяПодсказка" id="289"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов5УправлениеПоиском" id="290">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов5</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов5УправлениеПоискомКонтекстноеМеню" id="291"/>
+												<ExtendedTooltip name="ТаблицаЗаказов5УправлениеПоискомРасширеннаяПодсказка" id="292"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов5НомерПП" id="305">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5НомерППКонтекстноеМеню" id="306"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5НомерППРасширеннаяПодсказка" id="307"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Заказ" id="293">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5ЗаказКонтекстноеМеню" id="294"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5ЗаказРасширеннаяПодсказка" id="295"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Штрихкод" id="296">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5ШтрихкодКонтекстноеМеню" id="297"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5ШтрихкодРасширеннаяПодсказка" id="298"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Ячейка" id="299">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5ЯчейкаКонтекстноеМеню" id="300"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5ЯчейкаРасширеннаяПодсказка" id="301"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Статус" id="302">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5СтатусКонтекстноеМеню" id="303"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5СтатусРасширеннаяПодсказка" id="304"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Номенклатура" id="308">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5НоменклатураКонтекстноеМеню" id="309"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5НоменклатураРасширеннаяПодсказка" id="310"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5ВнешнийНомер" id="311">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5ВнешнийНомерКонтекстноеМеню" id="312"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5ВнешнийНомерРасширеннаяПодсказка" id="313"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5НомерВнутренний" id="377">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5НомерВнутреннийКонтекстноеМеню" id="378"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5НомерВнутреннийРасширеннаяПодсказка" id="379"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов5Партнер" id="314">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов5ПартнерКонтекстноеМеню" id="315"/>
+													<ExtendedTooltip name="ТаблицаЗаказов5ПартнерРасширеннаяПодсказка" id="316"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаГотовые" id="121">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Готовые (к выдаче)</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа готовые</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаГотовыеРасширеннаяПодсказка" id="122"/>
+									<ChildItems>
+										<Button name="ВыдатьЗаказ" id="60">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ВыдатьЗаказ</CommandName>
+											<Font ref="style:NormalTextFont" height="18" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+											<ExtendedTooltip name="ВыдатьЗаказРасширеннаяПодсказка" id="61"/>
+										</Button>
+										<Table name="ТаблицаЗаказов2" id="164">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов2КонтекстноеМеню" id="165"/>
+											<AutoCommandBar name="ТаблицаЗаказов2КоманднаяПанель" id="166">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов2РасширеннаяПодсказка" id="167"/>
+											<SearchStringAddition name="ТаблицаЗаказов2СтрокаПоиска" id="168">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов2</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов2СтрокаПоискаКонтекстноеМеню" id="169"/>
+												<ExtendedTooltip name="ТаблицаЗаказов2СтрокаПоискаРасширеннаяПодсказка" id="170"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов2СостояниеПросмотра" id="171">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов2</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов2СостояниеПросмотраКонтекстноеМеню" id="172"/>
+												<ExtendedTooltip name="ТаблицаЗаказов2СостояниеПросмотраРасширеннаяПодсказка" id="173"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов2УправлениеПоиском" id="174">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов2</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов2УправлениеПоискомКонтекстноеМеню" id="175"/>
+												<ExtendedTooltip name="ТаблицаЗаказов2УправлениеПоискомРасширеннаяПодсказка" id="176"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов2НомерПП" id="189">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2НомерППКонтекстноеМеню" id="190"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2НомерППРасширеннаяПодсказка" id="191"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Заказ" id="177">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2ЗаказКонтекстноеМеню" id="178"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2ЗаказРасширеннаяПодсказка" id="179"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Штрихкод" id="180">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2ШтрихкодКонтекстноеМеню" id="181"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2ШтрихкодРасширеннаяПодсказка" id="182"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Ячейка" id="183">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2ЯчейкаКонтекстноеМеню" id="184"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2ЯчейкаРасширеннаяПодсказка" id="185"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Статус" id="186">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2СтатусКонтекстноеМеню" id="187"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2СтатусРасширеннаяПодсказка" id="188"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Номенклатура" id="192">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2НоменклатураКонтекстноеМеню" id="193"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2НоменклатураРасширеннаяПодсказка" id="194"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2ВнешнийНомер" id="195">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2ВнешнийНомерКонтекстноеМеню" id="196"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2ВнешнийНомерРасширеннаяПодсказка" id="197"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2НомерВнутренний" id="380">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2НомерВнутреннийКонтекстноеМеню" id="381"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2НомерВнутреннийРасширеннаяПодсказка" id="382"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов2Партнер" id="198">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов2ПартнерКонтекстноеМеню" id="199"/>
+													<ExtendedTooltip name="ТаблицаЗаказов2ПартнерРасширеннаяПодсказка" id="200"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаВыдано" id="123">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выдано</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа выдано</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаВыданоРасширеннаяПодсказка" id="124"/>
+									<ChildItems>
+										<Button name="ЗабратьУКурьера" id="317">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ЗабратьУКурьера</CommandName>
+											<Font ref="style:NormalTextFont" height="18" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+											<ExtendedTooltip name="ЗабратьУКурьераРасширеннаяПодсказка" id="318"/>
+										</Button>
+										<Table name="ТаблицаЗаказов3" id="201">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов3КонтекстноеМеню" id="202"/>
+											<AutoCommandBar name="ТаблицаЗаказов3КоманднаяПанель" id="203">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов3РасширеннаяПодсказка" id="204"/>
+											<SearchStringAddition name="ТаблицаЗаказов3СтрокаПоиска" id="205">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов3</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов3СтрокаПоискаКонтекстноеМеню" id="206"/>
+												<ExtendedTooltip name="ТаблицаЗаказов3СтрокаПоискаРасширеннаяПодсказка" id="207"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов3СостояниеПросмотра" id="208">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов3</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов3СостояниеПросмотраКонтекстноеМеню" id="209"/>
+												<ExtendedTooltip name="ТаблицаЗаказов3СостояниеПросмотраРасширеннаяПодсказка" id="210"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов3УправлениеПоиском" id="211">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов3</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов3УправлениеПоискомКонтекстноеМеню" id="212"/>
+												<ExtendedTooltip name="ТаблицаЗаказов3УправлениеПоискомРасширеннаяПодсказка" id="213"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов3НомерПП" id="226">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3НомерППКонтекстноеМеню" id="227"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3НомерППРасширеннаяПодсказка" id="228"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Заказ" id="214">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ЗаказКонтекстноеМеню" id="215"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ЗаказРасширеннаяПодсказка" id="216"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Штрихкод" id="217">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ШтрихкодКонтекстноеМеню" id="218"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ШтрихкодРасширеннаяПодсказка" id="219"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Ячейка" id="220">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ЯчейкаКонтекстноеМеню" id="221"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ЯчейкаРасширеннаяПодсказка" id="222"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Статус" id="223">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3СтатусКонтекстноеМеню" id="224"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3СтатусРасширеннаяПодсказка" id="225"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Номенклатура" id="229">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3НоменклатураКонтекстноеМеню" id="230"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3НоменклатураРасширеннаяПодсказка" id="231"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3ВнешнийНомер" id="232">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ВнешнийНомерКонтекстноеМеню" id="233"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ВнешнийНомерРасширеннаяПодсказка" id="234"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3НомерВнутренний" id="383">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3НомерВнутреннийКонтекстноеМеню" id="384"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3НомерВнутреннийРасширеннаяПодсказка" id="385"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3Партнер" id="235">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ПартнерКонтекстноеМеню" id="236"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ПартнерРасширеннаяПодсказка" id="237"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов3ВремяВыдачи" id="392">
+													<DataPath>ТаблицаЗаказов.ВремяВыдачи</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов3ВремяВыдачиКонтекстноеМеню" id="393"/>
+													<ExtendedTooltip name="ТаблицаЗаказов3ВремяВыдачиРасширеннаяПодсказка" id="394"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаОтмена" id="319">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отмена</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отмена</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаОтменаРасширеннаяПодсказка" id="320"/>
+									<ChildItems>
+										<Table name="ТаблицаЗаказов6" id="321">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов6КонтекстноеМеню" id="322"/>
+											<AutoCommandBar name="ТаблицаЗаказов6КоманднаяПанель" id="323">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов6РасширеннаяПодсказка" id="324"/>
+											<SearchStringAddition name="ТаблицаЗаказов6СтрокаПоиска" id="325">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов6</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов6СтрокаПоискаКонтекстноеМеню" id="326"/>
+												<ExtendedTooltip name="ТаблицаЗаказов6СтрокаПоискаРасширеннаяПодсказка" id="327"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов6СостояниеПросмотра" id="328">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов6</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов6СостояниеПросмотраКонтекстноеМеню" id="329"/>
+												<ExtendedTooltip name="ТаблицаЗаказов6СостояниеПросмотраРасширеннаяПодсказка" id="330"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов6УправлениеПоиском" id="331">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов6</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов6УправлениеПоискомКонтекстноеМеню" id="332"/>
+												<ExtendedTooltip name="ТаблицаЗаказов6УправлениеПоискомРасширеннаяПодсказка" id="333"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов6НомерПП" id="346">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6НомерППКонтекстноеМеню" id="347"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6НомерППРасширеннаяПодсказка" id="348"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Заказ" id="334">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6ЗаказКонтекстноеМеню" id="335"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6ЗаказРасширеннаяПодсказка" id="336"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Штрихкод" id="337">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6ШтрихкодКонтекстноеМеню" id="338"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6ШтрихкодРасширеннаяПодсказка" id="339"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Ячейка" id="340">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6ЯчейкаКонтекстноеМеню" id="341"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6ЯчейкаРасширеннаяПодсказка" id="342"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Статус" id="343">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6СтатусКонтекстноеМеню" id="344"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6СтатусРасширеннаяПодсказка" id="345"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Номенклатура" id="349">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6НоменклатураКонтекстноеМеню" id="350"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6НоменклатураРасширеннаяПодсказка" id="351"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6ВнешнийНомер" id="352">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6ВнешнийНомерКонтекстноеМеню" id="353"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6ВнешнийНомерРасширеннаяПодсказка" id="354"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6НомерВнутренний" id="386">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6НомерВнутреннийКонтекстноеМеню" id="387"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6НомерВнутреннийРасширеннаяПодсказка" id="388"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов6Партнер" id="355">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов6ПартнерКонтекстноеМеню" id="356"/>
+													<ExtendedTooltip name="ТаблицаЗаказов6ПартнерРасширеннаяПодсказка" id="357"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаРазобрать" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Разобрать</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа разобрать</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаРазобратьРасширеннаяПодсказка" id="126"/>
+									<ChildItems>
+										<Button name="Разобрать" id="358">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.Разобрать</CommandName>
+											<Font ref="style:NormalTextFont" height="18" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+											<ExtendedTooltip name="РазобратьРасширеннаяПодсказка" id="359"/>
+										</Button>
+										<Table name="ТаблицаЗаказов4" id="238">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаЗаказов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаЗаказов4КонтекстноеМеню" id="239"/>
+											<AutoCommandBar name="ТаблицаЗаказов4КоманднаяПанель" id="240">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТаблицаЗаказов4РасширеннаяПодсказка" id="241"/>
+											<SearchStringAddition name="ТаблицаЗаказов4СтрокаПоиска" id="242">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов4</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов4СтрокаПоискаКонтекстноеМеню" id="243"/>
+												<ExtendedTooltip name="ТаблицаЗаказов4СтрокаПоискаРасширеннаяПодсказка" id="244"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаЗаказов4СостояниеПросмотра" id="245">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов4</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов4СостояниеПросмотраКонтекстноеМеню" id="246"/>
+												<ExtendedTooltip name="ТаблицаЗаказов4СостояниеПросмотраРасширеннаяПодсказка" id="247"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаЗаказов4УправлениеПоиском" id="248">
+												<AdditionSource>
+													<Item>ТаблицаЗаказов4</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаЗаказов4УправлениеПоискомКонтекстноеМеню" id="249"/>
+												<ExtendedTooltip name="ТаблицаЗаказов4УправлениеПоискомРасширеннаяПодсказка" id="250"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаЗаказов4НомерПП" id="263">
+													<DataPath>ТаблицаЗаказов.НомерПП</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4НомерППКонтекстноеМеню" id="264"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4НомерППРасширеннаяПодсказка" id="265"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Заказ" id="251">
+													<DataPath>ТаблицаЗаказов.Заказ</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4ЗаказКонтекстноеМеню" id="252"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4ЗаказРасширеннаяПодсказка" id="253"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Штрихкод" id="254">
+													<DataPath>ТаблицаЗаказов.Штрихкод</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4ШтрихкодКонтекстноеМеню" id="255"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4ШтрихкодРасширеннаяПодсказка" id="256"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Ячейка" id="257">
+													<DataPath>ТаблицаЗаказов.Ячейка</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4ЯчейкаКонтекстноеМеню" id="258"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4ЯчейкаРасширеннаяПодсказка" id="259"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Статус" id="260">
+													<DataPath>ТаблицаЗаказов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4СтатусКонтекстноеМеню" id="261"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4СтатусРасширеннаяПодсказка" id="262"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Номенклатура" id="266">
+													<DataPath>ТаблицаЗаказов.Номенклатура</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4НоменклатураКонтекстноеМеню" id="267"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4НоменклатураРасширеннаяПодсказка" id="268"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4ВнешнийНомер" id="269">
+													<DataPath>ТаблицаЗаказов.ВнешнийНомер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4ВнешнийНомерКонтекстноеМеню" id="270"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4ВнешнийНомерРасширеннаяПодсказка" id="271"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4НомерВнутренний" id="389">
+													<DataPath>ТаблицаЗаказов.НомерВнутренний</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4НомерВнутреннийКонтекстноеМеню" id="390"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4НомерВнутреннийРасширеннаяПодсказка" id="391"/>
+												</InputField>
+												<InputField name="ТаблицаЗаказов4Партнер" id="272">
+													<DataPath>ТаблицаЗаказов.Партнер</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаЗаказов4ПартнерКонтекстноеМеню" id="273"/>
+													<ExtendedTooltip name="ТаблицаЗаказов4ПартнерРасширеннаяПодсказка" id="274"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+				<Page name="Группа8" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<InputField name="ШКСкан" id="83">
+							<DataPath>ШКСкан</DataPath>
+							<ContextMenu name="ШКСканКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="ШКСканРасширеннаяПодсказка" id="85"/>
+						</InputField>
+						<CheckBoxField name="ОтправлятьИнформациюВСММ" id="89">
+							<DataPath>ОтправлятьИнформациюВСММ</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтправлятьИнформациюВСММКонтекстноеМеню" id="90"/>
+							<ExtendedTooltip name="ОтправлятьИнформациюВСММРасширеннаяПодсказка" id="91"/>
+						</CheckBoxField>
+						<InputField name="ДатаПоследнегоЗаказа" id="109">
+							<DataPath>ДатаПоследнегоЗаказа</DataPath>
+							<ContextMenu name="ДатаПоследнегоЗаказаКонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="ДатаПоследнегоЗаказаРасширеннаяПодсказка" id="111"/>
+						</InputField>
+						<CheckBoxField name="СразуНаПринтер" id="275">
+							<DataPath>СразуНаПринтер</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СразуНаПринтерКонтекстноеМеню" id="276"/>
+							<ExtendedTooltip name="СразуНаПринтерРасширеннаяПодсказка" id="277"/>
+						</CheckBoxField>
+						<UsualGroup name="Группа7" id="79">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="80"/>
+							<ChildItems>
+								<InputField name="ЗаказДляПрисвоенияЯчейки" id="70">
+									<DataPath>ЗаказДляПрисвоенияЯчейки</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ЗаказДляПрисвоенияЯчейкиКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ЗаказДляПрисвоенияЯчейкиРасширеннаяПодсказка" id="72"/>
+								</InputField>
+								<InputField name="ЯчейкаПрисвоения" id="76">
+									<DataPath>ЯчейкаПрисвоения</DataPath>
+									<Width>1</Width>
+									<ContextMenu name="ЯчейкаПрисвоенияКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="ЯчейкаПрисвоенияРасширеннаяПодсказка" id="78"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="СкомплектованоСММ" id="92">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СкомплектованоСММ</CommandName>
+							<ExtendedTooltip name="СкомплектованоСММРасширеннаяПодсказка" id="93"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа5" id="66">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курьер</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="67"/>
+					<ChildItems>
+						<UsualGroup name="Группа3" id="55">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="56"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация1" id="86">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Font height="18" bold="true" kind="AutoFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Введите номер заказа, если заказ найден, то его можно будет получить:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="88"/>
+								</LabelDecoration>
+								<InputField name="СтатусПоиска" id="50">
+									<DataPath>СтатусПоиска</DataPath>
+									<Visible>false</Visible>
+									<ReadOnly>true</ReadOnly>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="СтатусПоискаКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="СтатусПоискаРасширеннаяПодсказка" id="52"/>
+								</InputField>
+								<InputField name="ВыдачаЗаказа" id="57">
+									<DataPath>ВыдачаЗаказа</DataPath>
+									<Visible>false</Visible>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ВыдачаЗаказаКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ВыдачаЗаказаРасширеннаяПодсказка" id="59"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа1" id="29">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="30"/>
+							<ChildItems>
+								<InputField name="ПоискЗаказа" id="1">
+									<DataPath>ПоискЗаказа</DataPath>
+									<Font height="11" kind="AutoFont"/>
+									<ContextMenu name="ПоискЗаказаКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="ПоискЗаказаРасширеннаяПодсказка" id="3"/>
+									<Events>
+										<Event name="OnChange">ПоискЗаказаПриИзменении</Event>
+										<Event name="TextEditEnd">ПоискЗаказаОкончаниеВводаТекста</Event>
+									</Events>
+								</InputField>
+								<Button name="НайтиЗаказ" id="46">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.НайтиЗаказ</CommandName>
+									<Font height="10" kind="AutoFont"/>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОК</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="НайтиЗаказРасширеннаяПодсказка" id="47"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="ПолучитьЗаказ" id="53">
+							<Type>UsualButton</Type>
+							<Enabled>false</Enabled>
+							<CommandName>Form.Command.ПолучитьЗаказ</CommandName>
+							<Font ref="style:NormalTextFont" height="48" kind="StyleItem"/>
+							<ExtendedTooltip name="ПолучитьЗаказРасширеннаяПодсказка" id="54"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_ЗаказыИВыдача</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПоискЗаказа" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск заказа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаЗаказов" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Заказ" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Штрихкод" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкод</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ячейка" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бак (Ячейка)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.goods_Ячейки</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Статус" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.goods_СтатусыЗаказовВРаботе</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерПП" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВнешнийНомер" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Внешний номер</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Партнер" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Партнер</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeId>1f0edbce-ff9c-4487-ae75-dbcba7b92b83</v8:TypeId>
+					</Type>
+				</Column>
+				<Column name="КурьерВЗале" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курьер в зале</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерВнутренний" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер (ВН)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВремяВыдачи" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время выдачи</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПоддерживаемыеТипыПодключаемогоОборудования" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поддерживаемые типы подключаемого оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьПодключаемоеОборудование" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать подключаемое оборудование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусПоиска" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус поиска</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыдачаЗаказа" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдача заказа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаказДляПрисвоенияЯчейки" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказ для присвоения ячейки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЯчейкаПрисвоения" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ячейка присвоения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Ячейки</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ШКСкан" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ШКСкан</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтправлятьИнформациюВСММ" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправлять информацию ВСММ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ОтборНомерЗаказа" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер заказа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборСтатусы" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.goods_СтатусыЗаказовВРаботе</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПоследнегоЗаказа" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата последнего заказа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодЗаказов" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущаяСтр" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущая стр</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СразуНаПринтер" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сразу на принтер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>СразуНаПринтер</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПоследнийНовыйЗаказ" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последний новый заказ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоследнийВыборкаНовый" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последний выборка новый</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВнутреннийНомер" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Внутренний номер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущийПользовательС" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущий пользователь С</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.Выдан</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#C0C0C0</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.Новый</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#99CC00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.КВыдаче</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FFCC99</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.НаСборке</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FFFF00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.НаПолке</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#33CCCC</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.Статус</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.goods_СтатусыЗаказовВРаботе.Отменен</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#CC4D4D</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовШтрихкод</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовЯчейка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовВнешнийНомер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовПартнер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТаблицаЗаказовНомерВнутренний</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТаблицаЗаказов.КурьерВЗале</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FF00FF</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="НайтиЗаказ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти заказ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти заказ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НайтиЗаказ</Action>
+		</Command>
+		<Command name="Обновить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="ПечатьЭтикетки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать этикетки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать этикетки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьЭтикетки</Action>
+		</Command>
+		<Command name="ПолучитьЗаказ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить заказ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить заказ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьЗаказ</Action>
+		</Command>
+		<Command name="ВыдатьЗаказ" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдать заказ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдать заказ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыдатьЗаказ</Action>
+		</Command>
+		<Command name="ПрисвоитьСтатусИШК" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Присвоить статус и ШК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Присвоить статус ИШК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПрисвоитьСтатусИШК</Action>
+		</Command>
+		<Command name="СкрытьПанели" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скрыть панели</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скрыть панели</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="СкомплектованоСММ" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скомплектовано СММ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скомплектовано СММ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Скомплектовано</Action>
+		</Command>
+		<Command name="Поиск" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Find</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Поиск</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="СброситьПоиск" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбросить поиск</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбросить поиск</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CancelSearch</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СброситьПоиск</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ЗабратьУКурьера" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Забрать у курьера</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Забрать у курьера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗабратьУКурьера</Action>
+		</Command>
+		<Command name="Разобрать" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разобрать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разобрать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Разобрать</Action>
+		</Command>
+		<Command name="КурьерВЗале" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курьер в зале</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курьер в зале</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КурьерВЗале</Action>
+		</Command>
+	</Commands>
+</Form>

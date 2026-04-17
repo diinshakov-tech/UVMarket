@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<DataProcessor uuid="944d5685-6be9-44a6-afee-0d4a16c62f61">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.UVmarket_Основная" category="Object">
+				<xr:TypeId>1cf7ca0c-4c37-4d53-adf2-f81a2b7b393c</xr:TypeId>
+				<xr:ValueId>5dd6a70f-5c9f-465d-9faf-c1f3c52e52bc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.UVmarket_Основная" category="Manager">
+				<xr:TypeId>a634a233-3c91-4dba-8973-e8ebd41d938a</xr:TypeId>
+				<xr:ValueId>c87c979f-6f35-435a-9f49-8667833dec19</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>UVmarket_Основная</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>UVmarket: Интеграция с маркетплейсами</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm>DataProcessor.UVmarket_Основная.Form.ОбработкаЗаказов</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>Форма</Form>
+			<Form>Разработка</Form>
+			<Form>ОбработкаЗаказов</Form>
+			<Form>ФормаПриСтарте</Form>
+			<Form>ФормаНастроекОбменаЗаказами</Form>
+			<Form>ФормаНастроекВзаимозачетаЗадолженности</Form>
+			<Form>ФормаНастроекРасходногоОрдера</Form>
+			<Form>ФормаСоответствияХарактеристик</Form>
+			<Form>ФормаНастроекОтчетаКомиссионера</Form>
+			<Form>ФормаРаботыСКарточками</Form>
+			<Form>ФормаЗагрузкиПоставщиков</Form>
+			<Form>ФормаВыгрузкаОстатковИЦенAPI</Form>
+			<Form>ФормаСтатистики</Form>
+			<Form>ОтчетКоличествоЗаказовПоПериодам</Form>
+			<Form>ФормаДополнительныхНастроек</Form>
+			<Form>ФормаОтправкиМаркировки</Form>
+			<Form>ФормаУказанияГрузовыхМест</Form>
+			<Form>ФормаПодбора</Form>
+			<Form>РаботаСПоставками</Form>
+			<Form>ФормаСканированияМаркировки</Form>
+			<Form>ФормаПодбораВидНоменклатуры</Form>
+			<Form>ФормаПереходаПоОтчетам</Form>
+			<Form>ОтчетРасхождениеКолИКолТСДВРТУ</Form>
+			<Form>ОтчетПоПродажам</Form>
+			<Form>ОтчетПоРК</Form>
+			<Form>АРМПоставкиFBO</Form>
+			<Form>ВыработкаСотрудниковСИУ</Form>
+			<Form>ВыработкаСотрудникаДетализация</Form>
+			<Form>ОтчетОстаткиFBOи1С</Form>
+			<Form>ФормаПереходаФБО</Form>
+			<Form>ФормаРМОтгрузокФБО</Form>
+			<Form>ФормаНастроекЗаказаНаПроизводство</Form>
+			<Form>ОбщиеОбработчики</Form>
+			<Form>ФормаСозданияПередачиНаКомиссию</Form>
+			<Form>ФормаНастроекВыводаИзОборота</Form>
+			<Form>ФормаНастроекВозвратовПоЗаказам</Form>
+			<Form>ФормаЗаявокНаПоставку</Form>
+			<Form>ФормаНастроекПеремещенийПоЗаявкамНаПоставкуFBO</Form>
+			<Form>ОтчетПоКлючевымЗапросам</Form>
+			<Template>pdftotext</Template>
+			<Template>hstart</Template>
+			<Template>xpdfrc</Template>
+			<Template>СерияРазмер</Template>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

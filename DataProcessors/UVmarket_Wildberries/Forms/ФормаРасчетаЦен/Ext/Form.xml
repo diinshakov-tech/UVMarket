@@ -1,0 +1,655 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основное</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="44"/>
+			<ChildItems>
+				<InputField name="Магазин" id="1">
+					<DataPath>Магазин</DataPath>
+					<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="РРЦ" id="40">
+					<DataPath>РРЦ</DataPath>
+					<ContextMenu name="РРЦКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="РРЦРасширеннаяПодсказка" id="42"/>
+				</InputField>
+				<InputField name="ПоправочныйКоэффициент" id="84">
+					<DataPath>ПоправочныйКоэффициент</DataPath>
+					<ContextMenu name="ПоправочныйКоэффициентКонтекстноеМеню" id="85"/>
+					<ExtendedTooltip name="ПоправочныйКоэффициентРасширеннаяПодсказка" id="86"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузка текущей цены на WB</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="49"/>
+			<ChildItems>
+				<InputField name="ПутьКФайлу" id="50">
+					<DataPath>ПутьКФайлу</DataPath>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="ПутьКФайлуКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ПутьКФайлуРасширеннаяПодсказка" id="52"/>
+					<Events>
+						<Event name="StartChoice">ПутьКФайлуНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="КолонкаАртикула" id="87">
+					<DataPath>КолонкаАртикула</DataPath>
+					<ContextMenu name="КолонкаАртикулаКонтекстноеМеню" id="88"/>
+					<ExtendedTooltip name="КолонкаАртикулаРасширеннаяПодсказка" id="89"/>
+				</InputField>
+				<InputField name="КолонкаNmID" id="53">
+					<DataPath>КолонкаNmID</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="КолонкаNmIDКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="КолонкаNmIDРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="КолонкаЦены" id="56">
+					<DataPath>КолонкаЦены</DataPath>
+					<ContextMenu name="КолонкаЦеныКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="КолонкаЦеныРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<Button name="ЗагрузитьДанные" id="59">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗагрузитьДанные</CommandName>
+					<ExtendedTooltip name="ЗагрузитьДанныеРасширеннаяПодсказка" id="60"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТЧРасчетЦен" id="4">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЧРасчетЦен</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЧРасчетЦенКонтекстноеМеню" id="5"/>
+			<AutoCommandBar name="ТЧРасчетЦенКоманднаяПанель" id="6">
+				<ChildItems>
+					<Button name="ТЧРасчетЦенПроставитьАктивность" id="82">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПроставитьАктивность</CommandName>
+						<Picture>
+							<xr:Ref>StdPicture.AppearanceCheckBox</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ExtendedTooltip name="ТЧРасчетЦенПроставитьАктивностьРасширеннаяПодсказка" id="83"/>
+					</Button>
+					<Button name="ТЧРасчетЦенЗаполнить" id="32">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Заполнить</CommandName>
+						<ExtendedTooltip name="ТЧРасчетЦенЗаполнитьРасширеннаяПодсказка" id="33"/>
+					</Button>
+					<Button name="ТЧРасчетЦенВыгрузитьЦены" id="67">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ВыгрузитьЦены</CommandName>
+						<ExtendedTooltip name="ТЧРасчетЦенВыгрузитьЦеныРасширеннаяПодсказка" id="68"/>
+					</Button>
+					<Button name="ТЧРасчетЦенВыгрузитьСкидки" id="69">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ВыгрузитьСкидки</CommandName>
+						<ExtendedTooltip name="ТЧРасчетЦенВыгрузитьСкидкиРасширеннаяПодсказка" id="70"/>
+					</Button>
+					<Button name="ТЧРасчетЦенВыгрузитьВсё" id="71">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ВыгрузитьВсё</CommandName>
+						<ExtendedTooltip name="ТЧРасчетЦенВыгрузитьВсёРасширеннаяПодсказка" id="72"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТЧРасчетЦенРасширеннаяПодсказка" id="7"/>
+			<SearchStringAddition name="ТЧРасчетЦенСтрокаПоиска" id="8">
+				<AdditionSource>
+					<Item>ТЧРасчетЦен</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧРасчетЦенСтрокаПоискаКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ТЧРасчетЦенСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЧРасчетЦенСостояниеПросмотра" id="11">
+				<AdditionSource>
+					<Item>ТЧРасчетЦен</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧРасчетЦенСостояниеПросмотраКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ТЧРасчетЦенСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЧРасчетЦенУправлениеПоиском" id="14">
+				<AdditionSource>
+					<Item>ТЧРасчетЦен</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧРасчетЦенУправлениеПоискомКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ТЧРасчетЦенУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЧРасчетЦенНомерПП" id="17">
+					<DataPath>ТЧРасчетЦен.НомерПП</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>3</Width>
+					<ContextMenu name="ТЧРасчетЦенНомерППКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ТЧРасчетЦенНомерППРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<CheckBoxField name="ТЧРасчетЦенАктивность" id="76">
+					<DataPath>ТЧРасчетЦен.Активность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТЧРасчетЦенАктивностьКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ТЧРасчетЦенАктивностьРасширеннаяПодсказка" id="78"/>
+				</CheckBoxField>
+				<InputField name="ТЧРасчетЦенNmId" id="34">
+					<DataPath>ТЧРасчетЦен.NmId</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенNmIdКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ТЧРасчетЦенNmIdРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенАртикул" id="79">
+					<DataPath>ТЧРасчетЦен.Артикул</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенАртикулКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ТЧРасчетЦенАртикулРасширеннаяПодсказка" id="81"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенНоменклатура" id="20">
+					<DataPath>ТЧРасчетЦен.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенНоменклатураКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ТЧРасчетЦенНоменклатураРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенХарактеристика" id="23">
+					<DataPath>ТЧРасчетЦен.Характеристика</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенХарактеристикаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТЧРасчетЦенХарактеристикаРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенРРЦ" id="29">
+					<DataPath>ТЧРасчетЦен.РРЦ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенРРЦКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТЧРасчетЦенРРЦРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенРЦДОСкидки" id="26">
+					<DataPath>ТЧРасчетЦен.РЦДОСкидки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенРЦДОСкидкиКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТЧРасчетЦенРЦДОСкидкиРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенОтличиеУровняРРЦотЦеныНаПубличнойЧасти" id="73">
+					<DataPath>ТЧРасчетЦен.ОтличиеУровняРРЦотЦеныНаПубличнойЧасти</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенОтличиеУровняРРЦотЦеныНаПубличнойЧастиКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ТЧРасчетЦенОтличиеУровняРРЦотЦеныНаПубличнойЧастиРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенТекущаяСкидка" id="37">
+					<DataPath>ТЧРасчетЦен.ТекущаяСкидка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенТекущаяСкидкаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ТЧРасчетЦенТекущаяСкидкаРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенТекущаяЦенаНаWB" id="45">
+					<DataPath>ТЧРасчетЦен.ТекущаяЦенаНаWB</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенТекущаяЦенаНаWBКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="ТЧРасчетЦенТекущаяЦенаНаWBРасширеннаяПодсказка" id="47"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенНоваяЦенаДоСкидки" id="61">
+					<DataPath>ТЧРасчетЦен.НоваяЦенаДоСкидки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенНоваяЦенаДоСкидкиКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="ТЧРасчетЦенНоваяЦенаДоСкидкиРасширеннаяПодсказка" id="63"/>
+				</InputField>
+				<InputField name="ТЧРасчетЦенНоваяСогласованнаяСкидка" id="64">
+					<DataPath>ТЧРасчетЦен.НоваяСогласованнаяСкидка</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧРасчетЦенНоваяСогласованнаяСкидкаКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ТЧРасчетЦенНоваяСогласованнаяСкидкаРасширеннаяПодсказка" id="66"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Wildberries</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТЧРасчетЦен" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧРасчет цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РЦДОСкидки" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РЦ до скидки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РРЦ" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="NmId" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Nm id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТекущаяСкидка" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая скидка %</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТекущаяЦенаНаWB" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая цена на WB</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НоваяЦенаДоСкидки" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новая цена до скидки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НоваяСогласованнаяСкидка" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новая согласованная скидка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОтличиеУровняРРЦотЦеныНаПубличнойЧасти" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отличие уровня РРЦ от цены на публичной части</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>6</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Активность" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Артикул" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Магазин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<Save>
+				<Field>Магазин</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="РРЦ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>РРЦ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+			<Save>
+				<Field>РРЦ</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>ПутьКФайлу</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="КолонкаNmID" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка nm ID</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>КолонкаNmID</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="КолонкаЦены" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>КолонкаЦены</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПоправочныйКоэффициент" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поправочный коэффициент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>6</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>ПоправочныйКоэффициент</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="КолонкаАртикула" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка артикула</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>КолонкаАртикула</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+		<Command name="ЗагрузитьДанные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДанные</Action>
+		</Command>
+		<Command name="ВыгрузитьЦены" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить цены</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить цены</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьЦены</Action>
+		</Command>
+		<Command name="ВыгрузитьСкидки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить скидки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить скидки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьСкидки</Action>
+		</Command>
+		<Command name="ВыгрузитьВсё" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить всё</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить всё</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ПроставитьАктивность" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проставить активность</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проставить активность</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроставитьАктивность</Action>
+		</Command>
+	</Commands>
+</Form>

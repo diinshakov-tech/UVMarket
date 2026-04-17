@@ -1,0 +1,1960 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Сопоставление и выгрузка карточек</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="6">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="7"/>
+			<ChildItems>
+				<Page name="Группа5" id="103">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="104"/>
+					<ChildItems>
+						<UsualGroup name="Группа9" id="161">
+							<Visible>false</Visible>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="162"/>
+							<ChildItems>
+								<InputField name="МаркетПлейс" id="133">
+									<DataPath>МаркетПлейс</DataPath>
+									<Enabled>false</Enabled>
+									<ContextMenu name="МаркетПлейсКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="МаркетПлейсРасширеннаяПодсказка" id="135"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа10" id="168">
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="169"/>
+							<ChildItems>
+								<InputField name="Магазин1" id="165">
+									<DataPath>Магазин</DataPath>
+									<ContextMenu name="Магазин1КонтекстноеМеню" id="166"/>
+									<ExtendedTooltip name="Магазин1РасширеннаяПодсказка" id="167"/>
+									<Events>
+										<Event name="OnChange">Магазин1ПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="КатегорияЗаполнения" id="170">
+									<DataPath>КатегорияЗаполнения</DataPath>
+									<ContextMenu name="КатегорияЗаполненияКонтекстноеМеню" id="171"/>
+									<ExtendedTooltip name="КатегорияЗаполненияРасширеннаяПодсказка" id="172"/>
+									<Events>
+										<Event name="OnChange">КатегорияЗаполненияПриИзменении</Event>
+									</Events>
+								</InputField>
+								<Button name="ЗаполнитьТоварыПоМагазину" id="163">
+									<Type>UsualButton</Type>
+									<Visible>false</Visible>
+									<CommandName>Form.Command.ЗаполнитьТоварыПоМагазину</CommandName>
+									<ExtendedTooltip name="ЗаполнитьТоварыПоМагазинуРасширеннаяПодсказка" id="164"/>
+								</Button>
+								<Button name="ЗаполнитьПоКатегории" id="217">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗаполнитьПоКатегории</CommandName>
+									<ExtendedTooltip name="ЗаполнитьПоКатегорииРасширеннаяПодсказка" id="218"/>
+								</Button>
+								<Button name="ЗаполнитьПоВсемКатегориям" id="241">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗаполнитьПоВсемКатегориям</CommandName>
+									<ExtendedTooltip name="ЗаполнитьПоВсемКатегориямРасширеннаяПодсказка" id="242"/>
+								</Button>
+								<CheckBoxField name="ПоказатьОпции" id="158">
+									<DataPath>ПоказатьОпции</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПоказатьОпцииКонтекстноеМеню" id="159"/>
+									<ExtendedTooltip name="ПоказатьОпцииРасширеннаяПодсказка" id="160"/>
+									<Events>
+										<Event name="OnChange">ПоказатьОпцииПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа8" id="156">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дополнительные опции</v8:content>
+								</v8:item>
+							</Title>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="157"/>
+							<ChildItems>
+								<UsualGroup name="Группа7" id="154">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Режимы работы</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="155"/>
+									<ChildItems>
+										<CheckBoxField name="ЗагрузкаИнформацииСМП" id="219">
+											<DataPath>ЗагрузкаИнформацииСМП</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ЗагрузкаИнформацииСМПКонтекстноеМеню" id="220"/>
+											<ExtendedTooltip name="ЗагрузкаИнформацииСМПРасширеннаяПодсказка" id="221"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа6" id="147">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Обновление с площадки</v8:content>
+										</v8:item>
+									</Title>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="148"/>
+									<ChildItems>
+										<Button name="ОбновитьСписокКатегорий" id="136">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОбновитьСписокКатегорий</CommandName>
+											<ExtendedTooltip name="ОбновитьСписокКатегорийРасширеннаяПодсказка" id="137"/>
+										</Button>
+										<Button name="ОбновитьСписокХарактеристик" id="145">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОбновитьСписокХарактеристик</CommandName>
+											<ExtendedTooltip name="ОбновитьСписокХарактеристикРасширеннаяПодсказка" id="146"/>
+										</Button>
+										<InputField name="КатегорияДляОбновленияХарактеристик" id="149">
+											<DataPath>КатегорияДляОбновленияХарактеристик</DataPath>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="КатегорияДляОбновленияХарактеристикКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="КатегорияДляОбновленияХарактеристикРасширеннаяПодсказка" id="151"/>
+										</InputField>
+										<Button name="ОбновитьХарактеристикиПоКатегории" id="152">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОбновитьХарактеристикиПоКатегории</CommandName>
+											<ExtendedTooltip name="ОбновитьХарактеристикиПоКатегорииРасширеннаяПодсказка" id="153"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа11" id="178">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Присваивание категорий </v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="179"/>
+							<ChildItems>
+								<InputField name="ГруппаНоменклатуры1С" id="173">
+									<DataPath>ГруппаНоменклатуры1С</DataPath>
+									<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
+									<ContextMenu name="ГруппаНоменклатуры1СКонтекстноеМеню" id="174"/>
+									<ExtendedTooltip name="ГруппаНоменклатуры1СРасширеннаяПодсказка" id="175"/>
+									<Events>
+										<Event name="StartChoice">ГруппаНоменклатуры1СНачалоВыбора</Event>
+										<Event name="StartListChoice">ГруппаНоменклатуры1СНачалоВыбораИзСписка</Event>
+									</Events>
+								</InputField>
+								<InputField name="СписокНоменклатур" id="243">
+									<DataPath>СписокНоменклатур</DataPath>
+									<ContextMenu name="СписокНоменклатурКонтекстноеМеню" id="244"/>
+									<ExtendedTooltip name="СписокНоменклатурРасширеннаяПодсказка" id="245"/>
+									<Events>
+										<Event name="StartChoice">СписокНоменклатурНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<Button name="ЗаполнитьПоГруппе1С" id="176">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗаполнитьПоГруппе1С</CommandName>
+									<ExtendedTooltip name="ЗаполнитьПоГруппе1СРасширеннаяПодсказка" id="177"/>
+								</Button>
+								<Button name="ЗаписатьВТоварыУчетнойЗаписи" id="186">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗаписатьВТоварыУчетнойЗаписи</CommandName>
+									<ExtendedTooltip name="ЗаписатьВТоварыУчетнойЗаписиРасширеннаяПодсказка" id="187"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа12" id="190">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Запись данных в таблицу товаров</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="191"/>
+							<ChildItems>
+								<Button name="ЗаписатьДанныеВДополнительныеРеквизиты" id="188">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗаписатьДанныеВДополнительныеРеквизиты</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>По данным сопоставлений в 1с</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗаписатьДанныеВДополнительныеРеквизитыРасширеннаяПодсказка" id="189"/>
+								</Button>
+								<Button name="ОписаниеЗаписиДанныхВДопРек" id="230">
+									<Type>UsualButton</Type>
+									<Width>3</Width>
+									<CommandName>Form.Command.ОписаниеЗаписиДанныхВДопРек</CommandName>
+									<ExtendedTooltip name="ОписаниеЗаписиДанныхВДопРекРасширеннаяПодсказка" id="231"/>
+								</Button>
+								<Button name="ПерейтиВСопоставления" id="234">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПерейтиВСопоставления</CommandName>
+									<ExtendedTooltip name="ПерейтиВСопоставленияРасширеннаяПодсказка" id="235"/>
+								</Button>
+								<LabelDecoration name="Декорация1" id="227">
+									<Visible>false</Visible>
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Получение данных из таблицы сопоставлений (заполняется заранее) и запись их в дополнительные реквизиты товаров (выгрузка на маркетплейс идет из регистра товаров, для этого их необходимо заполнить)</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="228"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="229"/>
+								</LabelDecoration>
+								<UsualGroup name="Группа13" id="239">
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="240"/>
+									<ChildItems>
+										<Button name="ЗаписатьДанныеВРегистрПоДаннымСМП" id="232">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ЗаписатьДанныеВРегистрПоДаннымСМП</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По данным с маркетплейса</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ЗаписатьДанныеВРегистрПоДаннымСМПРасширеннаяПодсказка" id="233"/>
+										</Button>
+										<CheckBoxField name="Перезаполнять" id="236">
+											<DataPath>Перезаполнять</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПерезаполнятьКонтекстноеМеню" id="237"/>
+											<ExtendedTooltip name="ПерезаполнятьРасширеннаяПодсказка" id="238"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа14" id="248">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Создание новых карточек на WB</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="249"/>
+							<ChildItems>
+								<Button name="Разблокировать" id="250">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Разблокировать</CommandName>
+									<ExtendedTooltip name="РазблокироватьРасширеннаяПодсказка" id="251"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТЧКарточек" id="105">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТЧКарточек</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТЧКарточекКонтекстноеМеню" id="106"/>
+							<AutoCommandBar name="ТЧКарточекКоманднаяПанель" id="107">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ТЧКарточекСортировкаВозр" id="140">
+										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
+										<CommandName>Form.Command.СортировкаВозр</CommandName>
+										<ExtendedTooltip name="ТЧКарточекСортировкаВозрРасширеннаяПодсказка" id="141"/>
+									</Button>
+									<Button name="ТЧКарточекСортировкаУбыв" id="138">
+										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
+										<CommandName>Form.Command.СортировкаУбыв</CommandName>
+										<ExtendedTooltip name="ТЧКарточекСортировкаУбывРасширеннаяПодсказка" id="139"/>
+									</Button>
+									<Button name="ТЧКарточекДобавить" id="254">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.ТЧКарточек.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ТЧКарточекДобавитьРасширеннаяПодсказка" id="255"/>
+									</Button>
+									<Button name="СнятьПоставитьГалки" id="192">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СнятьПоставитьАктивность</CommandName>
+										<ExtendedTooltip name="СнятьПоставитьГалкиРасширеннаяПодсказка" id="193"/>
+									</Button>
+									<Button name="СоздатьКарточкиНаWB" id="194">
+										<Type>CommandBarButton</Type>
+										<DefaultButton>true</DefaultButton>
+										<CommandName>Form.Command.СоздатьКарточкиНаWB</CommandName>
+										<ExtendedTooltip name="СоздатьКарточкиНаWBРасширеннаяПодсказка" id="195"/>
+									</Button>
+									<Button name="ТЧКарточекВыгрузитьКартинки" id="199">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ВыгрузитьКартинки</CommandName>
+										<Picture>
+											<xr:Ref>StdPicture.Picture</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="ТЧКарточекВыгрузитьКартинкиРасширеннаяПодсказка" id="200"/>
+									</Button>
+									<Button name="ТЧКарточекПолучитьЗначенияСМП" id="222">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолучитьЗначенияСМП</CommandName>
+										<ExtendedTooltip name="ТЧКарточекПолучитьЗначенияСМПРасширеннаяПодсказка" id="223"/>
+									</Button>
+									<Button name="ТЧКарточекОтправитьЗначенияНаМП" id="246">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОтправитьЗначенияНаМП</CommandName>
+										<ExtendedTooltip name="ТЧКарточекОтправитьЗначенияНаМПРасширеннаяПодсказка" id="247"/>
+									</Button>
+									<Button name="ТЧКарточекВывестиСписок" id="252">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.ТЧКарточек.StandardCommand.OutputList</CommandName>
+										<ExtendedTooltip name="ТЧКарточекВывестиСписокРасширеннаяПодсказка" id="253"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТЧКарточекРасширеннаяПодсказка" id="108"/>
+							<SearchStringAddition name="ТЧКарточекСтрокаПоиска" id="109">
+								<AdditionSource>
+									<Item>ТЧКарточек</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧКарточекСтрокаПоискаКонтекстноеМеню" id="110"/>
+								<ExtendedTooltip name="ТЧКарточекСтрокаПоискаРасширеннаяПодсказка" id="111"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТЧКарточекСостояниеПросмотра" id="112">
+								<AdditionSource>
+									<Item>ТЧКарточек</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧКарточекСостояниеПросмотраКонтекстноеМеню" id="113"/>
+								<ExtendedTooltip name="ТЧКарточекСостояниеПросмотраРасширеннаяПодсказка" id="114"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТЧКарточекУправлениеПоиском" id="115">
+								<AdditionSource>
+									<Item>ТЧКарточек</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧКарточекУправлениеПоискомКонтекстноеМеню" id="116"/>
+								<ExtendedTooltip name="ТЧКарточекУправлениеПоискомРасширеннаяПодсказка" id="117"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ТЧКарточекНомерПП" id="142">
+									<DataPath>ТЧКарточек.НомерПП</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>4</Width>
+									<ContextMenu name="ТЧКарточекНомерППКонтекстноеМеню" id="143"/>
+									<ExtendedTooltip name="ТЧКарточекНомерППРасширеннаяПодсказка" id="144"/>
+								</InputField>
+								<InputField name="ТЧКарточекКатегорияМП" id="118">
+									<DataPath>ТЧКарточек.КатегорияМП</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
+									<ContextMenu name="ТЧКарточекКатегорияМПКонтекстноеМеню" id="119"/>
+									<ExtendedTooltip name="ТЧКарточекКатегорияМПРасширеннаяПодсказка" id="120"/>
+								</InputField>
+								<InputField name="ТЧКарточекХарактеристикаМП" id="121">
+									<DataPath>ТЧКарточек.ХарактеристикаМП</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧКарточекХарактеристикаМПКонтекстноеМеню" id="122"/>
+									<ExtendedTooltip name="ТЧКарточекХарактеристикаМПРасширеннаяПодсказка" id="123"/>
+								</InputField>
+								<InputField name="ТЧКарточекЗначениеХарактеристикиМП" id="124">
+									<DataPath>ТЧКарточек.ЗначениеХарактеристикиМП</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧКарточекЗначениеХарактеристикиМПКонтекстноеМеню" id="125"/>
+									<ExtendedTooltip name="ТЧКарточекЗначениеХарактеристикиМПРасширеннаяПодсказка" id="126"/>
+								</InputField>
+								<CheckBoxField name="ТЧКарточекАктивность" id="180">
+									<DataPath>ТЧКарточек.Активность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТЧКарточекАктивностьКонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="ТЧКарточекАктивностьРасширеннаяПодсказка" id="182"/>
+								</CheckBoxField>
+								<InputField name="ТЧКарточекНоменклатура" id="127">
+									<DataPath>ТЧКарточек.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧКарточекНоменклатураКонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ТЧКарточекНоменклатураРасширеннаяПодсказка" id="129"/>
+								</InputField>
+								<InputField name="ТЧКарточекХарактеристика" id="130">
+									<DataPath>ТЧКарточек.Характеристика</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧКарточекХарактеристикаКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ТЧКарточекХарактеристикаРасширеннаяПодсказка" id="132"/>
+								</InputField>
+								<InputField name="ТЧКарточекТекущаяКатегория" id="183">
+									<DataPath>ТЧКарточек.ТекущаяКатегория</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ТЧКарточекТекущаяКатегорияКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="ТЧКарточекТекущаяКатегорияРасширеннаяПодсказка" id="185"/>
+								</InputField>
+								<InputField name="ТЧКарточекВендорКод" id="224">
+									<DataPath>ТЧКарточек.ВендорКод</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ТЧКарточекВендорКодКонтекстноеМеню" id="225"/>
+									<ExtendedTooltip name="ТЧКарточекВендорКодРасширеннаяПодсказка" id="226"/>
+								</InputField>
+								<InputField name="ТЧКарточекnmID" id="258">
+									<DataPath>ТЧКарточек.nmID</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧКарточекnmIDКонтекстноеМеню" id="259"/>
+									<ExtendedTooltip name="ТЧКарточекnmIDРасширеннаяПодсказка" id="260"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Группа3" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>OLD Основная</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="11"/>
+					<ChildItems>
+						<InputField name="Магазин" id="3">
+							<DataPath>Магазин</DataPath>
+							<ContextMenu name="МагазинКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="5"/>
+							<Events>
+								<Event name="OnChange">МагазинПриИзменении</Event>
+							</Events>
+						</InputField>
+						<Button name="ТЕСТКАРТ" id="201">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.ТЕСТКАРТ</CommandName>
+							<ExtendedTooltip name="ТЕСТКАРТРасширеннаяПодсказка" id="202"/>
+						</Button>
+						<UsualGroup name="Группа4" id="97">
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="98"/>
+							<ChildItems>
+								<Button name="ПолучитьСписокКарточекNEW" id="93">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПолучитьСписокКарточекNEW</CommandName>
+									<ExtendedTooltip name="ПолучитьСписокКарточекNEWРасширеннаяПодсказка" id="94"/>
+								</Button>
+								<Button name="СоздатьКарточку" id="95">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СоздатьКарточку</CommandName>
+									<ExtendedTooltip name="СоздатьКарточкуРасширеннаяПодсказка" id="96"/>
+								</Button>
+								<Button name="ПосмотретьОшибки" id="99">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПосмотретьОшибки</CommandName>
+									<ExtendedTooltip name="ПосмотретьОшибкиРасширеннаяПодсказка" id="100"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="СоздатьКарт" id="101">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СоздатьКарт</CommandName>
+							<ExtendedTooltip name="СоздатьКартРасширеннаяПодсказка" id="102"/>
+						</Button>
+						<Button name="ПолучитьСписокКарточек" id="1">
+							<Type>UsualButton</Type>
+							<Enabled>false</Enabled>
+							<CommandName>Form.Command.ПолучитьСписокКарточек</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить список карточек OLD</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ПолучитьСписокКарточекРасширеннаяПодсказка" id="2"/>
+						</Button>
+						<UsualGroup name="Группа26122022" id="212">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа26122022</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа26122022</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа26122022РасширеннаяПодсказка" id="213"/>
+							<ChildItems>
+								<Button name="ПолучитьИнфуПоКарт" id="210">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПолучитьИнфуПоКарт</CommandName>
+									<ExtendedTooltip name="ПолучитьИнфуПоКартРасширеннаяПодсказка" id="211"/>
+								</Button>
+								<InputField name="АртПоиска" id="214">
+									<DataPath>АртПоиска</DataPath>
+									<ContextMenu name="АртПоискаКонтекстноеМеню" id="215"/>
+									<ExtendedTooltip name="АртПоискаРасширеннаяПодсказка" id="216"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ОтветAPI" id="88">
+							<DataPath>ОтветAPI</DataPath>
+							<MultiLine>true</MultiLine>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ОтветAPIКонтекстноеМеню" id="89"/>
+							<ExtendedTooltip name="ОтветAPIРасширеннаяПодсказка" id="90"/>
+						</InputField>
+						<Button name="ПодобратьНоменклатуру" id="91">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПодобратьНоменклатуру</CommandName>
+							<ExtendedTooltip name="ПодобратьНоменклатуруРасширеннаяПодсказка" id="92"/>
+						</Button>
+						<Table name="ТоварыДляСопоставления" id="15">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТоварыДляСопоставления</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТоварыДляСопоставленияКонтекстноеМеню" id="16"/>
+							<AutoCommandBar name="ТоварыДляСопоставленияКоманднаяПанель" id="17">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТоварыДляСопоставленияРасширеннаяПодсказка" id="18"/>
+							<SearchStringAddition name="ТоварыДляСопоставленияСтрокаПоиска" id="19">
+								<AdditionSource>
+									<Item>ТоварыДляСопоставления</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляСопоставленияСтрокаПоискаКонтекстноеМеню" id="20"/>
+								<ExtendedTooltip name="ТоварыДляСопоставленияСтрокаПоискаРасширеннаяПодсказка" id="21"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТоварыДляСопоставленияСостояниеПросмотра" id="22">
+								<AdditionSource>
+									<Item>ТоварыДляСопоставления</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляСопоставленияСостояниеПросмотраКонтекстноеМеню" id="23"/>
+								<ExtendedTooltip name="ТоварыДляСопоставленияСостояниеПросмотраРасширеннаяПодсказка" id="24"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТоварыДляСопоставленияУправлениеПоиском" id="25">
+								<AdditionSource>
+									<Item>ТоварыДляСопоставления</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыДляСопоставленияУправлениеПоискомКонтекстноеМеню" id="26"/>
+								<ExtendedTooltip name="ТоварыДляСопоставленияУправлениеПоискомРасширеннаяПодсказка" id="27"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ТоварыДляСопоставленияНомерПП" id="79">
+									<DataPath>ТоварыДляСопоставления.НомерПП</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияНомерППКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияНомерППРасширеннаяПодсказка" id="81"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияНоменклатура" id="28">
+									<DataPath>ТоварыДляСопоставления.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияНоменклатураКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияНоменклатураРасширеннаяПодсказка" id="30"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияХарактеристика" id="31">
+									<DataPath>ТоварыДляСопоставления.Характеристика</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияХарактеристикаКонтекстноеМеню" id="32"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияХарактеристикаРасширеннаяПодсказка" id="33"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияnmId" id="70">
+									<DataPath>ТоварыДляСопоставления.nmId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияnmIdКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияnmIdРасширеннаяПодсказка" id="72"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияchrtId" id="76">
+									<DataPath>ТоварыДляСопоставления.chrtId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияchrtIdКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияchrtIdРасширеннаяПодсказка" id="78"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияШтрихКод" id="73">
+									<DataPath>ТоварыДляСопоставления.ШтрихКод</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияШтрихКодКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияШтрихКодРасширеннаяПодсказка" id="75"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияimtId" id="34">
+									<DataPath>ТоварыДляСопоставления.imtId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияimtIdКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияimtIdРасширеннаяПодсказка" id="36"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияid" id="37">
+									<DataPath>ТоварыДляСопоставления.id</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияidКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияidРасширеннаяПодсказка" id="39"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияuserId" id="40">
+									<DataPath>ТоварыДляСопоставления.userId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияuserIdКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияuserIdРасширеннаяПодсказка" id="42"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияsupplierId" id="43">
+									<DataPath>ТоварыДляСопоставления.supplierId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияsupplierIdКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияsupplierIdРасширеннаяПодсказка" id="45"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияimtSupplierId" id="46">
+									<DataPath>ТоварыДляСопоставления.imtSupplierId</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияimtSupplierIdКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияimtSupplierIdРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияobject" id="49">
+									<DataPath>ТоварыДляСопоставления.object</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияobjectКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияobjectРасширеннаяПодсказка" id="51"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияparent" id="52">
+									<DataPath>ТоварыДляСопоставления.parent</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияparentКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияparentРасширеннаяПодсказка" id="54"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияcountryProduction" id="55">
+									<DataPath>ТоварыДляСопоставления.countryProduction</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияcountryProductionКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияcountryProductionРасширеннаяПодсказка" id="57"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияsupplierVendorCode" id="58">
+									<DataPath>ТоварыДляСопоставления.supplierVendorCode</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияsupplierVendorCodeКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияsupplierVendorCodeРасширеннаяПодсказка" id="60"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияcreatedAt" id="61">
+									<DataPath>ТоварыДляСопоставления.createdAt</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияcreatedAtКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияcreatedAtРасширеннаяПодсказка" id="63"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияupdatedAt" id="64">
+									<DataPath>ТоварыДляСопоставления.updatedAt</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияupdatedAtКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияupdatedAtРасширеннаяПодсказка" id="66"/>
+								</InputField>
+								<InputField name="ТоварыДляСопоставленияbatchID" id="67">
+									<DataPath>ТоварыДляСопоставления.batchID</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыДляСопоставленияbatchIDКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ТоварыДляСопоставленияbatchIDРасширеннаяПодсказка" id="69"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Группа2" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="9"/>
+					<ChildItems>
+						<CheckBoxField name="Транслит" id="261">
+							<DataPath>НЕТранслит</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТранслитКонтекстноеМеню" id="262"/>
+							<ExtendedTooltip name="ТранслитРасширеннаяПодсказка" id="263"/>
+						</CheckBoxField>
+						<InputField name="supplierID" id="12">
+							<DataPath>supplierID</DataPath>
+							<ContextMenu name="supplierIDКонтекстноеМеню" id="13"/>
+							<ExtendedTooltip name="supplierIDРасширеннаяПодсказка" id="14"/>
+							<Events>
+								<Event name="StartChoice">supplierIDНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="КЕЙЙЙ" id="85">
+							<DataPath>КЕЙЙЙ</DataPath>
+							<ContextMenu name="КЕЙЙЙКонтекстноеМеню" id="86"/>
+							<ExtendedTooltip name="КЕЙЙЙРасширеннаяПодсказка" id="87"/>
+						</InputField>
+						<InputField name="Лимит" id="82">
+							<DataPath>Лимит</DataPath>
+							<ContextMenu name="ЛимитКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="ЛимитРасширеннаяПодсказка" id="84"/>
+						</InputField>
+						<InputField name="ПостфиксКарт" id="207">
+							<DataPath>ПостфиксКарт</DataPath>
+							<ContextMenu name="ПостфиксКартКонтекстноеМеню" id="208"/>
+							<ExtendedTooltip name="ПостфиксКартРасширеннаяПодсказка" id="209"/>
+						</InputField>
+						<Button name="ПостЗ" id="203">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.ПостЗ</CommandName>
+							<ExtendedTooltip name="ПостЗРасширеннаяПодсказка" id="204"/>
+						</Button>
+						<Button name="тест55" id="205">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.тест55</CommandName>
+							<ExtendedTooltip name="тест55РасширеннаяПодсказка" id="206"/>
+						</Button>
+						<Button name="ЗаписатьNM_IMT" id="256">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗаписатьNM_IMT</CommandName>
+							<ExtendedTooltip name="ЗаписатьNM_IMTРасширеннаяПодсказка" id="257"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="ОтветAPI1" id="196">
+			<DataPath>ОтветAPI</DataPath>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="ОтветAPI1КонтекстноеМеню" id="197"/>
+			<ExtendedTooltip name="ОтветAPI1РасширеннаяПодсказка" id="198"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Wildberries</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="КЕЙЙЙ" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КЕЙЙЙ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТоварыДляСопоставления" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товары для сопоставления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="imtId" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Imt id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="id" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="userId" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>User id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="supplierId" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Supplier id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="imtSupplierId" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Imt supplier id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="object" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Object</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="parent" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Parent</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="countryProduction" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Country production</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="supplierVendorCode" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Supplier vendor code</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="createdAt" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Created at</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="updatedAt" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Updated at</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="batchID" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Batch ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="nmId" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Nm id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ШтрихКод" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрих код</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="chrtId" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Chrt id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПП" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="supplierID" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Supplier ID</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Лимит" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лимит</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтветAPI" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответ API</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТЧКарточек" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Карточки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="КатегорияМП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Категория МП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ХарактеристикаМП" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика МП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Характеристики</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗначениеХарактеристикиМП" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение характеристики МП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_ЗначениеХарактеристик</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Характеристики</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерПП" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Активность" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТекущаяКатегория" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая категория</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВендорКод" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул продавца</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="nmID" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Nm ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="imtID" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Imt ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="МаркетПлейс" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Маркетплейс</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.UVmarket_Маркетплейс</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КатегорияДляОбновленияХарактеристик" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Категория для обновления характеристик</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказатьОпции" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать опции</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КатегорияЗаполнения" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Категория заполнения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТЧСоответствияНаимКолонкиИХарактеристики" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧСоответствия наим колонки и характеристики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НаименованиеХ" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование Х</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НаименованиеК" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование К</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Вл" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вл</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ХарСсылка" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Хар ссылка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Характеристики</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ГруппаНоменклатуры1С" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номенклатуры 1С</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГалкаСтоит" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Галка стоит</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПостфиксКарт" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Постфикс карт</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АртПоиска" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Арт поиска</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗагрузкаИнформацииСМП" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузка информации с маркетплейса</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Перезаполнять" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезаполнять</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокНоменклатур" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список номенклатур</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="НЕТранслит" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не переводить в латиницу, выгружать как есть</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>НЕТранслит</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПолучитьСписокКарточек" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить список карточек</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить список карточек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьСписокКарточек</Action>
+		</Command>
+		<Command name="ПодобратьНоменклатуру" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать номенклатуру</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать номенклатуру</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодобратьНоменклатуру</Action>
+		</Command>
+		<Command name="ПолучитьСписокКарточекNEW" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить список карточек NEW</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить список карточек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьСписокКарточекNEW</Action>
+		</Command>
+		<Command name="СоздатьКарточку" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карточку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карточку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьКарточку</Action>
+		</Command>
+		<Command name="ПосмотретьОшибки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть ошибки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть ошибки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосмотретьОшибки</Action>
+		</Command>
+		<Command name="СоздатьКарт" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карт</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьКарт</Action>
+		</Command>
+		<Command name="ОбновитьСписокКатегорий" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список категорий</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список категорий</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСписокКатегорий</Action>
+		</Command>
+		<Command name="СортировкаУбыв" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировка убыв</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировка убыв</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListDesc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+		</Command>
+		<Command name="СортировкаВозр" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировка возр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировка возр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListAsc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+		</Command>
+		<Command name="ОбновитьСписокХарактеристик" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список характеристик</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список характеристик</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСписокХарактеристик</Action>
+		</Command>
+		<Command name="ОбновитьХарактеристикиПоКатегории" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить характеристики по категории</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить характеристики по категории</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьХарактеристикиПоКатегории</Action>
+		</Command>
+		<Command name="ЗаполнитьТоварыПоМагазину" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить товары</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить товары по магазину</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТоварыПоМагазину</Action>
+		</Command>
+		<Command name="ЗаполнитьПоГруппе1С" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе1 С</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоГруппе1С</Action>
+		</Command>
+		<Command name="ЗаписатьВТоварыУчетнойЗаписи" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Присвоить категории к номенклатуре</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать в товары учетной записи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьВТоварыУчетнойЗаписи</Action>
+		</Command>
+		<Command name="ЗаписатьДанныеВДополнительныеРеквизиты" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать данные в дополнительные реквизиты таблицы товаров по сопоставлениям</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать данные в дополнительные реквизиты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьДанныеВДополнительныеРеквизиты</Action>
+		</Command>
+		<Command name="СнятьПоставитьАктивность" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять поставить активность</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять поставить активность</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.AppearanceCheckBox</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СнятьПоставитьГалки</Action>
+		</Command>
+		<Command name="СоздатьКарточкиНаWB" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карточки на WB</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать карточки на WB</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьКарточкиНаWB</Action>
+		</Command>
+		<Command name="ВыгрузитьКартинки" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить картинки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить картинки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьКартинки</Action>
+		</Command>
+		<Command name="ТЕСТКАРТ" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЕСТКАРТ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЕСТКАРТ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТЕСТКАРТ</Action>
+		</Command>
+		<Command name="ПостЗ" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пост З</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пост З</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПостЗ</Action>
+		</Command>
+		<Command name="тест55" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест55</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест55</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>тест55</Action>
+		</Command>
+		<Command name="ПолучитьИнфуПоКарт" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить инфу по карт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить инфу по карт</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьИнфуПоКарт</Action>
+		</Command>
+		<Command name="ЗаполнитьПоКатегории" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по категории</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по категории</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоКатегории</Action>
+		</Command>
+		<Command name="ПолучитьЗначенияСМП" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить значения с МП</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить значения СМП</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьЗначенияСМП</Action>
+		</Command>
+		<Command name="ОписаниеЗаписиДанныхВДопРек" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание записи данных в доп рек</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание записи данных в доп рек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Help</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОписаниеЗаписиДанныхВДопРек</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ЗаписатьДанныеВРегистрПоДаннымСМП" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать данные в дополнительные реквизиты таблицы товаров по данным с Маркетплейса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать данные в регистр по данным СМП</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьДанныеВРегистрПоДаннымСМП</Action>
+		</Command>
+		<Command name="ПерейтиВСопоставления" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в сопоставления</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в сопоставления</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерейтиВСопоставления</Action>
+		</Command>
+		<Command name="ЗаполнитьПоВсемКатегориям" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по всем категориям</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по всем категориям</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоВсемКатегориям</Action>
+		</Command>
+		<Command name="ОтправитьЗначенияНаМП" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить значения на МП</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить значения на МП</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьЗначенияНаМП</Action>
+		</Command>
+		<Command name="Разблокировать" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разблокировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разблокировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Разблокировать</Action>
+		</Command>
+		<Command name="ЗаписатьNM_IMT" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать NM IMT</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать n m IMT</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьNM_IMT</Action>
+		</Command>
+	</Commands>
+</Form>

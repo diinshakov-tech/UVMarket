@@ -1,0 +1,439 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="1">
+			<DataPath>Магазин</DataPath>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<Pages name="Группа3" id="21">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="22"/>
+			<ChildItems>
+				<Page name="Группа4" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АРМ "Создание отчетов комиссионера"</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<InputField name="ПериодДокументов" id="27">
+							<DataPath>ПериодДокументов</DataPath>
+							<ContextMenu name="ПериодДокументовКонтекстноеМеню" id="28"/>
+							<ExtendedTooltip name="ПериодДокументовРасширеннаяПодсказка" id="29"/>
+							<Events>
+								<Event name="OnChange">ПериодДокументовПриИзменении</Event>
+							</Events>
+						</InputField>
+						<Button name="СоздатьДокументы" id="30">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СоздатьДокументы</CommandName>
+							<ExtendedTooltip name="СоздатьДокументыРасширеннаяПодсказка" id="31"/>
+						</Button>
+						<Table name="СписокДокументов" id="32">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>СписокДокументов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СписокДокументовКонтекстноеМеню" id="33"/>
+							<AutoCommandBar name="СписокДокументовКоманднаяПанель" id="34"/>
+							<ExtendedTooltip name="СписокДокументовРасширеннаяПодсказка" id="35"/>
+							<SearchStringAddition name="СписокДокументовСтрокаПоиска" id="36">
+								<AdditionSource>
+									<Item>СписокДокументов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокДокументовСтрокаПоискаКонтекстноеМеню" id="37"/>
+								<ExtendedTooltip name="СписокДокументовСтрокаПоискаРасширеннаяПодсказка" id="38"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокДокументовСостояниеПросмотра" id="39">
+								<AdditionSource>
+									<Item>СписокДокументов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокДокументовСостояниеПросмотраКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="СписокДокументовСостояниеПросмотраРасширеннаяПодсказка" id="41"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокДокументовУправлениеПоиском" id="42">
+								<AdditionSource>
+									<Item>СписокДокументов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокДокументовУправлениеПоискомКонтекстноеМеню" id="43"/>
+								<ExtendedTooltip name="СписокДокументовУправлениеПоискомРасширеннаяПодсказка" id="44"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="СписокДокументовНомерПП" id="45">
+									<DataPath>СписокДокументов.НомерПП</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>1</Width>
+									<ContextMenu name="СписокДокументовНомерППКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="СписокДокументовНомерППРасширеннаяПодсказка" id="47"/>
+								</InputField>
+								<CheckBoxField name="СписокДокументовПроведен" id="51">
+									<DataPath>СписокДокументов.Проведен</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content> </v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderPicture>
+										<xr:Ref>StdPicture.Post</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</HeaderPicture>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокДокументовПроведенКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="СписокДокументовПроведенРасширеннаяПодсказка" id="53"/>
+								</CheckBoxField>
+								<InputField name="СписокДокументовОтчетКомиссионера" id="48">
+									<DataPath>СписокДокументов.ОтчетКомиссионера</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокДокументовОтчетКомиссионераКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="СписокДокументовОтчетКомиссионераРасширеннаяПодсказка" id="50"/>
+								</InputField>
+								<InputField name="СписокДокументовСумма" id="70">
+									<DataPath>СписокДокументов.Сумма</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокДокументовСуммаКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="СписокДокументовСуммаРасширеннаяПодсказка" id="72"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Группа5" id="25">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обновление API</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="26"/>
+					<ChildItems>
+						<InputField name="ПериодЗагрузки" id="4">
+							<DataPath>ПериодЗагрузки</DataPath>
+							<ContextMenu name="ПериодЗагрузкиКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ПериодЗагрузкиРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<CheckBoxField name="Перезаписывать" id="7">
+							<DataPath>Перезаписать</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПерезаписыватьКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ПерезаписыватьРасширеннаяПодсказка" id="9"/>
+						</CheckBoxField>
+						<Button name="ПролучитьIDЗаказов" id="15">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьIDЗаказов</CommandName>
+							<ExtendedTooltip name="ПролучитьIDЗаказовРасширеннаяПодсказка" id="16"/>
+						</Button>
+						<Button name="Загрузить" id="10">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Загрузить</CommandName>
+							<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="11"/>
+						</Button>
+						<InputField name="Ответ" id="12">
+							<DataPath>Ответ</DataPath>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="ОтветКонтекстноеМеню" id="13"/>
+							<ExtendedTooltip name="ОтветРасширеннаяПодсказка" id="14"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="Группа1" id="54">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки создания</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="55"/>
+					<ChildItems>
+						<InputField name="Организация" id="56">
+							<DataPath>Организация</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="57"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="58"/>
+						</InputField>
+						<Button name="СохранитьНастройки" id="59">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.СохранитьНастройки</CommandName>
+							<ExtendedTooltip name="СохранитьНастройкиРасширеннаяПодсказка" id="60"/>
+						</Button>
+						<InputField name="Комиссионер" id="61">
+							<DataPath>Комиссионер</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="КомиссионерКонтекстноеМеню" id="62"/>
+							<ExtendedTooltip name="КомиссионерРасширеннаяПодсказка" id="63"/>
+						</InputField>
+						<InputField name="Соглашение" id="64">
+							<DataPath>Соглашение</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="СоглашениеКонтекстноеМеню" id="65"/>
+							<ExtendedTooltip name="СоглашениеРасширеннаяПодсказка" id="66"/>
+						</InputField>
+						<InputField name="Контрагент" id="67">
+							<DataPath>Контрагент</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="КонтрагентКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="69"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="Группа2" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>АРМ "Отчеты комиссионера"</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="20"/>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Wildberries</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Магазин" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин (Учетная запись)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодЗагрузки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период загрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Перезаписать" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезаписать</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Ответ" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодДокументов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокДокументов" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОтчетКомиссионера" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отчет комиссионера</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="Проведен" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проведен</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Сумма" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Организация" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Комиссионер" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комиссионер</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Соглашение" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Соглашение</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Контрагент" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Загрузить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Загрузить</Action>
+		</Command>
+		<Command name="ПолучитьIDЗаказов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить ID Заказов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить IDЗаказов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьIDЗаказов</Action>
+		</Command>
+		<Command name="СоздатьДокументы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать (обновить) документ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокументы</Action>
+		</Command>
+		<Command name="СохранитьНастройки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+	</Commands>
+</Form>

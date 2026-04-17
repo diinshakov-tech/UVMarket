@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="УчетнаяЗапись" id="4">
+			<DataPath>УчетнаяЗапись</DataPath>
+			<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="11">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Button name="Выгрузить" id="7">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Выгрузить</CommandName>
+					<ExtendedTooltip name="ВыгрузитьРасширеннаяПодсказка" id="8"/>
+				</Button>
+				<Button name="ОбновитьКатегории" id="9">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОбновитьКатегории</CommandName>
+					<ExtendedTooltip name="ОбновитьКатегорииРасширеннаяПодсказка" id="10"/>
+				</Button>
+				<Button name="ЗагрузитьТекущиеПодборки" id="24">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗагрузитьТекущиеПодборки</CommandName>
+					<ExtendedTooltip name="ЗагрузитьТекущиеПодборкиРасширеннаяПодсказка" id="25"/>
+				</Button>
+				<Button name="НазначитьПодборки" id="22">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НазначитьПодборки</CommandName>
+					<ExtendedTooltip name="НазначитьПодборкиРасширеннаяПодсказка" id="23"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ОтборПоНоменклатуре" id="26">
+			<DataPath>ОтборПоНоменклатуре</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОтборПоНоменклатуреКонтекстноеМеню" id="27"/>
+			<ExtendedTooltip name="ОтборПоНоменклатуреРасширеннаяПодсказка" id="28"/>
+		</InputField>
+		<LabelDecoration name="Декорация1" id="13">
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новые товары - это товары в которых нет GOODS ID в таблице товаров. Он заполняется автоматически после первый выгрузки. </v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="15"/>
+		</LabelDecoration>
+		<UsualGroup name="Группа2" id="16">
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<Button name="ВыгрузитьОстатки" id="18">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ВыгрузитьОстатки</CommandName>
+					<ExtendedTooltip name="ВыгрузитьОстаткиРасширеннаяПодсказка" id="19"/>
+				</Button>
+				<Button name="ВыгрузитьЦены" id="20">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ВыгрузитьЦены</CommandName>
+					<ExtendedTooltip name="ВыгрузитьЦеныРасширеннаяПодсказка" id="21"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="КапчаАйди" id="29">
+			<DataPath>КапчаАйди</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КапчаАйдиКонтекстноеМеню" id="30"/>
+			<ExtendedTooltip name="КапчаАйдиРасширеннаяПодсказка" id="31"/>
+		</InputField>
+		<InputField name="КапчаКод" id="32">
+			<DataPath>КапчаКод</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КапчаКодКонтекстноеМеню" id="33"/>
+			<ExtendedTooltip name="КапчаКодРасширеннаяПодсказка" id="34"/>
+		</InputField>
+		<InputField name="ЛогОтвета" id="1">
+			<DataPath>ЛогОтвета</DataPath>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ЛогОтветаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ЛогОтветаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_VK</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ЛогОтвета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лог ответа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УчетнаяЗапись" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учетная запись</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборПоНоменклатуре" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по номенклатуре</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КапчаАйди" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Капча айди</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КапчаКод" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Капча код</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выгрузить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить новые товары</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Выгрузить</Action>
+		</Command>
+		<Command name="ОбновитьКатегории" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить категории</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить категории</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьКатегории</Action>
+		</Command>
+		<Command name="ВыгрузитьЦены" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить цены</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить цены</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьЦены</Action>
+		</Command>
+		<Command name="ВыгрузитьОстатки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить остатки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить остатки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьОстатки</Action>
+		</Command>
+		<Command name="НазначитьПодборки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назначить подборки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назначить подборки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НазначитьПодборки</Action>
+		</Command>
+		<Command name="ЗагрузитьТекущиеПодборки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить текущие подборки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить текущие подборки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьТекущиеПодборки</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,371 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="1">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="Группа2" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады поставщиков</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьСкладыПоставщиков" id="5">
+							<DataPath>ИспользоватьСкладыПоставщиков</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьСкладыПоставщиковКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ИспользоватьСкладыПоставщиковРасширеннаяПодсказка" id="7"/>
+						</CheckBoxField>
+						<Table name="СоответствияСклПост" id="8">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>СоответствияСклПост</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СоответствияСклПостКонтекстноеМеню" id="9"/>
+							<AutoCommandBar name="СоответствияСклПостКоманднаяПанель" id="10"/>
+							<ExtendedTooltip name="СоответствияСклПостРасширеннаяПодсказка" id="11"/>
+							<SearchStringAddition name="СоответствияСклПостСтрокаПоиска" id="12">
+								<AdditionSource>
+									<Item>СоответствияСклПост</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоответствияСклПостСтрокаПоискаКонтекстноеМеню" id="13"/>
+								<ExtendedTooltip name="СоответствияСклПостСтрокаПоискаРасширеннаяПодсказка" id="14"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СоответствияСклПостСостояниеПросмотра" id="15">
+								<AdditionSource>
+									<Item>СоответствияСклПост</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоответствияСклПостСостояниеПросмотраКонтекстноеМеню" id="16"/>
+								<ExtendedTooltip name="СоответствияСклПостСостояниеПросмотраРасширеннаяПодсказка" id="17"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СоответствияСклПостУправлениеПоиском" id="18">
+								<AdditionSource>
+									<Item>СоответствияСклПост</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СоответствияСклПостУправлениеПоискомКонтекстноеМеню" id="19"/>
+								<ExtendedTooltip name="СоответствияСклПостУправлениеПоискомРасширеннаяПодсказка" id="20"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<CheckBoxField name="СоответствияСклПостАктивность" id="27">
+									<DataPath>СоответствияСклПост.Активность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СоответствияСклПостАктивностьКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="СоответствияСклПостАктивностьРасширеннаяПодсказка" id="29"/>
+								</CheckBoxField>
+								<InputField name="СоответствияСклПостСклад" id="21">
+									<DataPath>СоответствияСклПост.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоответствияСклПостСкладКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="СоответствияСклПостСкладРасширеннаяПодсказка" id="23"/>
+								</InputField>
+								<InputField name="СоответствияСклПостКонтрагент" id="24">
+									<DataPath>СоответствияСклПост.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоответствияСклПостКонтрагентКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="СоответствияСклПостКонтрагентРасширеннаяПодсказка" id="26"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<Button name="Сохранить" id="30">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Сохранить</CommandName>
+							<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="31"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа3" id="32">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цены</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="33"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьКоэфициентВыгружаемойЦены" id="34">
+							<DataPath>ИспользоватьКоэффициентВыгружаемойЦены</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьКоэфициентВыгружаемойЦеныКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ИспользоватьКоэфициентВыгружаемойЦеныРасширеннаяПодсказка" id="36"/>
+						</CheckBoxField>
+						<InputField name="КоэффициентЦены" id="37">
+							<DataPath>КоэффициентЦены</DataPath>
+							<ContextMenu name="КоэффициентЦеныКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="КоэффициентЦеныРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<Button name="СохранитьНастройкиЦен" id="40">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СохранитьНастройкиЦен</CommandName>
+							<ExtendedTooltip name="СохранитьНастройкиЦенРасширеннаяПодсказка" id="41"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСлужебная" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа служебная</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа служебная</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСлужебнаяРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<InputField name="Магазин" id="46">
+							<DataPath>Магазин</DataPath>
+							<ContextMenu name="МагазинКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="48"/>
+						</InputField>
+						<Button name="ПолучитьАкт" id="44">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьАкт</CommandName>
+							<ExtendedTooltip name="ПолучитьАктРасширеннаяПодсказка" id="45"/>
+						</Button>
+						<Button name="ЗаполнитьЗаказВРег" id="49">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗаполнитьЗаказВРег</CommandName>
+							<ExtendedTooltip name="ЗаполнитьЗаказВРегРасширеннаяПодсказка" id="50"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа4" id="51">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="52"/>
+					<ChildItems>
+						<InputField name="ВыгружатьНольЕслиКоличествоМеньше" id="53">
+							<DataPath>ВыгружатьНольЕслиКоличествоМеньше</DataPath>
+							<ContextMenu name="ВыгружатьНольЕслиКоличествоМеньшеКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="ВыгружатьНольЕслиКоличествоМеньшеРасширеннаяПодсказка" id="55"/>
+						</InputField>
+						<Button name="СохранитьВыгружатьНольЕслиКоличествоМеньше" id="56">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СохранитьВыгружатьНольЕслиКоличествоМеньше</CommandName>
+							<ExtendedTooltip name="СохранитьВыгружатьНольЕслиКоличествоМеньшеРасширеннаяПодсказка" id="57"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_ОЗОН</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ИспользоватьСкладыПоставщиков" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать склады поставщиков</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоответствияСклПост" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СоответствияСклПост</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Склад" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Контрагент" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeId>8bd58127-5c17-4aef-ae30-b020e9b7f9a2</v8:TypeId>
+					</Type>
+				</Column>
+				<Column name="Активность" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ИспользоватьКоэффициентВыгружаемойЦены" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать коэффициент выгружаемой цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КоэффициентЦены" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коэффициент цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыгружатьНольЕслиКоличествоМеньше" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгружать ноль если количество меньше</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+		</Command>
+		<Command name="СохранитьНастройкиЦен" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки цен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки цен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройкиЦен</Action>
+		</Command>
+		<Command name="ПолучитьАкт" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить акт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить акт</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьАкт</Action>
+		</Command>
+		<Command name="ЗаполнитьЗаказВРег" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить заказ в рег</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить заказ в рег</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьЗаказВРег</Action>
+		</Command>
+		<Command name="СохранитьВыгружатьНольЕслиКоличествоМеньше" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить выгружать ноль если количество меньше</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить выгружать ноль если количество меньше</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьВыгружатьНольЕслиКоличествоМеньше</Action>
+		</Command>
+	</Commands>
+</Form>

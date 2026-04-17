@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<CommandsOrder>
+		<Command name="CommonCommand.UVmarket_ОбработкаЗаказов">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.UVmarket_ЗаказыИВыдача">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.UVmarket_Финансы">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+		<Command name="0:bd323507-31a1-45ca-9fa0-18f0278800df">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.UVmarket_Склад">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.UVmarket_ОбщиеНастройкиСММ">
+			<CommandGroup>CommandGroup.UVmarket_ГруппаКоманд</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.UVmarket_РабочийСтол.Subsystem.UVmarket_СберМегаМаркет.Subsystem.Uvmarket_РабочиеМеста</Subsystem>
+		<Subsystem>Subsystem.UVmarket_РабочийСтол.Subsystem.UVmarket_СберМегаМаркет.Subsystem.UVmarket_Настройки</Subsystem>
+	</SubsystemsOrder>
+	<GroupsOrder>
+		<Group>CommandGroup.UVmarket_ГруппаКоманд</Group>
+	</GroupsOrder>
+</CommandInterface>

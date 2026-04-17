@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтправлениеМП</dataPath>
+			<field>ОтправлениеМП</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗаказПродавца</dataPath>
+			<field>ЗаказПродавца</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КлассификаторМП</dataPath>
+			<field>КлассификаторМП</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>BaseZakaz</dataPath>
+			<field>BaseZakaz</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаДокумента</dataPath>
+			<field>СуммаДокумента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаКомиссии</dataPath>
+			<field>СуммаКомиссии</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма комиссии</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПоступленияНаРС</dataPath>
+			<field>СуммаПоступленияНаРС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма поступления на РС</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Заказ</dataPath>
+			<field>Заказ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Статус</dataPath>
+			<field>Статус</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСберМегаМаркет</dataPath>
+			<field>НомерСберМегаМаркет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер СберМегаМаркет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	goods_ФинансовыйОтчетСрезПоследних.Период КАК Период,
+	goods_ФинансовыйОтчетСрезПоследних.ЗаказПродавца КАК ЗаказПродавца,
+	СУММА(goods_ФинансовыйОтчетСрезПоследних.ДолгКомпании) КАК ДолгКомпании,
+	СУММА(goods_ФинансовыйОтчетСрезПоследних.ДолгПродавца) КАК ДолгПродавца
+ПОМЕСТИТЬ ВтФинОтчет
+ИЗ
+	РегистрСведений.goods_ФинансовыйОтчет.СрезПоследних(&amp;ГодЗаказов {(&amp;ГодЗаказов)}, ) КАК goods_ФинансовыйОтчетСрезПоследних
+
+СГРУППИРОВАТЬ ПО
+	goods_ФинансовыйОтчетСрезПоследних.Период,
+	goods_ФинансовыйОтчетСрезПоследних.ЗаказПродавца
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	goods_СоответствияЗаказовСрезПоследних.BaseZakaz КАК BaseZakaz,
+	goods_СоответствияЗаказовСрезПоследних.Период КАК Период,
+	ВтФинОтчет.ДолгКомпании КАК ДолгКомпании,
+	ВтФинОтчет.ДолгПродавца КАК ДолгПродавца,
+	goods_СоответствияЗаказовСрезПоследних.status КАК status,
+	goods_СоответствияЗаказовСрезПоследних.shipmentId КАК shipmentId
+ПОМЕСТИТЬ ВТ_СтатусИФин
+ИЗ
+	РегистрСведений.goods_СоответствияЗаказов.СрезПоследних(&amp;ГодЗаказов {(&amp;ГодЗаказов)}, ) КАК goods_СоответствияЗаказовСрезПоследних
+		ЛЕВОЕ СОЕДИНЕНИЕ ВтФинОтчет КАК ВтФинОтчет
+		ПО goods_СоответствияЗаказовСрезПоследних.BaseZakaz = ВтФинОтчет.ЗаказПродавца
+			И goods_СоответствияЗаказовСрезПоследних.Период = ВтФинОтчет.Период
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_СтатусИФин.shipmentId КАК НомерСберМегаМаркет,
+	ЗаказКлиента.Ссылка КАК Заказ,
+	ВТ_СтатусИФин.status КАК Статус,
+	ЗаказКлиента.СуммаДокумента КАК СуммаДокумента,
+	ВТ_СтатусИФин.ДолгПродавца КАК СуммаКомиссии,
+	ВТ_СтатусИФин.ДолгКомпании КАК СуммаПоступленияНаРС
+ИЗ
+	ВТ_СтатусИФин КАК ВТ_СтатусИФин
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаказКлиента КАК ЗаказКлиента
+		ПО ВТ_СтатусИФин.BaseZakaz = ЗаказКлиента.Номер
+			И (ВТ_СтатусИФин.Период = НАЧАЛОПЕРИОДА(ЗаказКлиента.Дата, ГОД))
+ГДЕ
+	ЗаказКлиента.Дата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+
+УПОРЯДОЧИТЬ ПО
+	ЗаказКлиента.Дата УБЫВ</query>
+	</dataSet>
+	<parameter>
+		<name>ГодЗаказов</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Год заказов</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерСберМегаМаркет</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Заказ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Статус</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаДокумента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаПоступленияНаРС</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаКомиссии</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ГодЗаказов</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>26dc93e8-2898-479c-9aa9-dbff57de026d</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДатаНачала</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>3bc86b0e-28ac-4bd3-b5c2-2970b474309a</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДатаОкончания</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>58db888e-3068-48e1-90e5-bcba17d8e594</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

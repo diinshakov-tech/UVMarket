@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="ПутьКФайлу" id="1">
+			<DataPath>ПутьКФайлу</DataPath>
+			<ChoiceButton>true</ChoiceButton>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПутьКФайлуКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПутьКФайлуРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="StartChoice">ПутьКФайлуНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа1" id="4">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<Button name="ЗаполнитьТаблицу" id="8">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗаполнитьТаблицу</CommandName>
+					<ExtendedTooltip name="ЗаполнитьТаблицуРасширеннаяПодсказка" id="9"/>
+				</Button>
+				<Button name="ЗаполнитьТаблицуБезЭксель" id="6">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗаполнитьТаблицуБезЭксель</CommandName>
+					<ExtendedTooltip name="ЗаполнитьТаблицуБезЭксельРасширеннаяПодсказка" id="7"/>
+				</Button>
+				<Button name="ПровестиАнализСверки" id="44">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПровестиАнализСверки</CommandName>
+					<ExtendedTooltip name="ПровестиАнализСверкиРасширеннаяПодсказка" id="45"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="51">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<Button name="СоздатьРеализации" id="46">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СоздатьРеализации</CommandName>
+					<ExtendedTooltip name="СоздатьРеализацииРасширеннаяПодсказка" id="47"/>
+				</Button>
+				<CheckBoxField name="НеПерезаписыватьРеализацию" id="53">
+					<DataPath>НеПерезаписыватьРеализацию</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не перезаписывать реализацию</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеПерезаписыватьРеализациюКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="НеПерезаписыватьРеализациюРасширеннаяПодсказка" id="55"/>
+				</CheckBoxField>
+				<CheckBoxField name="СоздаватьОбщуюРеализацию" id="56">
+					<DataPath>СоздаватьОбщуюРеализацию</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создавать общую реализацию</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СоздаватьОбщуюРеализациюКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="СоздаватьОбщуюРеализациюРасширеннаяПодсказка" id="58"/>
+				</CheckBoxField>
+				<CheckBoxField name="ОткрытьРеализациюБезПроведения" id="59">
+					<DataPath>ОткрытьРеализациюБезПроведения</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть реализацию без проведения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОткрытьРеализациюБезПроведенияКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ОткрытьРеализациюБезПроведенияРасширеннаяПодсказка" id="61"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТаблицаОтчетаExcel" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТаблицаОтчетаExcel</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаОтчетаExcelКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="ТаблицаОтчетаExcelКоманднаяПанель" id="12"/>
+			<ExtendedTooltip name="ТаблицаОтчетаExcelРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="ТаблицаОтчетаExcelСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>ТаблицаОтчетаExcel</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОтчетаExcelСтрокаПоискаКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ТаблицаОтчетаExcelСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаОтчетаExcelСостояниеПросмотра" id="17">
+				<AdditionSource>
+					<Item>ТаблицаОтчетаExcel</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОтчетаExcelСостояниеПросмотраКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ТаблицаОтчетаExcelСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаОтчетаExcelУправлениеПоиском" id="20">
+				<AdditionSource>
+					<Item>ТаблицаОтчетаExcel</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОтчетаExcelУправлениеПоискомКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="ТаблицаОтчетаExcelУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТаблицаОтчетаExcelНомерЗаказаММ" id="23">
+					<DataPath>ТаблицаОтчетаExcel.НомерЗаказаММ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelНомерЗаказаММКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelНомерЗаказаММРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelКодТовараПродавца" id="26">
+					<DataPath>ТаблицаОтчетаExcel.КодТовараПродавца</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelКодТовараПродавцаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelКодТовараПродавцаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelСтатусЗаказа" id="29">
+					<DataPath>ТаблицаОтчетаExcel.СтатусЗаказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelСтатусЗаказаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelСтатусЗаказаРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelДатаДоставки" id="35">
+					<DataPath>ТаблицаОтчетаExcel.ДатаДоставки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelДатаДоставкиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelДатаДоставкиРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelЦенаПродажи" id="38">
+					<DataPath>ТаблицаОтчетаExcel.ЦенаПродажи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelЦенаПродажиКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelЦенаПродажиРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelЗаказ" id="48">
+					<DataPath>ТаблицаОтчетаExcel.Заказ</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelЗаказКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelЗаказРасширеннаяПодсказка" id="50"/>
+				</InputField>
+				<InputField name="ТаблицаОтчетаExcelСтатусОбработкиСверки" id="41">
+					<DataPath>ТаблицаОтчетаExcel.СтатусОбработкиСверки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОтчетаExcelСтатусОбработкиСверкиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ТаблицаОтчетаExcelСтатусОбработкиСверкиРасширеннаяПодсказка" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ПутьКФайлу</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТаблицаОтчетаExcel" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица отчета excel</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерЗаказаММ" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер заказа ММ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КодТовараПродавца" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код товара продавца</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтатусЗаказа" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус заказа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаДоставки" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата доставки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаПродажи" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена продажи</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтатусОбработкиСверки" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус обработки сверки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Заказ" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="НеПерезаписыватьРеализацию" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не перезаписывать реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>НеПерезаписыватьРеализацию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ОткрытьРеализациюБезПроведения" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть реализацию без проведения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ОткрытьРеализациюБезПроведения</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СоздаватьОбщуюРеализацию" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать общую реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>СоздаватьОбщуюРеализацию</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьТаблицу" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить таблицу (excel)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить таблицу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТаблицу</Action>
+		</Command>
+		<Command name="ЗаполнитьТаблицуБезЭксель" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить таблицу (без excel)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить таблицу без эксель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТаблицуБезЭксель</Action>
+		</Command>
+		<Command name="ПровестиАнализСверки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Провести анализ сверки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Провести анализ сверки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПровестиАнализСверки</Action>
+		</Command>
+		<Command name="СоздатьРеализации" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать реализации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать реализации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьРеализации</Action>
+		</Command>
+	</Commands>
+</Form>

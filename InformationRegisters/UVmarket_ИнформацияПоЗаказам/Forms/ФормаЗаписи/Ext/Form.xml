@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Период" id="1">
+			<DataPath>Запись.Period</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Заказ" id="4">
+			<DataPath>Запись.Заказ</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЗаказКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ЗаказРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="shipmentId" id="7">
+			<DataPath>Запись.shipmentId</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="shipmentIdКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="shipmentIdРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Магазин" id="10">
+			<DataPath>Запись.Магазин</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="status" id="13">
+			<DataPath>Запись.status</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="statusКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="statusРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="userStatus" id="16">
+			<DataPath>Запись.userStatus</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="userStatusКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="userStatusРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="МаркетПлейс" id="19">
+			<DataPath>Запись.МаркетПлейс</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МаркетПлейсКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="МаркетПлейсРасширеннаяПодсказка" id="21"/>
+			<Events>
+				<Event name="OnChange">МаркетПлейсПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Поставка" id="22">
+			<DataPath>Запись.Поставка</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПоставкаКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ПоставкаРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="ШКпоставкиbase64" id="25">
+			<DataPath>Запись.ШКпоставкиbase64</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ШКпоставкиbase64КонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ШКпоставкиbase64РасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="UVmarket_GUID" id="28">
+			<DataPath>Запись.UVmarket_GUID</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="UVmarket_GUIDКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="UVmarket_GUIDРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<CheckBoxField name="НеобходимоПровести" id="73">
+			<DataPath>Запись.НеобходимоПровести</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НеобходимоПровестиКонтекстноеМеню" id="74"/>
+			<ExtendedTooltip name="НеобходимоПровестиРасширеннаяПодсказка" id="75"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПоставкаЗагружена" id="31">
+			<DataPath>Запись.ПоставкаЗагружена</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоставкаЗагруженаКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ПоставкаЗагруженаРасширеннаяПодсказка" id="33"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПоставкаЗагруженаРасшифровка" id="34">
+			<DataPath>Запись.ПоставкаЗагруженаРасшифровка</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоставкаЗагруженаРасшифровкаКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ПоставкаЗагруженаРасшифровкаРасширеннаяПодсказка" id="36"/>
+		</CheckBoxField>
+		<CheckBoxField name="НужноОбновить" id="37">
+			<DataPath>Запись.НужноОбновить</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НужноОбновитьКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="НужноОбновитьРасширеннаяПодсказка" id="39"/>
+		</CheckBoxField>
+		<CheckBoxField name="СозданаДоставка" id="40">
+			<DataPath>Запись.СозданаДоставка</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="СозданаДоставкаКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="СозданаДоставкаРасширеннаяПодсказка" id="42"/>
+		</CheckBoxField>
+		<CheckBoxField name="КонтактнаяИнформацияПолучена" id="67">
+			<DataPath>Запись.КонтактнаяИнформацияПолучена</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="КонтактнаяИнформацияПолученаКонтекстноеМеню" id="68"/>
+			<ExtendedTooltip name="КонтактнаяИнформацияПолученаРасширеннаяПодсказка" id="69"/>
+		</CheckBoxField>
+		<InputField name="ДатаОткрытияПоставки" id="43">
+			<DataPath>Запись.ДатаОткрытияПоставки</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаОткрытияПоставкиКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ДатаОткрытияПоставкиРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<InputField name="ПунктВыдачи" id="49">
+			<DataPath>Запись.ПунктВыдачи</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПунктВыдачиКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="ПунктВыдачиРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<CheckBoxField name="ЭтикеткаЗагруженаНаФТП" id="46">
+			<DataPath>Запись.ЭтикеткаЗагруженаНаФТП</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЭтикеткаЗагруженаНаФТПКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="ЭтикеткаЗагруженаНаФТПРасширеннаяПодсказка" id="48"/>
+		</CheckBoxField>
+		<InputField name="ДатаИзмененияСтатуса" id="52">
+			<DataPath>Запись.ДатаИзмененияСтатуса</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаИзмененияСтатусаКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="ДатаИзмененияСтатусаРасширеннаяПодсказка" id="54"/>
+		</InputField>
+		<InputField name="ДопЗнч" id="55">
+			<DataPath>Запись.ДопЗнч</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДопЗнчКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="ДопЗнчРасширеннаяПодсказка" id="57"/>
+		</InputField>
+		<InputField name="ДопЗнч1" id="58">
+			<DataPath>Запись.ДопЗнч1</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДопЗнч1КонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="ДопЗнч1РасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="ДопЗнч2" id="61">
+			<DataPath>Запись.ДопЗнч2</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДопЗнч2КонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ДопЗнч2РасширеннаяПодсказка" id="63"/>
+		</InputField>
+		<InputField name="ДопЗнч3" id="64">
+			<DataPath>Запись.ДопЗнч3</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДопЗнч3КонтекстноеМеню" id="65"/>
+			<ExtendedTooltip name="ДопЗнч3РасширеннаяПодсказка" id="66"/>
+		</InputField>
+		<InputField name="НомерПеремещенияПослеОтмены" id="70">
+			<DataPath>Запись.НомерПеремещенияПослеОтмены</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерПеремещенияПослеОтменыКонтекстноеМеню" id="71"/>
+			<ExtendedTooltip name="НомерПеремещенияПослеОтменыРасширеннаяПодсказка" id="72"/>
+		</InputField>
+		<InputField name="ГрузовоеМесто" id="76">
+			<DataPath>Запись.ГрузовоеМесто</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ГрузовоеМестоКонтекстноеМеню" id="77"/>
+			<ExtendedTooltip name="ГрузовоеМестоРасширеннаяПодсказка" id="78"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.UVmarket_ИнформацияПоЗаказам</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

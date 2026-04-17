@@ -1,0 +1,2618 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Отчет по "Рекламным кампаниям"</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа2" id="161">
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="162"/>
+			<ChildItems>
+				<Page name="СтраницаОсновное" id="163">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отчет</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основное</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОсновноеРасширеннаяПодсказка" id="164"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="1">
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>style:ReportHeaderBackColor</BackColor>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="2"/>
+							<ChildItems>
+								<InputField name="ПериодОбработки" id="3">
+									<DataPath>ПериодОбработки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Период</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПериодОбработкиКонтекстноеМеню" id="4"/>
+									<ExtendedTooltip name="ПериодОбработкиРасширеннаяПодсказка" id="5"/>
+								</InputField>
+								<InputField name="Номенклатура" id="6">
+									<DataPath>Номенклатура</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="НоменклатураКонтекстноеМеню" id="7"/>
+									<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="8"/>
+								</InputField>
+								<InputField name="Производитель" id="241">
+									<DataPath>Производитель</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПроизводительКонтекстноеМеню" id="242"/>
+									<ExtendedTooltip name="ПроизводительРасширеннаяПодсказка" id="243"/>
+									<Events>
+										<Event name="StartChoice">ПроизводительНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<InputField name="Показатели" id="238">
+									<DataPath>Показатели</DataPath>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Расширенные значения</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">1</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Итоговые значения</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">2</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="ПоказателиКонтекстноеМеню" id="239"/>
+									<ExtendedTooltip name="ПоказателиРасширеннаяПодсказка" id="240"/>
+									<Events>
+										<Event name="OnChange">ПоказателиПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТЗ" id="9">
+							<Representation>List</Representation>
+							<HeaderHeight>2</HeaderHeight>
+							<Footer>true</Footer>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТЗ</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТЗКонтекстноеМеню" id="10"/>
+							<AutoCommandBar name="ТЗКоманднаяПанель" id="11">
+								<ChildItems>
+									<Button name="ФормаСформировать" id="157">
+										<Type>CommandBarButton</Type>
+										<DefaultButton>true</DefaultButton>
+										<CommandName>Form.Command.Сформировать</CommandName>
+										<ExtendedTooltip name="ФормаСформироватьРасширеннаяПодсказка" id="158"/>
+									</Button>
+									<Button name="ТЗОбновитьДанныеПоАПИ" id="234">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьДанныеПоАПИ</CommandName>
+										<ExtendedTooltip name="ТЗОбновитьДанныеПоАПИРасширеннаяПодсказка" id="235"/>
+									</Button>
+									<Button name="ТЗОбновитьЦены" id="236">
+										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
+										<CommandName>Form.Command.ОбновитьЦены</CommandName>
+										<ExtendedTooltip name="ТЗОбновитьЦеныРасширеннаяПодсказка" id="237"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТЗРасширеннаяПодсказка" id="12"/>
+							<SearchStringAddition name="ТЗСтрокаПоиска" id="13">
+								<AdditionSource>
+									<Item>ТЗ</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЗСтрокаПоискаКонтекстноеМеню" id="14"/>
+								<ExtendedTooltip name="ТЗСтрокаПоискаРасширеннаяПодсказка" id="15"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТЗСостояниеПросмотра" id="16">
+								<AdditionSource>
+									<Item>ТЗ</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЗСостояниеПросмотраКонтекстноеМеню" id="17"/>
+								<ExtendedTooltip name="ТЗСостояниеПросмотраРасширеннаяПодсказка" id="18"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТЗУправлениеПоиском" id="19">
+								<AdditionSource>
+									<Item>ТЗ</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЗУправлениеПоискомКонтекстноеМеню" id="20"/>
+								<ExtendedTooltip name="ТЗУправлениеПоискомРасширеннаяПодсказка" id="21"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnEditEnd">ТЗПриОкончанииРедактирования</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ТЗid" id="213">
+									<DataPath>ТЗ.АртикулМП</DataPath>
+									<TitleBackColor>#81D581</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>10</Width>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗidКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="ТЗidРасширеннаяПодсказка" id="215"/>
+								</InputField>
+								<InputField name="ТЗНоменклатура" id="207">
+									<DataPath>ТЗ.Номенклатура</DataPath>
+									<TitleBackColor>#81D581</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗНоменклатураКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="ТЗНоменклатураРасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<InputField name="ТЗХарактеристика" id="210">
+									<DataPath>ТЗ.Характеристика</DataPath>
+									<TitleBackColor>#81D581</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗХарактеристикаКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="ТЗХарактеристикаРасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="ТЗДата" id="22">
+									<DataPath>ТЗ.Дата</DataPath>
+									<TitleBackColor>#81D581</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗДатаКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ТЗДатаРасширеннаяПодсказка" id="24"/>
+								</InputField>
+								<InputField name="ТЗПереходы" id="25">
+									<DataPath>ТЗ.Переходы</DataPath>
+									<TitleBackColor>web:LightPink</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПереходыКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="ТЗПереходыРасширеннаяПодсказка" id="27"/>
+								</InputField>
+								<InputField name="ТЗКорзины" id="28">
+									<DataPath>ТЗ.Корзины</DataPath>
+									<TitleBackColor>web:LightPink</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКорзиныКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ТЗКорзиныРасширеннаяПодсказка" id="30"/>
+								</InputField>
+								<InputField name="ТЗЗаказы" id="31">
+									<DataPath>ТЗ.Заказы</DataPath>
+									<TitleBackColor>web:LightPink</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗЗаказыКонтекстноеМеню" id="32"/>
+									<ExtendedTooltip name="ТЗЗаказыРасширеннаяПодсказка" id="33"/>
+								</InputField>
+								<InputField name="ТЗВыкупы" id="34">
+									<DataPath>ТЗ.Выкупы</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗВыкупыКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ТЗВыкупыРасширеннаяПодсказка" id="36"/>
+									<Events>
+										<Event name="OnChange">ТЗВыкупыПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ТЗСклады" id="37">
+									<DataPath>ТЗ.Склады</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСкладыКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ТЗСкладыРасширеннаяПодсказка" id="39"/>
+									<Events>
+										<Event name="OnChange">ТЗСкладыПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ТЗРейтинг" id="225">
+									<DataPath>ТЗ.Рейтинг</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗРейтингКонтекстноеМеню" id="226"/>
+									<ExtendedTooltip name="ТЗРейтингРасширеннаяПодсказка" id="227"/>
+								</InputField>
+								<InputField name="ТЗОтзывы" id="222">
+									<DataPath>ТЗ.Отзывы</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗОтзывыКонтекстноеМеню" id="223"/>
+									<ExtendedTooltip name="ТЗОтзывыРасширеннаяПодсказка" id="224"/>
+								</InputField>
+								<InputField name="ТЗCRP" id="40">
+									<DataPath>ТЗ.CRP</DataPath>
+									<TitleBackColor>#90FF2F</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗCRPКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="ТЗCRPРасширеннаяПодсказка" id="42"/>
+								</InputField>
+								<InputField name="ТЗCRPч" id="43">
+									<DataPath>ТЗ.CRPч</DataPath>
+									<TitleBackColor>#90FF2F</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗCRPчКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ТЗCRPчРасширеннаяПодсказка" id="45"/>
+								</InputField>
+								<InputField name="ТЗКВКорз" id="46">
+									<DataPath>ТЗ.КВКорз</DataPath>
+									<TitleBackColor>#90FF2F</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВКорзКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ТЗКВКорзРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ТЗКВЗаказ" id="49">
+									<DataPath>ТЗ.КВЗаказ</DataPath>
+									<TitleBackColor>#90FF2F</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВЗаказКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="ТЗКВЗаказРасширеннаяПодсказка" id="51"/>
+								</InputField>
+								<InputField name="ТЗВидимость" id="52">
+									<DataPath>ТЗ.Видимость</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗВидимостьКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ТЗВидимостьРасширеннаяПодсказка" id="54"/>
+								</InputField>
+								<InputField name="ТЗБюджетПоиска" id="55">
+									<DataPath>ТЗ.БюджетПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗБюджетПоискаКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="ТЗБюджетПоискаРасширеннаяПодсказка" id="57"/>
+								</InputField>
+								<InputField name="ТЗПоказыПоиска" id="58">
+									<DataPath>ТЗ.ПоказыПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПоказыПоискаКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ТЗПоказыПоискаРасширеннаяПодсказка" id="60"/>
+								</InputField>
+								<InputField name="ТЗПереходыПоиска" id="61">
+									<DataPath>ТЗ.ПереходыПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПереходыПоискаКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="ТЗПереходыПоискаРасширеннаяПодсказка" id="63"/>
+								</InputField>
+								<InputField name="ТЗСтавкаПоиска" id="64">
+									<DataPath>ТЗ.СтавкаПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтавкаПоискаКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ТЗСтавкаПоискаРасширеннаяПодсказка" id="66"/>
+								</InputField>
+								<InputField name="ТЗCTRПоиска" id="67">
+									<DataPath>ТЗ.CTRПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗCTRПоискаКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ТЗCTRПоискаРасширеннаяПодсказка" id="69"/>
+								</InputField>
+								<InputField name="ТЗCRCПоиска" id="70">
+									<DataPath>ТЗ.CRCПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗCRCПоискаКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ТЗCRCПоискаРасширеннаяПодсказка" id="72"/>
+								</InputField>
+								<InputField name="ТЗЗаказовПоиска" id="73">
+									<DataPath>ТЗ.ЗаказовПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЗаказовПоискаКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="ТЗЗаказовПоискаРасширеннаяПодсказка" id="75"/>
+								</InputField>
+								<InputField name="ТЗКВКорзПоиска" id="244">
+									<DataPath>ТЗ.КВКорзПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВКорзПоискаКонтекстноеМеню" id="245"/>
+									<ExtendedTooltip name="ТЗКВКорзПоискаРасширеннаяПодсказка" id="246"/>
+								</InputField>
+								<InputField name="ТЗКорзиныРКПоиска" id="247">
+									<DataPath>ТЗ.КорзиныРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКорзиныРКПоискаКонтекстноеМеню" id="248"/>
+									<ExtendedTooltip name="ТЗКорзиныРКПоискаРасширеннаяПодсказка" id="249"/>
+								</InputField>
+								<InputField name="ТЗСтоимостьКорзиныИзРКПоиска" id="250">
+									<DataPath>ТЗ.СтоимостьКорзиныИзРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтоимостьКорзиныИзРКПоискаКонтекстноеМеню" id="251"/>
+									<ExtendedTooltip name="ТЗСтоимостьКорзиныИзРКПоискаРасширеннаяПодсказка" id="252"/>
+								</InputField>
+								<InputField name="ТЗМАХСтоимостьКорзиныИзРКПоиска" id="253">
+									<DataPath>ТЗ.МАХСтоимостьКорзиныИзРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМАХСтоимостьКорзиныИзРКПоискаКонтекстноеМеню" id="254"/>
+									<ExtendedTooltip name="ТЗМАХСтоимостьКорзиныИзРКПоискаРасширеннаяПодсказка" id="255"/>
+								</InputField>
+								<InputField name="ТЗКВЗаказПоиска" id="256">
+									<DataPath>ТЗ.КВЗаказПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВЗаказПоискаКонтекстноеМеню" id="257"/>
+									<ExtendedTooltip name="ТЗКВЗаказПоискаРасширеннаяПодсказка" id="258"/>
+								</InputField>
+								<InputField name="ТЗЗаказыРКПоиска" id="259">
+									<DataPath>ТЗ.ЗаказыРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЗаказыРКПоискаКонтекстноеМеню" id="260"/>
+									<ExtendedTooltip name="ТЗЗаказыРКПоискаРасширеннаяПодсказка" id="261"/>
+								</InputField>
+								<InputField name="ТЗСтоимостьЗаказаИзРКПоиска" id="262">
+									<DataPath>ТЗ.СтоимостьЗаказаИзРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтоимостьЗаказаИзРКПоискаКонтекстноеМеню" id="263"/>
+									<ExtendedTooltip name="ТЗСтоимостьЗаказаИзРКПоискаРасширеннаяПодсказка" id="264"/>
+								</InputField>
+								<InputField name="ТЗМАХСтоимостьЗаказаИзРКПоиска" id="265">
+									<DataPath>ТЗ.МАХСтоимостьЗаказаИзРКПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМАХСтоимостьЗаказаИзРКПоискаКонтекстноеМеню" id="266"/>
+									<ExtendedTooltip name="ТЗМАХСтоимостьЗаказаИзРКПоискаРасширеннаяПодсказка" id="267"/>
+								</InputField>
+								<InputField name="ТЗДРРПоиска" id="76">
+									<DataPath>ТЗ.ДРРПоиска</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗДРРПоискаКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="ТЗДРРПоискаРасширеннаяПодсказка" id="78"/>
+								</InputField>
+								<InputField name="ТЗПроцентПоискаАвто" id="292">
+									<DataPath>ТЗ.ПроцентПоискаАвто</DataPath>
+									<TitleBackColor>#84A3FF</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПроцентПоискаАвтоКонтекстноеМеню" id="293"/>
+									<ExtendedTooltip name="ТЗПроцентПоискаАвтоРасширеннаяПодсказка" id="294"/>
+								</InputField>
+								<InputField name="ТЗБюджетАвто" id="79">
+									<DataPath>ТЗ.БюджетАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗБюджетАвтоКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="ТЗБюджетАвтоРасширеннаяПодсказка" id="81"/>
+								</InputField>
+								<InputField name="ТЗПоказыАвто" id="82">
+									<DataPath>ТЗ.ПоказыАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПоказыАвтоКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="ТЗПоказыАвтоРасширеннаяПодсказка" id="84"/>
+								</InputField>
+								<InputField name="ТЗПереходыАвто" id="85">
+									<DataPath>ТЗ.ПереходыАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПереходыАвтоКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="ТЗПереходыАвтоРасширеннаяПодсказка" id="87"/>
+								</InputField>
+								<InputField name="ТЗСтавкаАвто" id="88">
+									<DataPath>ТЗ.СтавкаАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтавкаАвтоКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ТЗСтавкаАвтоРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="ТЗCTRАвто" id="91">
+									<DataPath>ТЗ.CTRАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗCTRАвтоКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ТЗCTRАвтоРасширеннаяПодсказка" id="93"/>
+								</InputField>
+								<InputField name="ТЗCRCАвто" id="94">
+									<DataPath>ТЗ.CRCАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗCRCАвтоКонтекстноеМеню" id="95"/>
+									<ExtendedTooltip name="ТЗCRCАвтоРасширеннаяПодсказка" id="96"/>
+								</InputField>
+								<InputField name="ТЗЗаказовАвто" id="97">
+									<DataPath>ТЗ.ЗаказовАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЗаказовАвтоКонтекстноеМеню" id="98"/>
+									<ExtendedTooltip name="ТЗЗаказовАвтоРасширеннаяПодсказка" id="99"/>
+								</InputField>
+								<InputField name="ТЗКВКорзАвто" id="268">
+									<DataPath>ТЗ.КВКорзАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВКорзАвтоКонтекстноеМеню" id="269"/>
+									<ExtendedTooltip name="ТЗКВКорзАвтоРасширеннаяПодсказка" id="270"/>
+								</InputField>
+								<InputField name="ТЗКорзиныРКАвто" id="271">
+									<DataPath>ТЗ.КорзиныРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКорзиныРКАвтоКонтекстноеМеню" id="272"/>
+									<ExtendedTooltip name="ТЗКорзиныРКАвтоРасширеннаяПодсказка" id="273"/>
+								</InputField>
+								<InputField name="ТЗСтоимостьКорзиныИзРКАвто" id="274">
+									<DataPath>ТЗ.СтоимостьКорзиныИзРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтоимостьКорзиныИзРКАвтоКонтекстноеМеню" id="275"/>
+									<ExtendedTooltip name="ТЗСтоимостьКорзиныИзРКАвтоРасширеннаяПодсказка" id="276"/>
+								</InputField>
+								<InputField name="ТЗМАХСтоимостьКорзиныИзРКАвто" id="277">
+									<DataPath>ТЗ.МАХСтоимостьКорзиныИзРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМАХСтоимостьКорзиныИзРКАвтоКонтекстноеМеню" id="278"/>
+									<ExtendedTooltip name="ТЗМАХСтоимостьКорзиныИзРКАвтоРасширеннаяПодсказка" id="279"/>
+								</InputField>
+								<InputField name="ТЗКВЗаказАвто" id="280">
+									<DataPath>ТЗ.КВЗаказАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКВЗаказАвтоКонтекстноеМеню" id="281"/>
+									<ExtendedTooltip name="ТЗКВЗаказАвтоРасширеннаяПодсказка" id="282"/>
+								</InputField>
+								<InputField name="ТЗЗаказыРКАвто" id="283">
+									<DataPath>ТЗ.ЗаказыРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЗаказыРКАвтоКонтекстноеМеню" id="284"/>
+									<ExtendedTooltip name="ТЗЗаказыРКАвтоРасширеннаяПодсказка" id="285"/>
+								</InputField>
+								<InputField name="ТЗСтоимостьЗаказаИзРКАвто" id="286">
+									<DataPath>ТЗ.СтоимостьЗаказаИзРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСтоимостьЗаказаИзРКАвтоКонтекстноеМеню" id="287"/>
+									<ExtendedTooltip name="ТЗСтоимостьЗаказаИзРКАвтоРасширеннаяПодсказка" id="288"/>
+								</InputField>
+								<InputField name="ТЗМАХСтоимостьЗаказаИзРКАвто" id="289">
+									<DataPath>ТЗ.МАХСтоимостьЗаказаИзРКАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМАХСтоимостьЗаказаИзРКАвтоКонтекстноеМеню" id="290"/>
+									<ExtendedTooltip name="ТЗМАХСтоимостьЗаказаИзРКАвтоРасширеннаяПодсказка" id="291"/>
+								</InputField>
+								<InputField name="ТЗДРРАвто" id="100">
+									<DataPath>ТЗ.ДРРАвто</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗДРРАвтоКонтекстноеМеню" id="101"/>
+									<ExtendedTooltip name="ТЗДРРАвтоРасширеннаяПодсказка" id="102"/>
+								</InputField>
+								<InputField name="ТЗПроцентАвтоПоиска" id="295">
+									<DataPath>ТЗ.ПроцентАвтоПоиска</DataPath>
+									<TitleBackColor>#FFDC80</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПроцентАвтоПоискаКонтекстноеМеню" id="296"/>
+									<ExtendedTooltip name="ТЗПроцентАвтоПоискаРасширеннаяПодсказка" id="297"/>
+								</InputField>
+								<InputField name="ТЗДРРОбщий" id="103">
+									<DataPath>ТЗ.ДРРОбщий</DataPath>
+									<TitleBackColor>#90FF2F</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗДРРОбщийКонтекстноеМеню" id="104"/>
+									<ExtendedTooltip name="ТЗДРРОбщийРасширеннаяПодсказка" id="105"/>
+								</InputField>
+								<InputField name="ТЗКомментарий" id="106">
+									<DataPath>ТЗ.Комментарий</DataPath>
+									<TitleBackColor>style:NavigationColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКомментарийКонтекстноеМеню" id="107"/>
+									<ExtendedTooltip name="ТЗКомментарийРасширеннаяПодсказка" id="108"/>
+									<Events>
+										<Event name="OnChange">ТЗКомментарийПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ТЗЗаказыРуб" id="109">
+									<DataPath>ТЗ.ЗаказыРуб</DataPath>
+									<TitleBackColor>#22D758</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЗаказыРубКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ТЗЗаказыРубРасширеннаяПодсказка" id="111"/>
+								</InputField>
+								<InputField name="ТЗВыкупыРуб" id="112">
+									<DataPath>ТЗ.ВыкупыРуб</DataPath>
+									<TitleBackColor>#22D758</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗВыкупыРубКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ТЗВыкупыРубРасширеннаяПодсказка" id="114"/>
+								</InputField>
+								<InputField name="ТЗМаркетингРуб" id="115">
+									<DataPath>ТЗ.МаркетингРуб</DataPath>
+									<TitleBackColor>#22D758</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМаркетингРубКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="ТЗМаркетингРубРасширеннаяПодсказка" id="117"/>
+								</InputField>
+								<InputField name="ТЗМаржа" id="118">
+									<DataPath>ТЗ.Маржа</DataPath>
+									<TitleBackColor>#22D758</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗМаржаКонтекстноеМеню" id="119"/>
+									<ExtendedTooltip name="ТЗМаржаРасширеннаяПодсказка" id="120"/>
+								</InputField>
+								<InputField name="ТЗПрибыль" id="121">
+									<DataPath>ТЗ.Прибыль</DataPath>
+									<TitleBackColor>#22D758</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ContextMenu name="ТЗПрибыльКонтекстноеМеню" id="122"/>
+									<ExtendedTooltip name="ТЗПрибыльРасширеннаяПодсказка" id="123"/>
+								</InputField>
+								<InputField name="ТЗМаржаПроцент" id="298">
+									<DataPath>ТЗ.МаржаПроцент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМаржаПроцентКонтекстноеМеню" id="299"/>
+									<ExtendedTooltip name="ТЗМаржаПроцентРасширеннаяПодсказка" id="300"/>
+								</InputField>
+								<InputField name="ТЗМаржаБезРекламы" id="301">
+									<DataPath>ТЗ.МаржаБезРекламы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗМаржаБезРекламыКонтекстноеМеню" id="302"/>
+									<ExtendedTooltip name="ТЗМаржаБезРекламыРасширеннаяПодсказка" id="303"/>
+								</InputField>
+								<InputField name="ТЗЦена" id="124">
+									<DataPath>ТЗ.Цена</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЦенаКонтекстноеМеню" id="125"/>
+									<ExtendedTooltip name="ТЗЦенаРасширеннаяПодсказка" id="126"/>
+								</InputField>
+								<InputField name="ТЗСкидкаWB" id="127">
+									<DataPath>ТЗ.СкидкаWB</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСкидкаWBКонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ТЗСкидкаWBРасширеннаяПодсказка" id="129"/>
+								</InputField>
+								<InputField name="ТЗЦенасСПП" id="130">
+									<DataPath>ТЗ.ЦенасСПП</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЦенасСППКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ТЗЦенасСППРасширеннаяПодсказка" id="132"/>
+								</InputField>
+								<InputField name="ТЗСкидкаКош" id="133">
+									<DataPath>ТЗ.СкидкаКош</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗСкидкаКошКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="ТЗСкидкаКошРасширеннаяПодсказка" id="135"/>
+								</InputField>
+								<InputField name="ТЗЦенаКл" id="136">
+									<DataPath>ТЗ.ЦенаКл</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЦенаКлКонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="ТЗЦенаКлРасширеннаяПодсказка" id="138"/>
+								</InputField>
+								<InputField name="ТЗРРЦ" id="231">
+									<DataPath>ТЗ.РРЦ</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗРРЦКонтекстноеМеню" id="232"/>
+									<ExtendedTooltip name="ТЗРРЦРасширеннаяПодсказка" id="233"/>
+									<Events>
+										<Event name="OnChange">ТЗРРЦПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ТЗСС" id="139">
+									<DataPath>ТЗ.СС</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗССКонтекстноеМеню" id="140"/>
+									<ExtendedTooltip name="ТЗССРасширеннаяПодсказка" id="141"/>
+								</InputField>
+								<InputField name="ТЗЛогистика" id="142">
+									<DataPath>ТЗ.Логистика</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗЛогистикаКонтекстноеМеню" id="143"/>
+									<ExtendedTooltip name="ТЗЛогистикаРасширеннаяПодсказка" id="144"/>
+								</InputField>
+								<InputField name="ТЗКомиссия" id="145">
+									<DataPath>ТЗ.Комиссия</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗКомиссияКонтекстноеМеню" id="146"/>
+									<ExtendedTooltip name="ТЗКомиссияРасширеннаяПодсказка" id="147"/>
+								</InputField>
+								<InputField name="ТЗНалог" id="148">
+									<DataPath>ТЗ.Налог</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗНалогКонтекстноеМеню" id="149"/>
+									<ExtendedTooltip name="ТЗНалогРасширеннаяПодсказка" id="150"/>
+								</InputField>
+								<InputField name="ТЗПроцентВыкупа" id="151">
+									<DataPath>ТЗ.ПроцентВыкупа</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗПроцентВыкупаКонтекстноеМеню" id="152"/>
+									<ExtendedTooltip name="ТЗПроцентВыкупаРасширеннаяПодсказка" id="153"/>
+								</InputField>
+								<InputField name="ТЗРасходНа1Раздачу" id="154">
+									<DataPath>ТЗ.РасходНа1Раздачу</DataPath>
+									<TitleBackColor>web:Gainsboro</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТЗРасходНа1РаздачуКонтекстноеМеню" id="155"/>
+									<ExtendedTooltip name="ТЗРасходНа1РаздачуРасширеннаяПодсказка" id="156"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройки" id="165">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаНастройкиРасширеннаяПодсказка" id="166"/>
+					<ChildItems>
+						<InputField name="Магазин" id="202">
+							<DataPath>Магазин</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="МагазинКонтекстноеМеню" id="203"/>
+							<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="204"/>
+							<Events>
+								<Event name="OnChange">МагазинПриИзменении</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="Группа6" id="200">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="201"/>
+							<ChildItems>
+								<UsualGroup name="Группа4" id="175">
+									<Group>AlwaysHorizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="176"/>
+									<ChildItems>
+										<InputField name="Комиссия" id="185">
+											<DataPath>Комиссия</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="КомиссияКонтекстноеМеню" id="186"/>
+											<ExtendedTooltip name="КомиссияРасширеннаяПодсказка" id="187"/>
+										</InputField>
+										<InputField name="Налог" id="188">
+											<DataPath>Налог</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="НалогКонтекстноеМеню" id="189"/>
+											<ExtendedTooltip name="НалогРасширеннаяПодсказка" id="190"/>
+										</InputField>
+										<InputField name="СкидкаКош" id="169">
+											<DataPath>СкидкаКош</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Скидка кош, %</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="СкидкаКошКонтекстноеМеню" id="170"/>
+											<ExtendedTooltip name="СкидкаКошРасширеннаяПодсказка" id="171"/>
+										</InputField>
+										<InputField name="ПроцентВыкупа" id="191">
+											<DataPath>ПроцентВыкупа</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПроцентВыкупаКонтекстноеМеню" id="192"/>
+											<ExtendedTooltip name="ПроцентВыкупаРасширеннаяПодсказка" id="193"/>
+											<Events>
+												<Event name="OnChange">ПроцентВыкупаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="Логистика" id="177">
+											<DataPath>Логистика</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ЛогистикаКонтекстноеМеню" id="178"/>
+											<ExtendedTooltip name="ЛогистикаРасширеннаяПодсказка" id="179"/>
+											<Events>
+												<Event name="OnChange">ЛогистикаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа5" id="183">
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="184"/>
+								</UsualGroup>
+								<UsualGroup name="Группа3" id="167">
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="168"/>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ВидЦенСС" id="194">
+							<DataPath>ВидЦенСС</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидЦенССКонтекстноеМеню" id="195"/>
+							<ExtendedTooltip name="ВидЦенССРасширеннаяПодсказка" id="196"/>
+						</InputField>
+						<InputField name="ВидЦенРасходНа1Раздачу" id="197">
+							<DataPath>ВидЦенРасходНа1Раздачу</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид цен расход на 1 раздачу</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидЦенРасходНа1РаздачуКонтекстноеМеню" id="198"/>
+							<ExtendedTooltip name="ВидЦенРасходНа1РаздачуРасширеннаяПодсказка" id="199"/>
+						</InputField>
+						<InputField name="ВидЦенЛогистика" id="216">
+							<DataPath>ВидЦенЛогистика</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидЦенЛогистикаКонтекстноеМеню" id="217"/>
+							<ExtendedTooltip name="ВидЦенЛогистикаРасширеннаяПодсказка" id="218"/>
+							<Events>
+								<Event name="OnChange">ВидЦенЛогистикаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ВидЦенПроцентВыкупа" id="219">
+							<DataPath>ВидЦенПроцентВыкупа</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидЦенПроцентВыкупаКонтекстноеМеню" id="220"/>
+							<ExtendedTooltip name="ВидЦенПроцентВыкупаРасширеннаяПодсказка" id="221"/>
+							<Events>
+								<Event name="OnChange">ВидЦенПроцентВыкупаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ВидЦенРРЦ" id="228">
+							<DataPath>ВидЦенРРЦ</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидЦенРРЦКонтекстноеМеню" id="229"/>
+							<ExtendedTooltip name="ВидЦенРРЦРасширеннаяПодсказка" id="230"/>
+						</InputField>
+						<Button name="СохранитьНастройки" id="205">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СохранитьНастройки</CommandName>
+							<ExtendedTooltip name="СохранитьНастройкиРасширеннаяПодсказка" id="206"/>
+						</Button>
+						<Button name="ФормаПолучитьРК" id="159">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьРК</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить данные рекламных кампаний</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ФормаПолучитьРКРасширеннаяПодсказка" id="160"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Номенклатура" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+			<Save>
+				<Field>Номенклатура</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПериодОбработки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период обработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПериодОбработки</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТЗ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЗ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Дата" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Переходы" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Переходы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Корзины" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Корзины</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Заказы" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Выкупы" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выкупы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Склады" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CRP" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CRP</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CRPч" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CRPч</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВКорз" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К в корз</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВЗаказ" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К в заказ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Видимость" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Видимость</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="БюджетПоиска" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бюджет поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПоказыПоиска" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показы поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПереходыПоиска" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Переходы поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтавкаПоиска" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ставка поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CTRПоиска" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CTR поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CRCПоиска" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CRC поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗаказовПоиска" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказов поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДРРПоиска" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДРР Поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="БюджетАвто" id="20">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бюджет авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПоказыАвто" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показы авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПереходыАвто" id="22">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Переходы авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтавкаАвто" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ставка авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CTRАвто" id="24">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CTR авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="CRCАвто" id="25">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CRC авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗаказовАвто" id="26">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказов авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДРРАвто" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДРР Авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДРРОбщий" id="28">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДРР Общий</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Комментарий" id="29">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗаказыРуб" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказы, руб</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВыкупыРуб" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выкупы, руб</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МаркетингРуб" id="32">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маркетинг, руб</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Маржа" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маржа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Прибыль" id="34">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прибыль</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Цена" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СкидкаWB" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скидка WB</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенасСПП" id="37">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена с СПП</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СкидкаКош" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скидка кош</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаКл" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена кл</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СС" id="40">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>сс</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Логистика" id="41">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Логистика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Комиссия" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Налог" id="43">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Налог</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПроцентВыкупа" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>% выкупа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РасходНа1Раздачу" id="45">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расход на 1 раздачу</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="АртикулМП" id="46">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>id</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="47">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Рейтинг" id="49">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рейтинг</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>1</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Отзывы" id="50">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отзывы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РРЦ" id="51">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаРРЦ" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница РРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИзменениеРейтинга" id="53">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изменение рейтинга</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВКорзПоиска" id="54">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К корзины из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВЗаказПоиска" id="55">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К заказа из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗаказыРКПоиска" id="56">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказы из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КорзиныРКПоиска" id="57">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Корзины из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьКорзиныИзРКПоиска" id="58">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость корзины из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьЗаказаИзРКПоиска" id="59">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость заказа из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МАХСтоимостьКорзиныИзРКПоиска" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МАХ стоимость корзины из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МАХСтоимостьЗаказаИзРКПоиска" id="61">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МАХ стоимость заказа из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВКорзАвто" id="62">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К корзины из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КВЗаказАвто" id="63">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>К заказа из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗаказыРКАвто" id="64">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказы из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КорзиныРКАвто" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Корзины из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьКорзиныИзРКАвто" id="66">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость корзины из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьЗаказаИзРКАвто" id="67">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость заказа из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МАХСтоимостьКорзиныИзРКАвто" id="68">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МАХ стоимость корзины из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МАХСтоимостьЗаказаИзРКАвто" id="69">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МАХ стоимость заказа из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПроцентАвтоПоиска" id="70">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>% авто/поиск</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>1</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПроцентПоискаАвто" id="71">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>% поиск/авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>1</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаСтоимостьКорзиныИзРКПоиска" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница стоимости корзины из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаСтоимостьЗаказаИзРКПоиска" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница стоимости заказа из РК поиска</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаСтоимостьКорзиныИзРКАвто" id="74">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница стоимости корзины из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаСтоимостьЗаказаИзРКАвто" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница стоимости заказа из РК авто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МаржаПроцент" id="76">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маржа, %</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МаржаБезРекламы" id="77">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маржа без рекламы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Логистика" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Логистика</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СкидкаКош" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скидка Кош, %</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Комиссия" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комиссия, %</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>7</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Налог" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Налог, %</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроцентВыкупа" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Процент выкупа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенСС" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен СС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенРасходНа1Раздачу" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен расход на1 раздачу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенЛогистика" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен логистика</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенПроцентВыкупа" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен процент выкупа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Склады" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склады</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенРРЦ" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен РРЦ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Показатели" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показатели</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Производитель" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Производитель</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗЦенаКл</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.РазницаРРЦ</dcsset:left>
+						<dcsset:comparisonType>Less</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗРейтинг</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.ИзменениеРейтинга</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">-1</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗРейтинг</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.ИзменениеРейтинга</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">1</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:PaleGreen</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗСтоимостьКорзиныИзРКПоиска</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.РазницаСтоимостьКорзиныИзРКПоиска</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗСтоимостьЗаказаИзРКПоиска</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.РазницаСтоимостьЗаказаИзРКПоиска</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗСтоимостьКорзиныИзРКАвто</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.РазницаСтоимостьКорзиныИзРКАвто</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗСтоимостьЗаказаИзРКАвто</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.РазницаСтоимостьЗаказаИзРКАвто</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Coral</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЗМаржаПроцент</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЗ.МаржаПроцент</dcsset:left>
+						<dcsset:comparisonType>Less</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">10</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:Yellow</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="Сформировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сформировать</Action>
+		</Command>
+		<Command name="ПолучитьРК" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить РК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить РК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьРК</Action>
+		</Command>
+		<Command name="СохранитьНастройки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+		<Command name="ОбновитьДанныеПоАПИ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить данные по API</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить данные по АПИ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьДанныеПоАПИ</Action>
+		</Command>
+		<Command name="ОбновитьЦены" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить цены</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить цены</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьЦены</Action>
+		</Command>
+	</Commands>
+</Form>

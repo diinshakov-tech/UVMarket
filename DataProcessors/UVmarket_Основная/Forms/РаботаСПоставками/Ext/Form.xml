@@ -1,0 +1,669 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Рабочее место учета поставок</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<Pages name="Группа3" id="15">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<Page name="Группа4" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рабочее место</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="18"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="6">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="7"/>
+							<ChildItems>
+								<InputField name="Магазин" id="8">
+									<DataPath>Магазин</DataPath>
+									<ContextMenu name="МагазинКонтекстноеМеню" id="9"/>
+									<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="10"/>
+								</InputField>
+								<InputField name="ПериодОтгрузокСНашегоСклада" id="63">
+									<DataPath>ПериодОтгрузокСНашегоСклада</DataPath>
+									<ContextMenu name="ПериодОтгрузокСНашегоСкладаКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ПериодОтгрузокСНашегоСкладаРасширеннаяПодсказка" id="65"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТЧПоставки" id="21">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТЧПоставки</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТЧПоставкиКонтекстноеМеню" id="22"/>
+							<AutoCommandBar name="ТЧПоставкиКоманднаяПанель" id="23">
+								<ChildItems>
+									<Button name="ТЧПоставкиЗаполнить" id="61">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.Заполнить</CommandName>
+										<ExtendedTooltip name="ТЧПоставкиЗаполнитьРасширеннаяПодсказка" id="62"/>
+									</Button>
+									<Button name="ТЧПоставкиСформироватьОтчет" id="86">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СформироватьОтчет</CommandName>
+										<ExtendedTooltip name="ТЧПоставкиСформироватьОтчетРасширеннаяПодсказка" id="87"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТЧПоставкиРасширеннаяПодсказка" id="24"/>
+							<SearchStringAddition name="ТЧПоставкиСтрокаПоиска" id="25">
+								<AdditionSource>
+									<Item>ТЧПоставки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧПоставкиСтрокаПоискаКонтекстноеМеню" id="26"/>
+								<ExtendedTooltip name="ТЧПоставкиСтрокаПоискаРасширеннаяПодсказка" id="27"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТЧПоставкиСостояниеПросмотра" id="28">
+								<AdditionSource>
+									<Item>ТЧПоставки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧПоставкиСостояниеПросмотраКонтекстноеМеню" id="29"/>
+								<ExtendedTooltip name="ТЧПоставкиСостояниеПросмотраРасширеннаяПодсказка" id="30"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТЧПоставкиУправлениеПоиском" id="31">
+								<AdditionSource>
+									<Item>ТЧПоставки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТЧПоставкиУправлениеПоискомКонтекстноеМеню" id="32"/>
+								<ExtendedTooltip name="ТЧПоставкиУправлениеПоискомРасширеннаяПодсказка" id="33"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ТЧПоставкиНомерПП" id="34">
+									<DataPath>ТЧПоставки.НомерПП</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>3</Width>
+									<ContextMenu name="ТЧПоставкиНомерППКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ТЧПоставкиНомерППРасширеннаяПодсказка" id="36"/>
+								</InputField>
+								<InputField name="ТЧПоставкиПоставка" id="37">
+									<DataPath>ТЧПоставки.Поставка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиПоставкаКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ТЧПоставкиПоставкаРасширеннаяПодсказка" id="39"/>
+								</InputField>
+								<InputField name="ТЧПоставкиЗаказ" id="88">
+									<DataPath>ТЧПоставки.Заказ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиЗаказКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ТЧПоставкиЗаказРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="ТЧПоставкиID" id="46">
+									<DataPath>ТЧПоставки.ID</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиIDКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ТЧПоставкиIDРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ТЧПоставкиНоменклатура" id="40">
+									<DataPath>ТЧПоставки.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиНоменклатураКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="ТЧПоставкиНоменклатураРасширеннаяПодсказка" id="42"/>
+								</InputField>
+								<InputField name="ТЧПоставкиХарактеристика" id="43">
+									<DataPath>ТЧПоставки.Характеристика</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиХарактеристикаКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ТЧПоставкиХарактеристикаРасширеннаяПодсказка" id="45"/>
+								</InputField>
+								<InputField name="ТЧПоставкиДатаОтгрузки" id="69">
+									<DataPath>ТЧПоставки.ДатаОтгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиДатаОтгрузкиКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ТЧПоставкиДатаОтгрузкиРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ТЧПоставкиСкладОтгрузки" id="78">
+									<DataPath>ТЧПоставки.СкладОтгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиСкладОтгрузкиКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ТЧПоставкиСкладОтгрузкиРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ТЧПоставкиДатаПриемки" id="72">
+									<DataPath>ТЧПоставки.ДатаПриемки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиДатаПриемкиКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ТЧПоставкиДатаПриемкиРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ТЧПоставкиСкладПриемки" id="75">
+									<DataPath>ТЧПоставки.СкладПриемки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиСкладПриемкиКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ТЧПоставкиСкладПриемкиРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ТЧПоставкиДатаЗавершенияПриемки" id="81">
+									<DataPath>ТЧПоставки.ДатаЗавершенияПриемки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиДатаЗавершенияПриемкиКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ТЧПоставкиДатаЗавершенияПриемкиРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<InputField name="ТЧПоставкиСтатус" id="66">
+									<DataPath>ТЧПоставки.Статус</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиСтатусКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ТЧПоставкиСтатусРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ТЧПоставкиОтгружено" id="49">
+									<DataPath>ТЧПоставки.Отгружено</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиОтгруженоКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="ТЧПоставкиОтгруженоРасширеннаяПодсказка" id="51"/>
+								</InputField>
+								<InputField name="ТЧПоставкиПринято" id="52">
+									<DataPath>ТЧПоставки.Принято</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиПринятоКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ТЧПоставкиПринятоРасширеннаяПодсказка" id="54"/>
+								</InputField>
+								<InputField name="ТЧПоставкиНедостача" id="55">
+									<DataPath>ТЧПоставки.Недостача</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиНедостачаКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="ТЧПоставкиНедостачаРасширеннаяПодсказка" id="57"/>
+								</InputField>
+								<InputField name="ТЧПоставкиИзлишек" id="58">
+									<DataPath>ТЧПоставки.Излишек</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТЧПоставкиИзлишекКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ТЧПоставкиИзлишекРасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="Группа5" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="20"/>
+					<ChildItems>
+						<UsualGroup name="Группа2" id="11">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обновление и загрузка</v8:content>
+								</v8:item>
+							</Title>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="12"/>
+							<ChildItems>
+								<InputField name="ДатаЗагрузки" id="1">
+									<DataPath>ДатаЗагрузки</DataPath>
+									<ContextMenu name="ДатаЗагрузкиКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="ДатаЗагрузкиРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<Button name="ЗагрузитьДанные" id="13">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗагрузитьДанные</CommandName>
+									<ExtendedTooltip name="ЗагрузитьДанныеРасширеннаяПодсказка" id="14"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="ПерезаполнитьДанныеПоЗаказам" id="84">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПерезаполнитьДанныеПоЗаказам</CommandName>
+							<ExtendedTooltip name="ПерезаполнитьДанныеПоЗаказамРасширеннаяПодсказка" id="85"/>
+						</Button>
+						<Button name="ОткрытьРегистрИнформацииПоПоставкам" id="91">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ОткрытьРегистрИнформацииПоПоставкам</CommandName>
+							<ExtendedTooltip name="ОткрытьРегистрИнформацииПоПоставкамРасширеннаяПодсказка" id="92"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ДатаЗагрузки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата загрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<Save>
+				<Field>Магазин</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТЧПоставки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧПоставки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Поставка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ID" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Отгружено" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отгружено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Принято" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принято</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Недостача" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Недостача</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Излишек" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Излишек</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаОтгрузки" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата отгрузки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПриемки" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата приемки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="СкладПриемки" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад приемки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СкладОтгрузки" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад отгрузки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаЗавершенияПриемки" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата завершения приемки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Заказ" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПериодОтгрузокСНашегоСклада" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период отгрузок с нашего склада</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПериодОтгрузокСНашегоСклада</Field>
+			</Save>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиПоставка</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиID</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиНоменклатура</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиХарактеристика</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиСкладОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиДатаПриемки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиДатаЗавершенияПриемки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиОтгружено</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиПринято</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ТЧПоставкиИзлишек</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТЧПоставки.Излишек</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#99CC00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ЗагрузитьДанные" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДанные</Action>
+		</Command>
+		<Command name="Заполнить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+		<Command name="ПерезаполнитьДанныеПоЗаказам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезаполнить данные по заказам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезаполнить данные по заказам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерезаполнитьДанныеПоЗаказам</Action>
+		</Command>
+		<Command name="СформироватьОтчет" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать отчет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать отчет</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СформироватьОтчет</Action>
+		</Command>
+		<Command name="ОткрытьРегистрИнформацииПоПоставкам" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть регистр информации по поставкам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть регистр информации по поставкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьРегистрИнформацииПоПоставкам</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Отчеты</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<LabelDecoration name="Декорация2" id="6">
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;fontsize 16&gt;&lt;b&gt;&lt;colorstyle -46&gt;Финансы&lt;/&gt;&lt;/&gt;&lt;/&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация2КонтекстноеМеню" id="7"/>
+			<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="8"/>
+		</LabelDecoration>
+		<Button name="ОтчетПоПродажам" id="9">
+			<Type>Hyperlink</Type>
+			<CommandName>Form.Command.ОтчетПоПродажам</CommandName>
+			<ExtendedTooltip name="ОтчетПоПродажамРасширеннаяПодсказка" id="10"/>
+		</Button>
+		<LabelDecoration name="Декорация1" id="3">
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;fontsize 16&gt;&lt;b&gt;&lt;colorstyle -46&gt;Склад&lt;/&gt;&lt;/&gt;&lt;/&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="5"/>
+		</LabelDecoration>
+		<Button name="КоличествоКоличествоТСДРТУ" id="1">
+			<Type>Hyperlink</Type>
+			<CommandName>Form.Command.КоличествоКоличествоТСДРТУ</CommandName>
+			<ExtendedTooltip name="КоличествоКоличествоТСДРТУРасширеннаяПодсказка" id="2"/>
+		</Button>
+		<Button name="ВыработкаСотрудников" id="16">
+			<Type>Hyperlink</Type>
+			<CommandName>Form.Command.ВыработкаСотрудников</CommandName>
+			<ExtendedTooltip name="ВыработкаСотрудниковРасширеннаяПодсказка" id="17"/>
+		</Button>
+		<Button name="ОстаткиFBOи1С" id="18">
+			<Type>Hyperlink</Type>
+			<CommandName>Form.Command.ОстаткиFBOи1С</CommandName>
+			<ExtendedTooltip name="ОстаткиFBOи1СРасширеннаяПодсказка" id="19"/>
+		</Button>
+		<LabelDecoration name="Декорация3" id="11">
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;fontsize 16&gt;&lt;b&gt;&lt;colorstyle -46&gt;Рекламные кампании&lt;/&gt;&lt;/&gt;&lt;/&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация3КонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="13"/>
+		</LabelDecoration>
+		<Button name="ОтчетПоРекламнымКампаниям" id="14">
+			<Type>Hyperlink</Type>
+			<CommandName>Form.Command.ОтчетПоРекламнымКампаниям</CommandName>
+			<ExtendedTooltip name="ОтчетПоРекламнымКампаниямРасширеннаяПодсказка" id="15"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КоличествоКоличествоТСДРТУ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расхождения "Количества" и "Количества ТСД" в РТУ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество количество ТСДРТУ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КоличествоКоличествоТСДРТУ</Action>
+		</Command>
+		<Command name="ОтчетПоПродажам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по продажам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по продажам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчетПоПродажам</Action>
+		</Command>
+		<Command name="ОтчетПоРекламнымКампаниям" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по рекламным кампаниям</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по рекламным кампаниям</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчетПоРекламнымКампаниям</Action>
+		</Command>
+		<Command name="ВыработкаСотрудников" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выработка сотрудников (сборка и упаковка)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выработка сотрудников</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыработкаСотрудников</Action>
+		</Command>
+		<Command name="ОстаткиFBOи1С" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки FBO и 1С</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки FBOи1 С</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОстаткиFBOи1С</Action>
+		</Command>
+	</Commands>
+</Form>

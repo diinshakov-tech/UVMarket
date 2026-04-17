@@ -1,0 +1,353 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="СберМегаМаркет" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбер мега маркет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбер мега маркет</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="СберМегаМаркетРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="32">
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="33"/>
+					<ChildItems>
+						<Button name="ОбработкаЗаказов" id="16">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ОбработкаЗаказов</CommandName>
+							<Font bold="true" kind="AutoFont"/>
+							<ExtendedTooltip name="ОбработкаЗаказовРасширеннаяПодсказка" id="17"/>
+						</Button>
+						<Button name="ЗаказыИВыдача" id="38">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗаказыИВыдача</CommandName>
+							<Font bold="true" kind="AutoFont"/>
+							<ExtendedTooltip name="ЗаказыИВыдачаРасширеннаяПодсказка" id="39"/>
+						</Button>
+						<Button name="СкладСММ" id="30">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.СкладСММ</CommandName>
+							<Font bold="true" kind="AutoFont"/>
+							<ExtendedTooltip name="СкладСММРасширеннаяПодсказка" id="31"/>
+						</Button>
+						<Button name="ФинансыСММ" id="36">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ФинансыСММ</CommandName>
+							<Font bold="true" kind="AutoFont"/>
+							<ExtendedTooltip name="ФинансыСММРасширеннаяПодсказка" id="37"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2" id="34">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="35"/>
+					<ChildItems>
+						<Button name="НастройкиСММ" id="18">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.НастройкиСММ</CommandName>
+							<Font bold="true" kind="AutoFont"/>
+							<ExtendedTooltip name="НастройкиСММРасширеннаяПодсказка" id="19"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Wildberries" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Wildberries</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Wildberries</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="WildberriesРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<Button name="НастройкиWB" id="20">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиWB</CommandName>
+					<Font bold="true" kind="AutoFont"/>
+					<ExtendedTooltip name="НастройкиWBРасширеннаяПодсказка" id="21"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Aliexpress" id="5">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Aliexpress</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Aliexpress</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="AliexpressРасширеннаяПодсказка" id="6"/>
+			<ChildItems>
+				<Button name="НастройкиALI" id="22">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиALI</CommandName>
+					<Font bold="true" kind="AutoFont"/>
+					<ExtendedTooltip name="НастройкиALIРасширеннаяПодсказка" id="23"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="MarketYandex" id="7">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Market yandex</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Market yandex</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="MarketYandexРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<Button name="НастройкиYandex" id="24">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиYandex</CommandName>
+					<Font bold="true" kind="AutoFont"/>
+					<ExtendedTooltip name="НастройкиYandexРасширеннаяПодсказка" id="25"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="OZON" id="9">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OZON</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OZON</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="OZONРасширеннаяПодсказка" id="10"/>
+			<ChildItems>
+				<Button name="НастройкиOZON" id="26">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиOZON</CommandName>
+					<Font bold="true" kind="AutoFont"/>
+					<ExtendedTooltip name="НастройкиOZONРасширеннаяПодсказка" id="27"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Leroymerlin" id="11">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Leroymerlin</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Leroymerlin</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="LeroymerlinРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Button name="НастройкиLM" id="28">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиLM</CommandName>
+					<Font bold="true" kind="AutoFont"/>
+					<ExtendedTooltip name="НастройкиLMРасширеннаяПодсказка" id="29"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбработкаЗаказов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработка заказов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработка заказов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбработкаЗаказов</Action>
+		</Command>
+		<Command name="НастройкиСММ" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки СММ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиСММ</Action>
+		</Command>
+		<Command name="НастройкиWB" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки WB</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиWB</Action>
+		</Command>
+		<Command name="НастройкиALI" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки ALI</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиALI</Action>
+		</Command>
+		<Command name="НастройкиYandex" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки yandex</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиYandex</Action>
+		</Command>
+		<Command name="НастройкиOZON" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки OZON</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиOZON</Action>
+		</Command>
+		<Command name="НастройкиLM" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки LM</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиLM</Action>
+		</Command>
+		<Command name="СкладСММ" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад СММ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СкладСММ</Action>
+		</Command>
+		<Command name="ФинансыСММ" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Финансы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Финансы СММ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ФинансыСММ</Action>
+		</Command>
+		<Command name="ЗаказыИВыдача" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказы и выдача</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказы и выдача</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаказыИВыдача</Action>
+		</Command>
+	</Commands>
+</Form>

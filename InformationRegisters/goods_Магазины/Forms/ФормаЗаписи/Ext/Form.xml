@@ -1,0 +1,1437 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket:Параметры подключения магазина</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="10">
+			<DataPath>Запись.Магазин</DataPath>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="МаркетПлейс" id="19">
+			<DataPath>Запись.МаркетПлейс</DataPath>
+			<ContextMenu name="МаркетПлейсКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="МаркетПлейсРасширеннаяПодсказка" id="21"/>
+			<Events>
+				<Event name="OnChange">МаркетПлейсПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа23" id="300">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа23РасширеннаяПодсказка" id="301"/>
+			<ChildItems>
+				<InputField name="КодМенчарта" id="1">
+					<DataPath>Запись.КодМенчарта</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>id кабинета\ warehouseId</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КодМенчартаКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодМенчартаРасширеннаяПодсказка" id="3"/>
+					<Events>
+						<Event name="OnChange">КодМенчартаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<CheckBoxField name="ПолноеСоответствиеНомера2" id="302">
+					<DataPath>Запись.ПолноеСоответствиеНомера</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тестовый контур</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПолноеСоответствиеНомера2КонтекстноеМеню" id="303"/>
+					<ExtendedTooltip name="ПолноеСоответствиеНомера2РасширеннаяПодсказка" id="304"/>
+				</CheckBoxField>
+				<InputField name="IDСклада1" id="337">
+					<DataPath>Запись.IDСклада</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID склада (locationId)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="IDСклада1КонтекстноеМеню" id="338"/>
+					<ExtendedTooltip name="IDСклада1РасширеннаяПодсказка" id="339"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа24" id="311">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа24РасширеннаяПодсказка" id="312"/>
+			<ChildItems>
+				<InputField name="IDСклада" id="308">
+					<DataPath>Запись.IDСклада</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID склада (режим нескольких складов в лк, не у всех он, если не уверены, то тут не указывайте)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="IDСкладаКонтекстноеМеню" id="309"/>
+					<ExtendedTooltip name="IDСкладаРасширеннаяПодсказка" id="310"/>
+				</InputField>
+				<CheckBoxField name="ИспользоватьНомерРеализацииАНеНомерЗаказа3" id="313">
+					<DataPath>Запись.ИспользоватьНомерРеализацииАНеНомерЗаказа</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>API 2026</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ИспользоватьНомерРеализацииАНеНомерЗаказа3КонтекстноеМеню" id="314"/>
+					<ExtendedTooltip name="ИспользоватьНомерРеализацииАНеНомерЗаказа3РасширеннаяПодсказка" id="315"/>
+					<Events>
+						<Event name="OnChange">ИспользоватьНомерРеализацииАНеНомерЗаказа3ПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<LabelDecoration name="Декорация12" id="105">
+			<Visible>false</Visible>
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Как получить данный идентификатор шаблона доставки:
+1. Переходим по ссылке: &lt;color #3366ff&gt;https://seller.aliexpress.ru/products/shipping-templates-online/detail/&lt;/&gt;
+&lt;color #000000&gt;2. Заходим в шаблон&lt;/&gt;
+&lt;color #000000&gt;3. Копируем из адресной строки числа после последнего слеша&lt;/&gt;&lt;color #3366ff&gt;&lt;/&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация12КонтекстноеМеню" id="106"/>
+			<ExtendedTooltip name="Декорация12РасширеннаяПодсказка" id="107"/>
+		</LabelDecoration>
+		<LabelDecoration name="Декорация17" id="178">
+			<Visible>false</Visible>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>https://seller.aliexpress.ru/products/shipping-templates-online/detail/</v8:content>
+				</v8:item>
+			</Title>
+			<Hyperlink>true</Hyperlink>
+			<ContextMenu name="Декорация17КонтекстноеМеню" id="179"/>
+			<ExtendedTooltip name="Декорация17РасширеннаяПодсказка" id="180"/>
+		</LabelDecoration>
+		<UsualGroup name="Группа5" id="36">
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="37"/>
+			<ChildItems>
+				<UsualGroup name="Группа4" id="31">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="32"/>
+					<ChildItems>
+						<InputField name="URLЗапросов" id="7">
+							<DataPath>Запись.URLЗапросов</DataPath>
+							<ContextMenu name="URLЗапросовКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="URLЗапросовРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="URLДополнительный1" id="210">
+							<DataPath>Запись.URLДополнительный</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="URLДополнительный1КонтекстноеМеню" id="211"/>
+							<ExtendedTooltip name="URLДополнительный1РасширеннаяПодсказка" id="212"/>
+						</InputField>
+						<CheckBoxField name="ПоказатьПримеры" id="33">
+							<DataPath>ПоказатьПримеры</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПоказатьПримерыКонтекстноеМеню" id="34"/>
+							<ExtendedTooltip name="ПоказатьПримерыРасширеннаяПодсказка" id="35"/>
+							<Events>
+								<Event name="OnChange">ПоказатьПримерыПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа6" id="38">
+					<Visible>false</Visible>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="39"/>
+					<ChildItems>
+						<UsualGroup name="Группа7" id="43">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="44"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация1" id="40">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сбер FBS рабочий сервер:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="42"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация2" id="45">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>"https://partner.sbermegamarket.ru/api/market/v1/orderService/"</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация2КонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="47"/>
+									<Events>
+										<Event name="Click">Декорация2Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа8" id="48">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="49"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация3" id="50">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сбер FBS тестовый сервер:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация3КонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="52"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация4" id="53">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>"https://partner.goodsteam.tech/api/market/v1/orderService/"</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация4КонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="55"/>
+									<Events>
+										<Event name="Click">Декорация4Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа17" id="173">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа17РасширеннаяПодсказка" id="174"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация16" id="175">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сбер FBO рабочий сервер:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация16КонтекстноеМеню" id="176"/>
+									<ExtendedTooltip name="Декорация16РасширеннаяПодсказка" id="177"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация15" id="170">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>"https://api.megamarket.tech/api/market/v1/orderService/order/search"</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация15КонтекстноеМеню" id="171"/>
+									<ExtendedTooltip name="Декорация15РасширеннаяПодсказка" id="172"/>
+									<Events>
+										<Event name="Click">Декорация15Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа9" id="56">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="57"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация5" id="58">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>WB FBS:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация5КонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="60"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация6" id="61">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>https://marketplace-api.wildberries.ru/</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация6КонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="Декорация6РасширеннаяПодсказка" id="63"/>
+									<Events>
+										<Event name="Click">Декорация6Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа10" id="64">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="65"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация7" id="66">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>WB FBO (x86 токен):</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация7КонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="Декорация7РасширеннаяПодсказка" id="68"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация8" id="69">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>"https://suppliers-stats.wildberries.ru/"</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация8КонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="71"/>
+									<Events>
+										<Event name="Click">Декорация8Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа13" id="97">
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="98"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация10" id="99">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>WB FBO (единый ключ статистики):</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация10КонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="Декорация10РасширеннаяПодсказка" id="101"/>
+								</LabelDecoration>
+								<LabelDecoration name="Декорация11" id="102">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>"https://statistics-api.wildberries.ru"</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="Декорация11КонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="Декорация11РасширеннаяПодсказка" id="104"/>
+									<Events>
+										<Event name="Click">Декорация11Нажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа20" id="243">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа20РасширеннаяПодсказка" id="244"/>
+			<ChildItems>
+				<InputField name="Token" id="4">
+					<DataPath>Запись.Token</DataPath>
+					<ContextMenu name="TokenКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="TokenРасширеннаяПодсказка" id="6"/>
+					<Events>
+						<Event name="OnChange">TokenПриИзменении</Event>
+					</Events>
+				</InputField>
+				<CheckBoxField name="ИспользоватьНомерРеализацииАНеНомерЗаказа1" id="240">
+					<DataPath>Запись.ИспользоватьНомерРеализацииАНеНомерЗаказа</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ИспользоватьНомерРеализацииАНеНомерЗаказа1КонтекстноеМеню" id="241"/>
+					<ExtendedTooltip name="ИспользоватьНомерРеализацииАНеНомерЗаказа1РасширеннаяПодсказка" id="242"/>
+					<Events>
+						<Event name="OnChange">ИспользоватьНомерРеализацииАНеНомерЗаказа1ПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<CheckBoxField name="ПолноеСоответствиеНомера1" id="278">
+					<DataPath>Запись.ПолноеСоответствиеНомера</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПолноеСоответствиеНомера1КонтекстноеМеню" id="279"/>
+					<ExtendedTooltip name="ПолноеСоответствиеНомера1РасширеннаяПодсказка" id="280"/>
+					<Events>
+						<Event name="OnChange">ПолноеСоответствиеНомера1ПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="TokenДополнительный" id="213">
+			<DataPath>Запись.TokenДополнительный</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="TokenДополнительныйКонтекстноеМеню" id="214"/>
+			<ExtendedTooltip name="TokenДополнительныйРасширеннаяПодсказка" id="215"/>
+		</InputField>
+		<Pages name="Группа1" id="22">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<Page name="Группа2" id="24">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СберМегаМаркет</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="25"/>
+					<ChildItems>
+						<InputField name="ПрефиксОбмена" id="13">
+							<DataPath>Запись.ПрефиксОбмена</DataPath>
+							<ContextMenu name="ПрефиксОбменаКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ПрефиксОбменаРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<CheckBoxField name="ИспользоватьНомерРеализацииАНеНомерЗаказа" id="16">
+							<DataPath>Запись.ИспользоватьНомерРеализацииАНеНомерЗаказа</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьНомерРеализацииАНеНомерЗаказаКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ИспользоватьНомерРеализацииАНеНомерЗаказаРасширеннаяПодсказка" id="18"/>
+						</CheckBoxField>
+						<CheckBoxField name="ПолноеСоответствиеНомера" id="153">
+							<DataPath>Запись.ПолноеСоответствиеНомера</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Присваивать префикс обмена, префиксу заказа 1с</v8:content>
+								</v8:item>
+							</Title>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПолноеСоответствиеНомераКонтекстноеМеню" id="154"/>
+							<ExtendedTooltip name="ПолноеСоответствиеНомераРасширеннаяПодсказка" id="155"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Page>
+				<Page name="Группа3" id="26">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Wildberries</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="27"/>
+					<ChildItems>
+						<InputField name="supplierID" id="28">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ID Кабинета</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="supplierIDКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="supplierIDРасширеннаяПодсказка" id="30"/>
+						</InputField>
+						<InputField name="КлючAPIСтатистикиX64" id="72">
+							<DataPath>Запись.КлючAPIСтатистикиX64</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ключ Api статистики x64 / единый ключ</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="КлючAPIСтатистикиX64КонтекстноеМеню" id="73"/>
+							<ExtendedTooltip name="КлючAPIСтатистикиX64РасширеннаяПодсказка" id="74"/>
+						</InputField>
+						<InputField name="Token2" id="156">
+							<ContextMenu name="Token2КонтекстноеМеню" id="157"/>
+							<ExtendedTooltip name="Token2РасширеннаяПодсказка" id="158"/>
+						</InputField>
+						<InputField name="Token3" id="159">
+							<ContextMenu name="Token3КонтекстноеМеню" id="160"/>
+							<ExtendedTooltip name="Token3РасширеннаяПодсказка" id="161"/>
+						</InputField>
+						<InputField name="URLДополнительный" id="82">
+							<DataPath>Запись.URLДополнительный</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>URL Статистики</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="URLДополнительныйКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="URLДополнительныйРасширеннаяПодсказка" id="84"/>
+						</InputField>
+						<InputField name="TokenДополнительный1" id="232">
+							<DataPath>Запись.TokenДополнительный</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Токен РК</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="TokenДополнительный1КонтекстноеМеню" id="233"/>
+							<ExtendedTooltip name="TokenДополнительный1РасширеннаяПодсказка" id="234"/>
+						</InputField>
+						<UsualGroup name="Группа12" id="88">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Примеры URL</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="89"/>
+							<ChildItems>
+								<Button name="РаботаСКлючемx64" id="93">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.РаботаСКлючемx64</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>https://suppliers-stats.wildberries.ru - для работы с ключом x64.</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="РаботаСКлючемx64РасширеннаяПодсказка" id="94"/>
+								</Button>
+								<Button name="РаботаСЕдиным" id="95">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.РаботаСЕдиным</CommandName>
+									<ExtendedTooltip name="РаботаСЕдинымРасширеннаяПодсказка" id="96"/>
+								</Button>
+								<LabelDecoration name="Декорация9" id="90">
+									<Visible>false</Visible>
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>https://suppliers-stats.wildberries.ru - для работы с ключом x64.
+https://statistics-api.wildberries.ru - для работы с единым ключом</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация9КонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="92"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="Группа11" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>VK</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<InputField name="IDГруппы" id="79">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ID группы</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="IDГруппыКонтекстноеМеню" id="80"/>
+							<ExtendedTooltip name="IDГруппыРасширеннаяПодсказка" id="81"/>
+						</InputField>
+						<Button name="ПолучитьТокенВКПоIDКабинета" id="77">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокенВКПоIDКабинета</CommandName>
+							<ExtendedTooltip name="ПолучитьТокенВКПоIDКабинетаРасширеннаяПодсказка" id="78"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа14" id="108">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Авито</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="109"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация13" id="116">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить их можно по ссылке: &lt;color #3366ff&gt;https://www.avito.ru/professionals/api&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Декорация13КонтекстноеМеню" id="117"/>
+							<ExtendedTooltip name="Декорация13РасширеннаяПодсказка" id="118"/>
+						</LabelDecoration>
+						<InputField name="Client_id" id="110">
+							<DataPath>Запись.Client_id</DataPath>
+							<ContextMenu name="Client_idКонтекстноеМеню" id="111"/>
+							<ExtendedTooltip name="Client_idРасширеннаяПодсказка" id="112"/>
+						</InputField>
+						<InputField name="Client_secret" id="113">
+							<DataPath>Запись.Client_secret</DataPath>
+							<ContextMenu name="Client_secretКонтекстноеМеню" id="114"/>
+							<ExtendedTooltip name="Client_secretРасширеннаяПодсказка" id="115"/>
+						</InputField>
+						<Button name="ПолучитьТокенАвито" id="119">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокенАвито</CommandName>
+							<ExtendedTooltip name="ПолучитьТокенАвитоРасширеннаяПодсказка" id="120"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа15" id="121">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Yandex</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа15РасширеннаяПодсказка" id="122"/>
+					<ChildItems>
+						<InputField name="supplierID1" id="123">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>WarehouseId</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="supplierID1КонтекстноеМеню" id="124"/>
+							<ExtendedTooltip name="supplierID1РасширеннаяПодсказка" id="125"/>
+						</InputField>
+						<InputField name="Client_id1" id="134">
+							<DataPath>Запись.Client_id</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>businessId</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Client_id1КонтекстноеМеню" id="135"/>
+							<ExtendedTooltip name="Client_id1РасширеннаяПодсказка" id="136"/>
+						</InputField>
+						<LabelDecoration name="Декорация14" id="126">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;color #3366ff&gt;campaignId - Идентификатор кампании.&lt;/&gt;
+
+Войдите в личный кабинет, в меню слева выберите Настройки → Настройки API и скопируйте число из поля Номер кампании.
+
+&lt;color #3366ff&gt;warehouseId - Идентификатор склада.&lt;/&gt;
+
+Узнать идентификатор склада вы можете в личном кабинете в разделе Логистика → Склады. Он указан в поле ID склада.
+
+Если вы работаете с общими остатками, вы можете посмотреть идентификатор склада в личном кабинете в разделе Настройки → Настройки API в блоке Вы работаете с общими остатками.
+
+
+&lt;color #3366ff&gt;businessId - Идентификатор бизнеса.&lt;/&gt;
+
+Чтобы узнать идентификатор, войдите в личный кабинет и выберите Товары → Каталог, а затем в левом верхнем углу откройте переключатель бизнес-аккаунтов. Чтобы скопировать идентификатор, наведите на него мышь и нажмите появившуюся кнопку.
+Так же его можно увидеть скопировав url в этом же окне, пример:
+&lt;color #00ccff&gt;https://partner.market.yandex.ru/business/77777/assortment?campaignId=11111&amp;activeTab=offers&lt;/&gt;
+Где 7777 - это business</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Декорация14КонтекстноеМеню" id="127"/>
+							<ExtendedTooltip name="Декорация14РасширеннаяПодсказка" id="128"/>
+						</LabelDecoration>
+					</ChildItems>
+				</Page>
+				<Page name="Группа16" id="129">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ОЗОН</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа16РасширеннаяПодсказка" id="130"/>
+					<ChildItems>
+						<InputField name="supplierID2" id="131">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Warehouse</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="supplierID2КонтекстноеМеню" id="132"/>
+							<ExtendedTooltip name="supplierID2РасширеннаяПодсказка" id="133"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаLeroyMerlin" id="137">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Leroy merlin</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа leroy merlin</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<ExtendedTooltip name="ГруппаLeroyMerlinРасширеннаяПодсказка" id="138"/>
+					<ChildItems>
+						<UsualGroup name="Группа21" id="248">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Остатки и цены</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа21РасширеннаяПодсказка" id="249"/>
+							<ChildItems>
+								<InputField name="Token1" id="250">
+									<DataPath>Запись.Token</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>API KEY</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Token1КонтекстноеМеню" id="251"/>
+									<ExtendedTooltip name="Token1РасширеннаяПодсказка" id="252"/>
+								</InputField>
+								<InputField name="Client_id2" id="139">
+									<DataPath>Запись.Client_id</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Логин</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Client_id2КонтекстноеМеню" id="140"/>
+									<ExtendedTooltip name="Client_id2РасширеннаяПодсказка" id="141"/>
+								</InputField>
+								<InputField name="Client_secret1" id="142">
+									<DataPath>Запись.Client_secret</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пароль</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Client_secret1КонтекстноеМеню" id="143"/>
+									<ExtendedTooltip name="Client_secret1РасширеннаяПодсказка" id="144"/>
+								</InputField>
+								<InputField name="КлючAPIСтатистикиX65" id="145">
+									<DataPath>Запись.КлючAPIСтатистикиX64</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>JWT-токен (временный)</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="КлючAPIСтатистикиX65КонтекстноеМеню" id="146"/>
+									<ExtendedTooltip name="КлючAPIСтатистикиX65РасширеннаяПодсказка" id="147"/>
+								</InputField>
+								<InputField name="СрокДействияТокена" id="148">
+									<DataPath>Запись.СрокДействияТокена</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>JWT-токен действует до</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СрокДействияТокенаКонтекстноеМеню" id="149"/>
+									<ExtendedTooltip name="СрокДействияТокенаРасширеннаяПодсказка" id="150"/>
+								</InputField>
+								<Button name="ПолучитьJWTТокенLeroyMerlin" id="151">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПолучитьJWTТокенLeroyMerlin</CommandName>
+									<ExtendedTooltip name="ПолучитьJWTТокенLeroyMerlinРасширеннаяПодсказка" id="152"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа22" id="253">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заказы</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа22РасширеннаяПодсказка" id="254"/>
+							<ChildItems>
+								<InputField name="TokenДополнительный2" id="255">
+									<DataPath>Запись.TokenДополнительный</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>X API KEY</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="TokenДополнительный2КонтекстноеМеню" id="256"/>
+									<ExtendedTooltip name="TokenДополнительный2РасширеннаяПодсказка" id="257"/>
+								</InputField>
+								<InputField name="КодМенчарта1" id="258">
+									<DataPath>Запись.КодМенчарта</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>username</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КодМенчарта1КонтекстноеМеню" id="259"/>
+									<ExtendedTooltip name="КодМенчарта1РасширеннаяПодсказка" id="260"/>
+								</InputField>
+								<InputField name="username" id="305">
+									<DataPath>1/0:fb7719c1-1ea0-429b-bf18-f59ca60498e8</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="usernameКонтекстноеМеню" id="306"/>
+									<ExtendedTooltip name="usernameРасширеннаяПодсказка" id="307"/>
+								</InputField>
+								<InputField name="supplierID5" id="261">
+									<DataPath>Запись.supplierID</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>password</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="supplierID5КонтекстноеМеню" id="262"/>
+									<ExtendedTooltip name="supplierID5РасширеннаяПодсказка" id="263"/>
+								</InputField>
+								<InputField name="URLДополнительный2" id="264">
+									<DataPath>Запись.URLДополнительный</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>client_id</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="URLДополнительный2КонтекстноеМеню" id="265"/>
+									<ExtendedTooltip name="URLДополнительный2РасширеннаяПодсказка" id="266"/>
+								</InputField>
+								<InputField name="ПрефиксОбмена1" id="270">
+									<DataPath>Запись.ПрефиксОбмена</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>client_secret</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПрефиксОбмена1КонтекстноеМеню" id="271"/>
+									<ExtendedTooltip name="ПрефиксОбмена1РасширеннаяПодсказка" id="272"/>
+								</InputField>
+								<Button name="ПолучитьТокенЗаказы" id="273">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПолучитьТокенЗаказы</CommandName>
+									<ExtendedTooltip name="ПолучитьТокенЗаказыРасширеннаяПодсказка" id="274"/>
+								</Button>
+								<InputField name="TokenДополнительный3" id="275">
+									<DataPath>Запись.TokenДополнительный2</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>access_token</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="TokenДополнительный3КонтекстноеМеню" id="276"/>
+									<ExtendedTooltip name="TokenДополнительный3РасширеннаяПодсказка" id="277"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаЛеманаПро" id="316">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Лемана ПРО (api 2026)</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа лемана про</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаЛеманаПроРасширеннаяПодсказка" id="317"/>
+					<ChildItems>
+						<InputField name="Client_id6" id="318">
+							<DataPath>Запись.Client_id</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Client_id6КонтекстноеМеню" id="319"/>
+							<ExtendedTooltip name="Client_id6РасширеннаяПодсказка" id="320"/>
+						</InputField>
+						<InputField name="Client_secret5" id="321">
+							<DataPath>Запись.Client_secret</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Client_secret5КонтекстноеМеню" id="322"/>
+							<ExtendedTooltip name="Client_secret5РасширеннаяПодсказка" id="323"/>
+						</InputField>
+						<Button name="ПолучитьТокен" id="327">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокен</CommandName>
+							<ExtendedTooltip name="ПолучитьТокенРасширеннаяПодсказка" id="328"/>
+						</Button>
+						<UsualGroup name="Группа25" id="332">
+							<Group>AlwaysHorizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа25РасширеннаяПодсказка" id="333"/>
+							<ChildItems>
+								<InputField name="Token4" id="324">
+									<DataPath>Запись.Token</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Token4КонтекстноеМеню" id="325"/>
+									<ExtendedTooltip name="Token4РасширеннаяПодсказка" id="326"/>
+								</InputField>
+								<InputField name="КлючAPIСтатистикиX67" id="329">
+									<DataPath>Запись.КлючAPIСтатистикиX64</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>token продолжение</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КлючAPIСтатистикиX67КонтекстноеМеню" id="330"/>
+									<ExtendedTooltip name="КлючAPIСтатистикиX67РасширеннаяПодсказка" id="331"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="СрокДействияТокена2" id="334">
+							<DataPath>Запись.СрокДействияТокена</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СрокДействияТокена2КонтекстноеМеню" id="335"/>
+							<ExtendedTooltip name="СрокДействияТокена2РасширеннаяПодсказка" id="336"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="Группа18" id="189">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Купер</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа18РасширеннаяПодсказка" id="190"/>
+					<ChildItems>
+						<InputField name="Client_id4" id="194">
+							<DataPath>Запись.Client_id</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Client id (контент)</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Client_id4КонтекстноеМеню" id="195"/>
+							<ExtendedTooltip name="Client_id4РасширеннаяПодсказка" id="196"/>
+						</InputField>
+						<InputField name="Client_secret3" id="197">
+							<DataPath>Запись.Client_secret</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Client secret (контент)</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Client_secret3КонтекстноеМеню" id="198"/>
+							<ExtendedTooltip name="Client_secret3РасширеннаяПодсказка" id="199"/>
+						</InputField>
+						<InputField name="КлючAPIСтатистикиX66" id="202">
+							<DataPath>Запись.КлючAPIСтатистикиX64</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Client id (заказы)</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="КлючAPIСтатистикиX66КонтекстноеМеню" id="203"/>
+							<ExtendedTooltip name="КлючAPIСтатистикиX66РасширеннаяПодсказка" id="204"/>
+						</InputField>
+						<InputField name="supplierID3" id="205">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Client secret (заказы)</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="supplierID3КонтекстноеМеню" id="206"/>
+							<ExtendedTooltip name="supplierID3РасширеннаяПодсказка" id="207"/>
+						</InputField>
+						<Button name="ПолучитьТокенКуперПоЗаказам" id="208">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокенКуперПоЗаказам</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить токен (заказы)</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ПолучитьТокенКуперПоЗаказамРасширеннаяПодсказка" id="209"/>
+						</Button>
+						<Button name="ПолучитьТокенКупер" id="200">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокенКупер</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить токен (контент)</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ПолучитьТокенКуперРасширеннаяПодсказка" id="201"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа1с" id="181">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1с</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1с</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="Группа1сРасширеннаяПодсказка" id="182"/>
+					<ChildItems>
+						<UsualGroup name="Группа1СОсновныеНастройки" id="287">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 с основные настройки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 с основные настройки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1СОсновныеНастройкиРасширеннаяПодсказка" id="288"/>
+							<ChildItems>
+								<InputField name="Client_secret2" id="186">
+									<DataPath>Запись.Client_secret</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пароль</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Client_secret2КонтекстноеМеню" id="187"/>
+									<ExtendedTooltip name="Client_secret2РасширеннаяПодсказка" id="188"/>
+								</InputField>
+								<CheckBoxField name="ИспользоватьНомерРеализацииАНеНомерЗаказа2" id="245">
+									<DataPath>Запись.ИспользоватьНомерРеализацииАНеНомерЗаказа</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Https</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользоватьНомерРеализацииАНеНомерЗаказа2КонтекстноеМеню" id="246"/>
+									<ExtendedTooltip name="ИспользоватьНомерРеализацииАНеНомерЗаказа2РасширеннаяПодсказка" id="247"/>
+								</CheckBoxField>
+								<InputField name="Client_id3" id="183">
+									<DataPath>Запись.Client_id</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пользователь</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Client_id3КонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="Client_id3РасширеннаяПодсказка" id="185"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа1СНастройкиОбменаРИБ" id="289">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 с настройки обмена РИБ</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 с настройки обмена РИБ</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1СНастройкиОбменаРИБРасширеннаяПодсказка" id="290"/>
+							<ChildItems>
+								<InputField name="АдресЦентральнойБазы" id="291">
+									<DataPath>Запись.АдресДляОбменаРИБ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="АдресЦентральнойБазыКонтекстноеМеню" id="292"/>
+									<ExtendedTooltip name="АдресЦентральнойБазыРасширеннаяПодсказка" id="293"/>
+								</InputField>
+								<InputField name="ПользовательЦентральнойБазы" id="294">
+									<DataPath>Запись.ПользовательОбменаРИБ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПользовательЦентральнойБазыКонтекстноеМеню" id="295"/>
+									<ExtendedTooltip name="ПользовательЦентральнойБазыРасширеннаяПодсказка" id="296"/>
+								</InputField>
+								<InputField name="ПарольЦентральнойБазы" id="297">
+									<DataPath>Запись.ПарольОбменаРИБ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПарольЦентральнойБазыКонтекстноеМеню" id="298"/>
+									<ExtendedTooltip name="ПарольЦентральнойБазыРасширеннаяПодсказка" id="299"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="ВыгрузкаВРИБ" id="284">
+							<DataPath>Запись.ВыгрузкаВРИБ</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВыгрузкаВРИБКонтекстноеМеню" id="285"/>
+							<ExtendedTooltip name="ВыгрузкаВРИБРасширеннаяПодсказка" id="286"/>
+							<Events>
+								<Event name="OnChange">ВыгрузкаВРИБПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</Page>
+				<Page name="Группа19" id="235">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магнит Маркет</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа19РасширеннаяПодсказка" id="236"/>
+					<ChildItems>
+						<InputField name="supplierID4" id="237">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Warehouse</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="supplierID4КонтекстноеМеню" id="238"/>
+							<ExtendedTooltip name="supplierID4РасширеннаяПодсказка" id="239"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаLamoda" id="216">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Lamoda</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа lamoda</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаLamodaРасширеннаяПодсказка" id="217"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация18" id="218">
+							<Visible>false</Visible>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В разработке</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Декорация18КонтекстноеМеню" id="219"/>
+							<ExtendedTooltip name="Декорация18РасширеннаяПодсказка" id="220"/>
+						</LabelDecoration>
+						<InputField name="partnerId" id="281">
+							<DataPath>Запись.supplierID</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>partnerId (для цен)</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="partnerIdКонтекстноеМеню" id="282"/>
+							<ExtendedTooltip name="partnerIdРасширеннаяПодсказка" id="283"/>
+						</InputField>
+						<InputField name="Client_id5" id="223">
+							<DataPath>Запись.Client_id</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Client_id5КонтекстноеМеню" id="224"/>
+							<ExtendedTooltip name="Client_id5РасширеннаяПодсказка" id="225"/>
+						</InputField>
+						<InputField name="Client_secret4" id="226">
+							<DataPath>Запись.Client_secret</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Client_secret4КонтекстноеМеню" id="227"/>
+							<ExtendedTooltip name="Client_secret4РасширеннаяПодсказка" id="228"/>
+						</InputField>
+						<InputField name="СрокДействияТокена1" id="229">
+							<DataPath>Запись.СрокДействияТокена</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СрокДействияТокена1КонтекстноеМеню" id="230"/>
+							<ExtendedTooltip name="СрокДействияТокена1РасширеннаяПодсказка" id="231"/>
+						</InputField>
+						<InputField name="IDСклада2" id="340">
+							<DataPath>Запись.IDСклада</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="IDСклада2КонтекстноеМеню" id="341"/>
+							<ExtendedTooltip name="IDСклада2РасширеннаяПодсказка" id="342"/>
+						</InputField>
+						<InputField name="PartnerCode" id="343">
+							<DataPath>Запись.PartnerCode</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="PartnerCodeКонтекстноеМеню" id="344"/>
+							<ExtendedTooltip name="PartnerCodeРасширеннаяПодсказка" id="345"/>
+						</InputField>
+						<Button name="ПолучитьТокенLamoda" id="221">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьТокенLamoda</CommandName>
+							<ExtendedTooltip name="ПолучитьТокенLamodaРасширеннаяПодсказка" id="222"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДоставка" id="162">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа доставка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДоставкаРасширеннаяПодсказка" id="163"/>
+					<ChildItems>
+						<InputField name="URLDostavista" id="164">
+							<DataPath>Запись.URLDostavista</DataPath>
+							<ContextMenu name="URLDostavistaКонтекстноеМеню" id="165"/>
+							<ExtendedTooltip name="URLDostavistaРасширеннаяПодсказка" id="166"/>
+						</InputField>
+						<InputField name="ТокенDostavista" id="167">
+							<DataPath>Запись.ТокенDostavista</DataPath>
+							<ContextMenu name="ТокенDostavistaКонтекстноеМеню" id="168"/>
+							<ExtendedTooltip name="ТокенDostavistaРасширеннаяПодсказка" id="169"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.goods_Магазины</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПоказатьПримеры" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать примеры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПолучитьТокенВКПоIDКабинета" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен ВК по ID кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен ВКПо IDКабинета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенВКПоIDКабинета</Action>
+		</Command>
+		<Command name="РаботаСКлючемx64" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с ключемx64</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с ключемx64</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаботаСКлючемx64</Action>
+		</Command>
+		<Command name="РаботаСЕдиным" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>https://statistics-api.wildberries.ru - для работы с единым ключом</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с единым</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаботаСЕдиным</Action>
+		</Command>
+		<Command name="ПолучитьТокенАвито" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен авито</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенАвито</Action>
+		</Command>
+		<Command name="ПолучитьJWTТокенLeroyMerlin" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить JWT-токен  </v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить JWTТокен leroy merlin</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьJWTТокенLeroyMerlin</Action>
+		</Command>
+		<Command name="ПолучитьТокенКупер" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен купер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен купер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенКупер</Action>
+		</Command>
+		<Command name="ПолучитьТокенКуперПоЗаказам" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен купер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен купер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенКуперПоЗаказам</Action>
+		</Command>
+		<Command name="ПолучитьТокенLamoda" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен lamoda</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен lamoda</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенLamoda</Action>
+		</Command>
+		<Command name="ПолучитьТокенЗаказы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен заказы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен заказы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокенЗаказы</Action>
+		</Command>
+		<Command name="ПолучитьТокен" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить токен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьТокен</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,739 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: "Отчет количество заказов по периодам"</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="ExternalEvent">ВнешнееСобытие</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="50">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<InputField name="ПервыйПериод" id="52">
+					<DataPath>ПервыйПериод</DataPath>
+					<ContextMenu name="ПервыйПериодКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ПервыйПериодРасширеннаяПодсказка" id="54"/>
+				</InputField>
+				<InputField name="ВторойПериод" id="55">
+					<DataPath>ВторойПериод</DataPath>
+					<ContextMenu name="ВторойПериодКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ВторойПериодРасширеннаяПодсказка" id="57"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="61">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="62"/>
+			<ChildItems>
+				<InputField name="МагазинWB" id="63">
+					<DataPath>МагазинWB</DataPath>
+					<ContextMenu name="МагазинWBКонтекстноеМеню" id="64"/>
+					<ExtendedTooltip name="МагазинWBРасширеннаяПодсказка" id="65"/>
+				</InputField>
+				<InputField name="МагазинOZON" id="66">
+					<DataPath>МагазинOZON</DataPath>
+					<ContextMenu name="МагазинOZONКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="МагазинOZONРасширеннаяПодсказка" id="68"/>
+				</InputField>
+				<CheckBoxField name="Совместно" id="79">
+					<DataPath>Совместно</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СовместноКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="СовместноРасширеннаяПодсказка" id="81"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="77">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="78"/>
+			<ChildItems>
+				<InputField name="СписокНоменклатур" id="58">
+					<DataPath>СписокНоменклатур</DataPath>
+					<ContextMenu name="СписокНоменклатурКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="СписокНоменклатурРасширеннаяПодсказка" id="60"/>
+					<Events>
+						<Event name="StartChoice">СписокНоменклатурНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ВидЦен" id="74">
+					<DataPath>ВидЦен</DataPath>
+					<ContextMenu name="ВидЦенКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ВидЦенРасширеннаяПодсказка" id="76"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТЧТовары" id="1">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЧТовары</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЧТоварыКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ТЧТоварыКоманднаяПанель" id="3">
+				<ChildItems>
+					<Button name="ТЧТоварыЗаполнитьПоWB" id="82">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьПоWB</CommandName>
+						<ExtendedTooltip name="ТЧТоварыЗаполнитьПоWBРасширеннаяПодсказка" id="83"/>
+					</Button>
+					<Button name="ТЧТоварыЗаполнитьПоOzon" id="84">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьПоOzon</CommandName>
+						<ExtendedTooltip name="ТЧТоварыЗаполнитьПоOzonРасширеннаяПодсказка" id="85"/>
+					</Button>
+					<Button name="ТЧТоварыЗаполнить" id="69">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.Заполнить</CommandName>
+						<ExtendedTooltip name="ТЧТоварыЗаполнитьРасширеннаяПодсказка" id="70"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТЧТоварыРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ТЧТоварыСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ТЧТовары</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧТоварыСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ТЧТоварыСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЧТоварыСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ТЧТовары</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧТоварыСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ТЧТоварыСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЧТоварыУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ТЧТовары</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧТоварыУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ТЧТоварыУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЧТоварыНомерПП" id="47">
+					<DataPath>ТЧТовары.НомерПП</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыНомерППКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ТЧТоварыНомерППРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ТЧТоварыНоменклатура" id="71">
+					<DataPath>ТЧТовары.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыНоменклатураКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ТЧТоварыНоменклатураРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ТЧТоварыАртикул1С" id="14">
+					<DataPath>ТЧТовары.Артикул1С</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыАртикул1СКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ТЧТоварыАртикул1СРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="ТЧТоварыАртикулWBOZON" id="17">
+					<DataPath>ТЧТовары.АртикулWBOZON</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыАртикулWBOZONКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ТЧТоварыАртикулWBOZONРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ТЧТоварыШтрихкод" id="20">
+					<DataPath>ТЧТовары.Штрихкод</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыШтрихкодКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ТЧТоварыШтрихкодРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ТЧТоварыНаименование" id="23">
+					<DataPath>ТЧТовары.Наименование</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыНаименованиеКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТЧТоварыНаименованиеРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ТЧТоварыКоличествоЗаказов1" id="26">
+					<DataPath>ТЧТовары.КоличествоЗаказов1</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыКоличествоЗаказов1КонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТЧТоварыКоличествоЗаказов1РасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТЧТоварыКоличествоЗаказов2" id="29">
+					<DataPath>ТЧТовары.КоличествоЗаказов2</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыКоличествоЗаказов2КонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТЧТоварыКоличествоЗаказов2РасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТЧТоварыКоличествоЗаказовFBO1" id="86">
+					<DataPath>ТЧТовары.КоличествоЗаказовFBO1</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыКоличествоЗаказовFBO1КонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ТЧТоварыКоличествоЗаказовFBO1РасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="ТЧТоварыКоличествоЗаказовFBO2" id="89">
+					<DataPath>ТЧТовары.КоличествоЗаказовFBO2</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыКоличествоЗаказовFBO2КонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ТЧТоварыКоличествоЗаказовFBO2РасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="ТЧТоварыОбщийОстатокНаСкладахWBOZON" id="38">
+					<DataPath>ТЧТовары.ОбщийОстатокНаСкладахWBOZON</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыОбщийОстатокНаСкладахWBOZONКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ТЧТоварыОбщийОстатокНаСкладахWBOZONРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ТЧТоварыОстаток1С" id="35">
+					<DataPath>ТЧТовары.Остаток1С</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыОстаток1СКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ТЧТоварыОстаток1СРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ТЧТоварыЗакупочнаяЦена" id="32">
+					<DataPath>ТЧТовары.ЗакупочнаяЦена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыЗакупочнаяЦенаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТЧТоварыЗакупочнаяЦенаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ТЧТоварыЦенаНаWBOZON" id="41">
+					<DataPath>ТЧТовары.ЦенаНаWBOZON</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыЦенаНаWBOZONКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ТЧТоварыЦенаНаWBOZONРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ТЧТоварыСкидкаНаWBOZON" id="44">
+					<DataPath>ТЧТовары.СкидкаНаWBOZON</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТЧТоварыСкидкаНаWBOZONКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ТЧТоварыСкидкаНаWBOZONРасширеннаяПодсказка" id="46"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТЧТовары" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧТовары</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Артикул1С" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул 1С</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="АртикулWBOZON" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул WB / OZON</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Штрихкод" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкод WB / Ozon</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоЗаказов1" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество заказов 1</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоЗаказов2" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество заказов 2</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗакупочнаяЦена" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закупочная цена</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Остаток1С" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток 1С</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОбщийОстатокНаСкладахWBOZON" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общий остаток на складах WB / OZON</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаНаWBOZON" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена на WB / OZON</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СкидкаНаWBOZON" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скидка на WB / OZON</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПП" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КоличествоЗаказовFBO1" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество заказов FBO 1</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоЗаказовFBO2" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество заказов FBO 2</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПервыйПериод" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первый период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПервыйПериод</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВторойПериод" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Второй период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ВторойПериод</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СписокНоменклатур" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список номенклатур</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>СписокНоменклатур</Field>
+			</Save>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="МагазинWB" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин WB</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<Save>
+				<Field>МагазинWB</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="МагазинOZON" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин OZON</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>МагазинOZON</Field>
+			</Save>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВидЦен" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+			<Save>
+				<Field>ВидЦен</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТЧЦен" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧЦен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Цена" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТЧВнешниеОстаткиФБОВБ" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧВнешние остатки ФБОВБ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="nmid" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Nmid</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Остаток" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Цена" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Скидка" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скидка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Совместно" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Совместно</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить совместно</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+		<Command name="ЗаполнитьПоWB" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по WB</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по WB</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоWB</Action>
+		</Command>
+		<Command name="ЗаполнитьПоOzon" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по OZON</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по ozon</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоOzon</Action>
+		</Command>
+	</Commands>
+</Form>

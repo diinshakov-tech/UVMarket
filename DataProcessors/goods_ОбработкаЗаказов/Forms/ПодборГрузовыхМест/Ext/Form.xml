@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Подбор грузовых мест: </v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="ExternalEvent">ВнешнееСобытие</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="30">
+			<Visible>false</Visible>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<InputField name="КоличествоКоробок" id="25">
+					<DataPath>КоличествоКоробок</DataPath>
+					<ContextMenu name="КоличествоКоробокКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="КоличествоКоробокРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<Button name="ЗаполнитьПропорцианально" id="28">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗаполнитьПропорцианально</CommandName>
+					<ExtendedTooltip name="ЗаполнитьПропорцианальноРасширеннаяПодсказка" id="29"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ГрузовыеМеста" id="1">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ГрузовыеМеста</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ГрузовыеМестаКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ГрузовыеМестаКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ГрузовыеМестаРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ГрузовыеМестаСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ГрузовыеМеста</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрузовыеМестаСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ГрузовыеМестаСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ГрузовыеМестаСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ГрузовыеМеста</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрузовыеМестаСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ГрузовыеМестаСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ГрузовыеМестаУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ГрузовыеМеста</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ГрузовыеМестаУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ГрузовыеМестаУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ГрузовыеМестаНомерСтроки" id="14">
+					<DataPath>Объект.ГрузовыеМеста.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаНомерСтрокиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ГрузовыеМестаНомерСтрокиРасширеннаяПодсказка" id="16"/>
+				</LabelField>
+				<InputField name="ГрузовыеМестаНоменклатура" id="17">
+					<DataPath>Объект.ГрузовыеМеста.Номенклатура</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<OpenButton>true</OpenButton>
+					<ContextMenu name="ГрузовыеМестаНоменклатураКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ГрузовыеМестаНоменклатураРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ГрузовыеМестаХарактеристика" id="41">
+					<DataPath>Объект.ГрузовыеМеста.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаХарактеристикаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ГрузовыеМестаХарактеристикаРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ГрузовыеМестаКоличество" id="32">
+					<DataPath>Объект.ГрузовыеМеста.Количество</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество в заказе</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаКоличествоКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ГрузовыеМестаКоличествоРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ГрузовыеМестаКоличествоНаГрузовоеМесто" id="35">
+					<DataPath>Объект.ГрузовыеМеста.КоличествоНаГрузовоеМесто</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаКоличествоНаГрузовоеМестоКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ГрузовыеМестаКоличествоНаГрузовоеМестоРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ГрузовыеМестаНомерГрузовогоМеста" id="20">
+					<DataPath>Объект.ГрузовыеМеста.НомерГрузовогоМеста</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаНомерГрузовогоМестаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ГрузовыеМестаНомерГрузовогоМестаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ГрузовыеМестаitemIndex" id="38">
+					<DataPath>Объект.ГрузовыеМеста.itemIndex</DataPath>
+					<Enabled>false</Enabled>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГрузовыеМестаitemIndexКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ГрузовыеМестаitemIndexРасширеннаяПодсказка" id="40"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Button name="СоздатьГрузовыеМеста" id="23">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.СоздатьГрузовыеМеста</CommandName>
+			<ExtendedTooltip name="СоздатьГрузовыеМестаРасширеннаяПодсказка" id="24"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.goods_ОбработкаЗаказов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="КоличествоКоробок" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество коробок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="shipmentId" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Shipment id</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="BaseZakaz" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Base zakaz</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодборСканер" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор сканер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Количество" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерГрузовогоМеста" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер грузового места</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ИспользуетсяСканер" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Используется сканер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоВсего" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество всего</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьПодключаемоеОборудование" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать подключаемое оборудование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоддерживаемыеТипыПодключаемогоОборудования" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поддерживаемые типы подключаемого оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьКоэффициентGoods" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать коэффициент goods</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьГрузовыеМеста" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать грузовые места</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать грузовые места</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьГрузовыеМеста</Action>
+		</Command>
+		<Command name="ЗаполнитьПропорцианально" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить пропорцианально</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить пропорцианально</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПропорцианально</Action>
+		</Command>
+	</Commands>
+</Form>

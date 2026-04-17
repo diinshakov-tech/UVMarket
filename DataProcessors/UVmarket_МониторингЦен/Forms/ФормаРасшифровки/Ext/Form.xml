@@ -1,0 +1,271 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="Декорация1" id="38">
+			<Font height="16" bold="true" kind="AutoFont"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продавец</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="39"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="40"/>
+		</LabelDecoration>
+		<UsualGroup name="Группа1" id="31">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<Table name="ТЧРасшифровки" id="1">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ТЧРасшифровки</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ТЧРасшифровкиКонтекстноеМеню" id="2"/>
+					<AutoCommandBar name="ТЧРасшифровкиКоманднаяПанель" id="3">
+						<ChildItems>
+							<Button name="ТЧРасшифровкиСохранитьExcel" id="41">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СохранитьExcel</CommandName>
+								<ExtendedTooltip name="ТЧРасшифровкиСохранитьExcelРасширеннаяПодсказка" id="42"/>
+							</Button>
+						</ChildItems>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ТЧРасшифровкиРасширеннаяПодсказка" id="4"/>
+					<SearchStringAddition name="ТЧРасшифровкиСтрокаПоиска" id="5">
+						<AdditionSource>
+							<Item>ТЧРасшифровки</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЧРасшифровкиСтрокаПоискаКонтекстноеМеню" id="6"/>
+						<ExtendedTooltip name="ТЧРасшифровкиСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ТЧРасшифровкиСостояниеПросмотра" id="8">
+						<AdditionSource>
+							<Item>ТЧРасшифровки</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЧРасшифровкиСостояниеПросмотраКонтекстноеМеню" id="9"/>
+						<ExtendedTooltip name="ТЧРасшифровкиСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ТЧРасшифровкиУправлениеПоиском" id="11">
+						<AdditionSource>
+							<Item>ТЧРасшифровки</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЧРасшифровкиУправлениеПоискомКонтекстноеМеню" id="12"/>
+						<ExtendedTooltip name="ТЧРасшифровкиУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ТЧРасшифровкиНомерПП" id="14">
+							<DataPath>ТЧРасшифровки.НомерПП</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>3</Width>
+							<ContextMenu name="ТЧРасшифровкиНомерППКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ТЧРасшифровкиНомерППРасширеннаяПодсказка" id="16"/>
+						</InputField>
+						<InputField name="ТЧРасшифровкиID" id="17">
+							<DataPath>ТЧРасшифровки.ID</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>3</Width>
+							<ContextMenu name="ТЧРасшифровкиIDКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ТЧРасшифровкиIDРасширеннаяПодсказка" id="19"/>
+						</InputField>
+						<InputField name="ТЧРасшифровкиНаименованиеТовара" id="28">
+							<DataPath>ТЧРасшифровки.НаименованиеТовара</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ТЧРасшифровкиНаименованиеТовараКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ТЧРасшифровкиНаименованиеТовараРасширеннаяПодсказка" id="30"/>
+						</InputField>
+						<InputField name="ТЧРасшифровкиЦенаРРЦ" id="20">
+							<DataPath>ТЧРасшифровки.ЦенаРРЦ</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ТЧРасшифровкиЦенаРРЦКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="ТЧРасшифровкиЦенаРРЦРасширеннаяПодсказка" id="22"/>
+						</InputField>
+						<InputField name="ТЧРасшифровкиЦенаПродавца" id="23">
+							<DataPath>ТЧРасшифровки.ЦенаПродавца</DataPath>
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ТЧРасшифровкиЦенаПродавцаКонтекстноеМеню" id="24"/>
+							<ExtendedTooltip name="ТЧРасшифровкиЦенаПродавцаРасширеннаяПодсказка" id="25"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ГруппаДиаграмма</v8:content>
+				</v8:item>
+			</Title>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="34"/>
+			<ChildItems>
+				<ChartField name="ДиаграммаНарушений" id="35">
+					<DataPath>ДиаграммаНарушений</DataPath>
+					<ContextMenu name="ДиаграммаНарушенийКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ДиаграммаНарушенийРасширеннаяПодсказка" id="37"/>
+				</ChartField>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="ЗакрытьФ" id="26">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗакрытьФ</CommandName>
+			<ExtendedTooltip name="ЗакрытьФРасширеннаяПодсказка" id="27"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_МониторингЦен</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТЧРасшифровки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧРасшифровки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ID" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаРРЦ" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЦенаПродавца" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена продавца</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НаименованиеТовара" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ДиаграммаНарушений" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма нарушений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗакрытьФ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть Ф</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗакрытьФ</Action>
+		</Command>
+		<Command name="СохранитьExcel" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить excel</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить excel</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьExcel</Action>
+		</Command>
+	</Commands>
+</Form>

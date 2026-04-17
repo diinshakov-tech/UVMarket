@@ -1,0 +1,3280 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>_ВерсияМ</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnReopen">ПриПовторномОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="128">
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="129"/>
+			<ChildItems>
+				<InputField name="Статус" id="119">
+					<DataPath>Статус</DataPath>
+					<Width>11</Width>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Новый</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Подтвержден</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Комплектация</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Отгружен</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.ОтмененГудсом</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.ОшибкаСтатуса</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Отменён</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.ЧастичноОтгружен</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.goods_Статус.EnumValue.Доставлен</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="СтатусКонтекстноеМеню" id="120"/>
+					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="121"/>
+					<Events>
+						<Event name="OnChange">СтатусПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СтатусОбеспечения" id="324">
+					<DataPath>СтатусОбеспечения</DataPath>
+					<Visible>false</Visible>
+					<Width>10</Width>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Создан</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Создан</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заказано</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Заказано</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>На складе</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">На складе</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="СтатусОбеспеченияКонтекстноеМеню" id="325"/>
+					<ExtendedTooltip name="СтатусОбеспеченияРасширеннаяПодсказка" id="326"/>
+					<Events>
+						<Event name="OnChange">СтатусОбеспеченияПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Магазин" id="141">
+					<DataPath>Магазин</DataPath>
+					<ContextMenu name="МагазинКонтекстноеМеню" id="142"/>
+					<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="143"/>
+					<Events>
+						<Event name="OnChange">МагазинПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПунктВыдачи" id="409">
+					<DataPath>ПунктВыдачи</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПунктВыдачиКонтекстноеМеню" id="410"/>
+					<ExtendedTooltip name="ПунктВыдачиРасширеннаяПодсказка" id="411"/>
+					<Events>
+						<Event name="OnChange">ПунктВыдачиПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПериодС" id="122">
+					<DataPath>ПериодС</DataPath>
+					<ContextMenu name="ПериодСКонтекстноеМеню" id="123"/>
+					<ExtendedTooltip name="ПериодСРасширеннаяПодсказка" id="124"/>
+				</InputField>
+				<InputField name="ПериодПо" id="125">
+					<DataPath>ПериодПо</DataPath>
+					<ContextMenu name="ПериодПоКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="ПериодПоРасширеннаяПодсказка" id="127"/>
+				</InputField>
+				<CheckBoxField name="ВсегдаТекущейдатой" id="130">
+					<DataPath>ВсегдаТекущейдатой</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущей датой</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВсегдаТекущейдатойКонтекстноеМеню" id="131"/>
+					<ExtendedTooltip name="ВсегдаТекущейдатойРасширеннаяПодсказка" id="132"/>
+				</CheckBoxField>
+				<Button name="ОбновитьСтатусы" id="357">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>Form.Command.ОбновитьСтатусы</CommandName>
+					<ExtendedTooltip name="ОбновитьСтатусыРасширеннаяПодсказка" id="358"/>
+				</Button>
+				<Button name="ЗагрузитьЗаказы" id="385">
+					<Type>UsualButton</Type>
+					<Visible>false</Visible>
+					<Representation>Picture</Representation>
+					<CommandName>Form.Command.ЗагрузитьЗаказы</CommandName>
+					<ExtendedTooltip name="ЗагрузитьЗаказыРасширеннаяПодсказка" id="386"/>
+				</Button>
+				<CheckBoxField name="ОбновлятьЗаказ" id="387">
+					<DataPath>ОбновлятьЗаказ</DataPath>
+					<Visible>false</Visible>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обновлять заказ (перезаписывать)</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОбновлятьЗаказКонтекстноеМеню" id="388"/>
+					<ExtendedTooltip name="ОбновлятьЗаказРасширеннаяПодсказка" id="389"/>
+				</CheckBoxField>
+				<CommandBar name="Группа8" id="253">
+					<CommandSource>Form</CommandSource>
+					<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="254"/>
+				</CommandBar>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="151">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы и дополнительные настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="152"/>
+			<ChildItems>
+				<CheckBoxField name="ПечатьМЛПослеКомплектации" id="148">
+					<DataPath>ПечатьМЛПослеКомплектации</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПечатьМЛПослеКомплектацииКонтекстноеМеню" id="149"/>
+					<ExtendedTooltip name="ПечатьМЛПослеКомплектацииРасширеннаяПодсказка" id="150"/>
+				</CheckBoxField>
+				<CheckBoxField name="ВБраузере" id="158">
+					<DataPath>ВБраузере</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВБраузереКонтекстноеМеню" id="159"/>
+					<ExtendedTooltip name="ВБраузереРасширеннаяПодсказка" id="160"/>
+				</CheckBoxField>
+				<CheckBoxField name="СвойМ" id="167">
+					<DataPath>СвойМ</DataPath>
+					<Visible>false</Visible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СвойМКонтекстноеМеню" id="168"/>
+					<ExtendedTooltip name="СвойМРасширеннаяПодсказка" id="169"/>
+				</CheckBoxField>
+				<Button name="ЗаказыСоздатьРеализацию" id="363">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СоздатьРеализацию</CommandName>
+					<ExtendedTooltip name="ЗаказыСоздатьРеализациюРасширеннаяПодсказка" id="364"/>
+				</Button>
+				<CheckBoxField name="НеПерезаписыватьРеализацию" id="382">
+					<DataPath>НеПерезаписыватьРеализацию</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не перезаполнять реализацию</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеПерезаписыватьРеализациюКонтекстноеМеню" id="383"/>
+					<ExtendedTooltip name="НеПерезаписыватьРеализациюРасширеннаяПодсказка" id="384"/>
+				</CheckBoxField>
+				<CheckBoxField name="СоздаватьОбщуюРеализацию" id="379">
+					<DataPath>СоздаватьОбщуюРеализацию</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создавать общую реализацию</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СоздаватьОбщуюРеализациюКонтекстноеМеню" id="380"/>
+					<ExtendedTooltip name="СоздаватьОбщуюРеализациюРасширеннаяПодсказка" id="381"/>
+				</CheckBoxField>
+				<Button name="ЗаказыСоздатьОрдер" id="297">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СоздатьОрдер</CommandName>
+					<ExtendedTooltip name="ЗаказыСоздатьОрдерРасширеннаяПодсказка" id="298"/>
+				</Button>
+				<Button name="СоздатьПередачуНаКомиссию" id="401">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СоздатьПередачуНаКомиссию</CommandName>
+					<ExtendedTooltip name="СоздатьПередачуНаКомиссиюРасширеннаяПодсказка" id="402"/>
+				</Button>
+				<CheckBoxField name="НеПерезаписыватьПередачу" id="403">
+					<DataPath>НеПерезаписыватьПередачу</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создавать общую передачу</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеПерезаписыватьПередачуКонтекстноеМеню" id="404"/>
+					<ExtendedTooltip name="НеПерезаписыватьПередачуРасширеннаяПодсказка" id="405"/>
+				</CheckBoxField>
+				<CheckBoxField name="СоздаватьОбщуюПередачу" id="406">
+					<DataPath>СоздаватьОбщуюПередачу</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не перезаписывать передачу (относится только когда 1 заказ 1 передача)</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СоздаватьОбщуюПередачуКонтекстноеМеню" id="407"/>
+					<ExtendedTooltip name="СоздаватьОбщуюПередачуРасширеннаяПодсказка" id="408"/>
+				</CheckBoxField>
+				<InputField name="ДатаРО" id="198">
+					<DataPath>ДатаРО</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Если дата РО заполнена, то печать происходит не по отмеченным заказам, а на данную дату</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ДатаРОКонтекстноеМеню" id="199"/>
+					<ExtendedTooltip name="ДатаРОРасширеннаяПодсказка" id="200"/>
+				</InputField>
+				<Button name="Проверка" id="359">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>Form.Command.Проверка</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.ExecuteTask</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ПроверкаРасширеннаяПодсказка" id="360"/>
+				</Button>
+				<Button name="ПрочитатьPDF" id="393">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>Form.Command.ПрочитатьPDF</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.OpenFile</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ПрочитатьPDFРасширеннаяПодсказка" id="394"/>
+				</Button>
+				<UsualGroup name="Группа14" id="301">
+					<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="302"/>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="группаДополнительныФильтры" id="361">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные фильтры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дополнительны фильтры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="группаДополнительныФильтрыРасширеннаяПодсказка" id="362"/>
+			<ChildItems>
+				<InputField name="ОтборНапечатан" id="367">
+					<DataPath>ОтборНапечатан</DataPath>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Да</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Да</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Нет</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Нет</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ОтборНапечатанКонтекстноеМеню" id="368"/>
+					<ExtendedTooltip name="ОтборНапечатанРасширеннаяПодсказка" id="369"/>
+					<Events>
+						<Event name="OnChange">ОтборНапечатанПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОтборНаименованиеТовара" id="370">
+					<DataPath>ОтборНаименованиеТовара</DataPath>
+					<ContextMenu name="ОтборНаименованиеТовараКонтекстноеМеню" id="371"/>
+					<ExtendedTooltip name="ОтборНаименованиеТовараРасширеннаяПодсказка" id="372"/>
+					<Events>
+						<Event name="OnChange">ОтборНаименованиеТовараПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОтборКоличествоВЗаказе" id="373">
+					<DataPath>ОтборКоличествоВЗаказе</DataPath>
+					<ContextMenu name="ОтборКоличествоВЗаказеКонтекстноеМеню" id="374"/>
+					<ExtendedTooltip name="ОтборКоличествоВЗаказеРасширеннаяПодсказка" id="375"/>
+					<Events>
+						<Event name="OnChange">ОтборКоличествоВЗаказеПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Заказы" id="1">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Заказы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗаказыКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ЗаказыКоманднаяПанель" id="3">
+				<ChildItems>
+					<Button name="ЗаказыОбновить" id="101">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Обновить</CommandName>
+						<ExtendedTooltip name="ЗаказыОбновитьРасширеннаяПодсказка" id="102"/>
+					</Button>
+					<Button name="ЗаказыОтметитьВсе" id="57">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ОтметитьВсе</CommandName>
+						<ExtendedTooltip name="ЗаказыОтметитьВсеРасширеннаяПодсказка" id="58"/>
+					</Button>
+					<Button name="ЗаказыСнятьВсе" id="59">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.СнятьВсе</CommandName>
+						<ExtendedTooltip name="ЗаказыСнятьВсеРасширеннаяПодсказка" id="60"/>
+					</Button>
+					<Button name="ЗаказыЗаполнитьРегПоМЛ" id="156">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ЗаполнитьРегПоМЛ</CommandName>
+						<ExtendedTooltip name="ЗаказыЗаполнитьРегПоМЛРасширеннаяПодсказка" id="157"/>
+					</Button>
+					<Button name="ЗаказыПечатьТоварногоЧека" id="163">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПечатьТоварногоЧека</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Товарный чек</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ЗаказыПечатьТоварногоЧекаРасширеннаяПодсказка" id="164"/>
+					</Button>
+					<Button name="ЗаказыПечатьРО" id="165">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПечатьРО</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>РО</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ЗаказыПечатьРОРасширеннаяПодсказка" id="166"/>
+					</Button>
+					<Button name="ЗаказыПеренестиДО" id="282">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПеренестиДО</CommandName>
+						<ExtendedTooltip name="ЗаказыПеренестиДОРасширеннаяПодсказка" id="283"/>
+					</Button>
+					<Button name="ЗаказыЛистСборкиГР" id="310">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ЛистСборкиГР</CommandName>
+						<ExtendedTooltip name="ЗаказыЛистСборкиГРРасширеннаяПодсказка" id="311"/>
+					</Button>
+					<Button name="ЗаказыОтменитьПроведение" id="327">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ОтменитьПроведение</CommandName>
+						<ExtendedTooltip name="ЗаказыОтменитьПроведениеРасширеннаяПодсказка" id="328"/>
+					</Button>
+					<Button name="ЗаказыНапечатан" id="344">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Напечатан</CommandName>
+						<ExtendedTooltip name="ЗаказыНапечатанРасширеннаяПодсказка" id="345"/>
+					</Button>
+					<Button name="ЗаказыНеНапечатан" id="346">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.НеНапечатан</CommandName>
+						<ExtendedTooltip name="ЗаказыНеНапечатанРасширеннаяПодсказка" id="347"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ЗаказыРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ЗаказыСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>Заказы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ЗаказыСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗаказыСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>Заказы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ЗаказыСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗаказыУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>Заказы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ЗаказыУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnActivateRow">ЗаказыПриАктивизацииСтроки</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ЗаказыНомерСтроки" id="14">
+					<DataPath>Объект.Заказы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыНомерСтрокиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ЗаказыНомерСтрокиРасширеннаяПодсказка" id="16"/>
+				</LabelField>
+				<CheckBoxField name="ЗаказыВыбор" id="20">
+					<DataPath>Объект.Заказы.Выбор</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыВыборКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ЗаказыВыборРасширеннаяПодсказка" id="22"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗаказыНапечатан1" id="348">
+					<DataPath>Объект.Заказы.Напечатан</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыНапечатан1КонтекстноеМеню" id="349"/>
+					<ExtendedTooltip name="ЗаказыНапечатан1РасширеннаяПодсказка" id="350"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыМагазин" id="138">
+					<DataPath>Объект.Заказы.Магазин</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыМагазинКонтекстноеМеню" id="139"/>
+					<ExtendedTooltip name="ЗаказыМагазинРасширеннаяПодсказка" id="140"/>
+				</InputField>
+				<CheckBoxField name="ЗаказыПроведен" id="329">
+					<DataPath>Объект.Заказы.Проведен</DataPath>
+					<Enabled>false</Enabled>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<HeaderPicture>
+						<xr:Ref>StdPicture.AppearanceCheckBox</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</HeaderPicture>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыПроведенКонтекстноеМеню" id="330"/>
+					<ExtendedTooltip name="ЗаказыПроведенРасширеннаяПодсказка" id="331"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыЗаказ" id="23">
+					<DataPath>Объект.Заказы.Заказ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<DropListButton>false</DropListButton>
+					<ChoiceButton>false</ChoiceButton>
+					<ClearButton>false</ClearButton>
+					<OpenButton>true</OpenButton>
+					<ContextMenu name="ЗаказыЗаказКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ЗаказыЗаказРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ЗаказыНомерСММ" id="338">
+					<DataPath>Объект.Заказы.НомерСММ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыНомерСММКонтекстноеМеню" id="339"/>
+					<ExtendedTooltip name="ЗаказыНомерСММРасширеннаяПодсказка" id="340"/>
+				</InputField>
+				<InputField name="ЗаказыBaseZakaz" id="51">
+					<DataPath>Объект.Заказы.BaseZakaz</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыBaseZakazКонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="ЗаказыBaseZakazРасширеннаяПодсказка" id="53"/>
+				</InputField>
+				<InputField name="ЗаказыshipmentId" id="54">
+					<DataPath>Объект.Заказы.shipmentId</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыshipmentIdКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="ЗаказыshipmentIdРасширеннаяПодсказка" id="56"/>
+				</InputField>
+				<InputField name="ЗаказыКоличествоГрузовыхМест" id="332">
+					<DataPath>Объект.Заказы.КоличествоГрузовыхМест</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыКоличествоГрузовыхМестКонтекстноеМеню" id="333"/>
+					<ExtendedTooltip name="ЗаказыКоличествоГрузовыхМестРасширеннаяПодсказка" id="334"/>
+				</InputField>
+				<CheckBoxField name="ЗаказыПечатьРО1" id="335">
+					<DataPath>Объект.Заказы.ПечатьРО</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправляет на печать реестра отгрузки только отмеченные заказы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<HeaderPicture>
+						<xr:Ref>StdPicture.PrintImmediately</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</HeaderPicture>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыПечатьРО1КонтекстноеМеню" id="336"/>
+					<ExtendedTooltip name="ЗаказыПечатьРО1РасширеннаяПодсказка" id="337"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыСтатус" id="96">
+					<DataPath>Объект.Заказы.Статус</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыСтатусКонтекстноеМеню" id="97"/>
+					<ExtendedTooltip name="ЗаказыСтатусРасширеннаяПодсказка" id="98"/>
+				</InputField>
+				<InputField name="ЗаказыЯчейкаВыдачи" id="214">
+					<DataPath>Объект.Заказы.ЯчейкаВыдачи</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыЯчейкаВыдачиКонтекстноеМеню" id="215"/>
+					<ExtendedTooltip name="ЗаказыЯчейкаВыдачиРасширеннаяПодсказка" id="216"/>
+				</InputField>
+				<InputField name="ЗаказыСтатусВыдачи" id="220">
+					<DataPath>Объект.Заказы.СтатусВыдачи</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыСтатусВыдачиКонтекстноеМеню" id="221"/>
+					<ExtendedTooltip name="ЗаказыСтатусВыдачиРасширеннаяПодсказка" id="222"/>
+				</InputField>
+				<InputField name="ЗаказыЖелаемаяДатаОтгрузки" id="110">
+					<DataPath>Объект.Заказы.ЖелаемаяДатаОтгрузки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыЖелаемаяДатаОтгрузкиКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ЗаказыЖелаемаяДатаОтгрузкиРасширеннаяПодсказка" id="112"/>
+				</InputField>
+				<InputField name="Заказыgoods_ДатаИстеченияСрокаРезерва" id="203">
+					<DataPath>Объект.Заказы.goods_ДатаИстеченияСрокаРезерва</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="Заказыgoods_ДатаИстеченияСрокаРезерваКонтекстноеМеню" id="204"/>
+					<ExtendedTooltip name="Заказыgoods_ДатаИстеченияСрокаРезерваРасширеннаяПодсказка" id="205"/>
+				</InputField>
+				<InputField name="Заказыgoods_НомерДоставкиСММ" id="206">
+					<DataPath>Объект.Заказы.goods_НомерДоставкиСММ</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="Заказыgoods_НомерДоставкиСММКонтекстноеМеню" id="207"/>
+					<ExtendedTooltip name="Заказыgoods_НомерДоставкиСММРасширеннаяПодсказка" id="208"/>
+				</InputField>
+				<InputField name="Заказыgoods_ПунктВыдачи" id="209">
+					<DataPath>Объект.Заказы.goods_ПунктВыдачи</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="Заказыgoods_ПунктВыдачиКонтекстноеМеню" id="210"/>
+					<ExtendedTooltip name="Заказыgoods_ПунктВыдачиРасширеннаяПодсказка" id="211"/>
+				</InputField>
+				<CheckBoxField name="ЗаказыЗаказОплачен" id="279">
+					<DataPath>Объект.Заказы.ЗаказОплачен</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыЗаказОплаченКонтекстноеМеню" id="280"/>
+					<ExtendedTooltip name="ЗаказыЗаказОплаченРасширеннаяПодсказка" id="281"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыОбеспечение" id="312">
+					<DataPath>Объект.Заказы.Обеспечение</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыОбеспечениеКонтекстноеМеню" id="313"/>
+					<ExtendedTooltip name="ЗаказыОбеспечениеРасширеннаяПодсказка" id="314"/>
+				</InputField>
+				<InputField name="ЗаказыЗаказПоставщику" id="315">
+					<DataPath>Объект.Заказы.ЗаказПоставщику</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыЗаказПоставщикуКонтекстноеМеню" id="316"/>
+					<ExtendedTooltip name="ЗаказыЗаказПоставщикуРасширеннаяПодсказка" id="317"/>
+				</InputField>
+				<InputField name="ЗаказыРеализация" id="318">
+					<DataPath>Объект.Заказы.Реализация</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыРеализацияКонтекстноеМеню" id="319"/>
+					<ExtendedTooltip name="ЗаказыРеализацияРасширеннаяПодсказка" id="320"/>
+				</InputField>
+				<InputField name="ЗаказыСостояние" id="354">
+					<DataPath>Объект.Заказы.Состояние</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыСостояниеКонтекстноеМеню" id="355"/>
+					<ExtendedTooltip name="ЗаказыСостояниеРасширеннаяПодсказка" id="356"/>
+				</InputField>
+				<CheckBoxField name="ЗаказыСозданВозврат" id="135">
+					<DataPath>Объект.Заказы.СозданВозврат</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыСозданВозвратКонтекстноеМеню" id="136"/>
+					<ExtendedTooltip name="ЗаказыСозданВозвратРасширеннаяПодсказка" id="137"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗаказыЭтоТест" id="107">
+					<DataPath>Объект.Заказы.ЭтоТест</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыЭтоТестКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="ЗаказыЭтоТестРасширеннаяПодсказка" id="109"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыСтатусПредыдущий" id="351">
+					<DataPath>Объект.Заказы.СтатусПредыдущий</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыСтатусПредыдущийКонтекстноеМеню" id="352"/>
+					<ExtendedTooltip name="ЗаказыСтатусПредыдущийРасширеннаяПодсказка" id="353"/>
+				</InputField>
+				<InputField name="ЗаказыКоличествоВЗаказе" id="376">
+					<DataPath>Объект.Заказы.КоличествоВЗаказе</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыКоличествоВЗаказеКонтекстноеМеню" id="377"/>
+					<ExtendedTooltip name="ЗаказыКоличествоВЗаказеРасширеннаяПодсказка" id="378"/>
+				</InputField>
+				<InputField name="ЗаказыОплачено" id="390">
+					<DataPath>Объект.Заказы.Оплачено</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыОплаченоКонтекстноеМеню" id="391"/>
+					<ExtendedTooltip name="ЗаказыОплаченоРасширеннаяПодсказка" id="392"/>
+				</InputField>
+				<InputField name="ЗаказыДоставкаОт" id="395">
+					<DataPath>Объект.Заказы.ДоставкаОт</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЗаказыДоставкаОтКонтекстноеМеню" id="396"/>
+					<ExtendedTooltip name="ЗаказыДоставкаОтРасширеннаяПодсказка" id="397"/>
+				</InputField>
+				<InputField name="ЗаказыДоставкаДо" id="398">
+					<DataPath>Объект.Заказы.ДоставкаДо</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЗаказыДоставкаДоКонтекстноеМеню" id="399"/>
+					<ExtendedTooltip name="ЗаказыДоставкаДоРасширеннаяПодсказка" id="400"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Группа3" id="178">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Витрина и доставка</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="179"/>
+			<ChildItems>
+				<CommandBar name="СписокНоменклатурыГруппа1" id="172">
+					<ExtendedTooltip name="СписокНоменклатурыГруппа1РасширеннаяПодсказка" id="173"/>
+					<ChildItems>
+						<Button name="СписокНоменклатурыОтправитьПодтверждение" id="94">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОтправитьПодтверждение</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыОтправитьПодтверждениеРасширеннаяПодсказка" id="95"/>
+						</Button>
+						<Button name="СписокНоменклатурыОтменитьЗаказИПометитьНаУдаление" id="99">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОтменитьЗаказИПометитьНаУдаление</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отменить</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="СписокНоменклатурыОтменитьЗаказИПометитьНаУдалениеРасширеннаяПодсказка" id="100"/>
+						</Button>
+						<Button name="СписокНоменклатурыКомплектация" id="103">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.Комплектация</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыКомплектацияРасширеннаяПодсказка" id="104"/>
+						</Button>
+						<Button name="СписокНоменклатурыОдноМесто" id="146">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОдноМесто</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыОдноМестоРасширеннаяПодсказка" id="147"/>
+						</Button>
+						<Button name="СписокНоменклатурыОтгружен" id="105">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.Отгружен</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отгрузить</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="СписокНоменклатурыОтгруженРасширеннаяПодсказка" id="106"/>
+						</Button>
+						<Button name="СписокНоменклатурыСнятьБлокировкуКнопок" id="113">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.СнятьБлокировкуКнопок</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Снять блок</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="СписокНоменклатурыСнятьБлокировкуКнопокРасширеннаяПодсказка" id="114"/>
+						</Button>
+						<Button name="СписокНоменклатурыМЛ" id="144">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.МЛ</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыМЛРасширеннаяПодсказка" id="145"/>
+						</Button>
+						<Button name="СписокНоменклатурыТ" id="117">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>Form.Command.Т</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыТРасширеннаяПодсказка" id="118"/>
+						</Button>
+						<Button name="СписокНоменклатурыПечатьГр" id="161">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПечатьГр</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыПечатьГрРасширеннаяПодсказка" id="162"/>
+						</Button>
+						<Button name="СписокНоменклатурыРазукомплектоватьОтмененныйЗаказ" id="133">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>Form.Command.РазукомплектоватьОтмененныйЗаказ</CommandName>
+							<Picture>
+								<xr:Ref>StdPicture.SpreadsheetDeleteComment</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ExtendedTooltip name="СписокНоменклатурыРазукомплектоватьОтмененныйЗаказРасширеннаяПодсказка" id="134"/>
+						</Button>
+						<Button name="ПечатьЛП" id="255">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПечатьЛП</CommandName>
+							<ExtendedTooltip name="ПечатьЛПРасширеннаяПодсказка" id="256"/>
+						</Button>
+						<Button name="ПечатьЛППоЗаказам" id="308">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПечатьЛППоЗаказам</CommandName>
+							<ExtendedTooltip name="ПечатьЛППоЗаказамРасширеннаяПодсказка" id="309"/>
+						</Button>
+						<Button name="ПроверкаЗаказаПриСборке" id="257">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ПроверкаЗаказаПриСборке</CommandName>
+							<ExtendedTooltip name="ПроверкаЗаказаПриСборкеРасширеннаяПодсказка" id="258"/>
+						</Button>
+						<Button name="ОстаткиИДоступностьОтчет" id="303">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОстаткиИДоступностьОтчет</CommandName>
+							<ExtendedTooltip name="ОстаткиИДоступностьОтчетРасширеннаяПодсказка" id="304"/>
+						</Button>
+					</ChildItems>
+				</CommandBar>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="182">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закажи и забери</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="183"/>
+			<ChildItems>
+				<CommandBar name="СписокНоменклатурыГруппаЗиз" id="174">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЗиЗ выдача/отказ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список номенклатуры группа зиз</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СписокНоменклатурыГруппаЗизРасширеннаяПодсказка" id="175"/>
+					<ChildItems>
+						<Button name="СписокНоменклатурыОтправитьПодтверждение1" id="184">
+							<Type>CommandBarButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.ОтправитьПодтверждение</CommandName>
+							<ExtendedTooltip name="СписокНоменклатурыОтправитьПодтверждение1РасширеннаяПодсказка" id="185"/>
+						</Button>
+						<Popup name="Группа5" id="247">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Комплектация</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="248"/>
+							<ChildItems>
+								<Button name="СписокНоменклатурыКомплектация1" id="188">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.Комплектация</CommandName>
+									<ExtendedTooltip name="СписокНоменклатурыКомплектация1РасширеннаяПодсказка" id="189"/>
+								</Button>
+								<Button name="ЧастичнаяКомплектацияЗиЗ" id="243">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЧастичнаяКомплектацияЗиЗ</CommandName>
+									<ExtendedTooltip name="ЧастичнаяКомплектацияЗиЗРасширеннаяПодсказка" id="244"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+						<Popup name="Группа6" id="249">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отменить</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="250"/>
+							<ChildItems>
+								<Button name="СписокНоменклатурыОтменитьЗаказИПометитьНаУдаление1" id="186">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ОтменитьЗаказИПометитьНаУдаление</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отменить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="СписокНоменклатурыОтменитьЗаказИПометитьНаУдаление1РасширеннаяПодсказка" id="187"/>
+								</Button>
+								<Button name="ЧастичнаяОтменаПослеКомплектации" id="245">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЧастичнаяОтменаПослеКомплектации</CommandName>
+									<ExtendedTooltip name="ЧастичнаяОтменаПослеКомплектацииРасширеннаяПодсказка" id="246"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+						<Popup name="Группа9" id="273">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отмены от покупателя</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="274"/>
+							<ChildItems>
+								<Button name="ЗиЗПодтвердитьОтмену" id="275">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЗиЗПодтвердитьОтмену</CommandName>
+									<ExtendedTooltip name="ЗиЗПодтвердитьОтменуРасширеннаяПодсказка" id="276"/>
+								</Button>
+								<Button name="ЗиЗОпровергрнутьОтмену" id="277">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЗиЗОпровергнутьОтмену</CommandName>
+									<ExtendedTooltip name="ЗиЗОпровергрнутьОтменуРасширеннаяПодсказка" id="278"/>
+								</Button>
+								<Button name="СписокНоменклатурыОтменитьСР" id="170">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ОтменитьСР</CommandName>
+									<ExtendedTooltip name="СписокНоменклатурыОтменитьСРРасширеннаяПодсказка" id="171"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+						<Popup name="Группа7" id="251">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выдача</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="252"/>
+							<ChildItems>
+								<Button name="СписокНоменклатурыВыдачаЗаказа" id="176">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ВыдачаЗаказа</CommandName>
+									<ExtendedTooltip name="СписокНоменклатурыВыдачаЗаказаРасширеннаяПодсказка" id="177"/>
+								</Button>
+								<Button name="ЧастичныйВыкуп" id="212">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЧастичныйВыкуп</CommandName>
+									<ExtendedTooltip name="ЧастичныйВыкупРасширеннаяПодсказка" id="213"/>
+								</Button>
+								<Button name="ОтказОтВыдачи" id="180">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ОтказОтВыдачи</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Полный отказ</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ОтказОтВыдачиРасширеннаяПодсказка" id="181"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+					</ChildItems>
+				</CommandBar>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ДоставкаСиламиМерчанта" id="223">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доставка силами продавца до клиента (DBS)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доставка силами мерчанта</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="ДоставкаСиламиМерчантаРасширеннаяПодсказка" id="224"/>
+			<ChildItems>
+				<CommandBar name="Группа10" id="284">
+					<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="285"/>
+					<ChildItems>
+						<Button name="КомплектацияДСМ" id="225">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.КомплектацияДСМ</CommandName>
+							<ExtendedTooltip name="КомплектацияДСМРасширеннаяПодсказка" id="226"/>
+						</Button>
+						<Button name="ОтменитьДСМ" id="241">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОтменитьДСМ</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отменить</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ОтменитьДСМРасширеннаяПодсказка" id="242"/>
+						</Button>
+						<Popup name="Группа12" id="290">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отмены от покупателя</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="291"/>
+							<ChildItems>
+								<Button name="ОтменитьПоСрокуРезерваДСМ" id="231">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ОтменитьПоСрокуРезерваДСМ</CommandName>
+									<ExtendedTooltip name="ОтменитьПоСрокуРезерваДСМРасширеннаяПодсказка" id="232"/>
+								</Button>
+								<Button name="ЗиЗПодтвердитьОтмену1" id="288">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЗиЗПодтвердитьОтмену</CommandName>
+									<ExtendedTooltip name="ЗиЗПодтвердитьОтмену1РасширеннаяПодсказка" id="289"/>
+								</Button>
+								<Button name="ЗиЗОпровергнутьОтмену" id="292">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ЗиЗОпровергнутьОтмену</CommandName>
+									<ExtendedTooltip name="ЗиЗОпровергнутьОтменуРасширеннаяПодсказка" id="293"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+						<ButtonGroup name="Группа11" id="286">
+							<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="287"/>
+						</ButtonGroup>
+						<Button name="ВыдачаДСМ" id="227">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ВыдачаДСМ</CommandName>
+							<ExtendedTooltip name="ВыдачаДСМРасширеннаяПодсказка" id="228"/>
+						</Button>
+						<Button name="ЧастичныйВыкупДСМ" id="239">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ЧастичныйВыкупДСМ</CommandName>
+							<ExtendedTooltip name="ЧастичныйВыкупДСМРасширеннаяПодсказка" id="240"/>
+						</Button>
+						<Button name="ОтказДСМ" id="237">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ОтказДСМ</CommandName>
+							<ExtendedTooltip name="ОтказДСМРасширеннаяПодсказка" id="238"/>
+						</Button>
+					</ChildItems>
+				</CommandBar>
+				<Button name="ПодтвертитьДСМ" id="233">
+					<Type>UsualButton</Type>
+					<Visible>false</Visible>
+					<CommandName>Form.Command.ПодтвертитьДСМ</CommandName>
+					<ExtendedTooltip name="ПодтвертитьДСМРасширеннаяПодсказка" id="234"/>
+				</Button>
+				<Button name="ОтменитьПоЗапросуДСМ" id="235">
+					<Type>UsualButton</Type>
+					<Visible>false</Visible>
+					<CommandName>Form.Command.ОтменитьПоЗапросуДСМ</CommandName>
+					<ExtendedTooltip name="ОтменитьПоЗапросуДСМРасширеннаяПодсказка" id="236"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЭкспрессДоставка" id="259">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Экспресс доставка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа экспресс доставка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="ГруппаЭкспрессДоставкаРасширеннаяПодсказка" id="260"/>
+			<ChildItems>
+				<Button name="ОтправитьПодтверждение" id="261">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтправитьПодтверждение</CommandName>
+					<ExtendedTooltip name="ОтправитьПодтверждениеРасширеннаяПодсказка" id="262"/>
+				</Button>
+				<Button name="ОтменитьЗаказИПометитьНаУдаление" id="263">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтменитьЗаказИПометитьНаУдаление</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отменить</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ОтменитьЗаказИПометитьНаУдалениеРасширеннаяПодсказка" id="264"/>
+				</Button>
+				<Button name="ОдноМесто" id="265">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОдноМесто</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комплектация</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ОдноМестоРасширеннаяПодсказка" id="266"/>
+				</Button>
+				<Button name="ЧастичноЭкспресс" id="271">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЧастичноЭкспресс</CommandName>
+					<ExtendedTooltip name="ЧастичноЭкспрессРасширеннаяПодсказка" id="272"/>
+				</Button>
+				<Button name="ВыдачаДСМ1" id="267">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ВыдачаДСМ</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выдать</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ВыдачаДСМ1РасширеннаяПодсказка" id="268"/>
+				</Button>
+				<Button name="ОтказДСМ1" id="269">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОтказДСМ</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отказ при выдачи</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ОтказДСМ1РасширеннаяПодсказка" id="270"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСборкаИКомплектация" id="190">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сборка и комплектация</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сборка и комплектация</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="ГруппаСборкаИКомплектацияРасширеннаяПодсказка" id="191"/>
+			<ChildItems>
+				<Button name="ПечатьЛистаПодбора" id="192">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПечатьЛистаПодбора</CommandName>
+					<ExtendedTooltip name="ПечатьЛистаПодбораРасширеннаяПодсказка" id="193"/>
+				</Button>
+				<Button name="РазложитьЗаказыПоЯчейкам" id="196">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.РазложитьЗаказыПоЯчейкам</CommandName>
+					<ExtendedTooltip name="РазложитьЗаказыПоЯчейкамРасширеннаяПодсказка" id="197"/>
+				</Button>
+				<Button name="КомплектацияГотовыхЗаказов" id="201">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.КомплектацияГотовыхЗаказов</CommandName>
+					<ExtendedTooltip name="КомплектацияГотовыхЗаказовРасширеннаяПодсказка" id="202"/>
+				</Button>
+				<InputField name="СтатусВыдачи" id="217">
+					<DataPath>СтатусВыдачи</DataPath>
+					<ContextMenu name="СтатусВыдачиКонтекстноеМеню" id="218"/>
+					<ExtendedTooltip name="СтатусВыдачиРасширеннаяПодсказка" id="219"/>
+					<Events>
+						<Event name="OnChange">СтатусВыдачиПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа13" id="299">
+			<Width>6</Width>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="300"/>
+			<ChildItems>
+				<Table name="СписокНоменклатуры" id="61">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>5</Height>
+					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<EnableStartDrag>true</EnableStartDrag>
+					<DataPath>СписокНоменклатуры</DataPath>
+					<RowPictureDataPath>СписокНоменклатуры.DefaultPicture</RowPictureDataPath>
+					<AutoRefresh>true</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="СписокНоменклатурыКонтекстноеМеню" id="62"/>
+					<AutoCommandBar name="СписокНоменклатурыКоманднаяПанель" id="63">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокНоменклатурыРасширеннаяПодсказка" id="64"/>
+					<SearchStringAddition name="СписокНоменклатурыСтрокаПоиска" id="65">
+						<AdditionSource>
+							<Item>СписокНоменклатуры</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокНоменклатурыСтрокаПоискаКонтекстноеМеню" id="66"/>
+						<ExtendedTooltip name="СписокНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="67"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокНоменклатурыСостояниеПросмотра" id="68">
+						<AdditionSource>
+							<Item>СписокНоменклатуры</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="69"/>
+						<ExtendedTooltip name="СписокНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="70"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокНоменклатурыУправлениеПоиском" id="71">
+						<AdditionSource>
+							<Item>СписокНоменклатуры</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокНоменклатурыУправлениеПоискомКонтекстноеМеню" id="72"/>
+						<ExtendedTooltip name="СписокНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="73"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<LabelField name="СписокНоменклатурыАртикул" id="294">
+							<DataPath>СписокНоменклатуры.Артикул</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Width>5</Width>
+							<ContextMenu name="СписокНоменклатурыАртикулКонтекстноеМеню" id="295"/>
+							<ExtendedTooltip name="СписокНоменклатурыАртикулРасширеннаяПодсказка" id="296"/>
+							<Events>
+								<Event name="Click">СписокНоменклатурыАртикулНажатие</Event>
+							</Events>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыНоменклатура" id="83">
+							<DataPath>СписокНоменклатуры.Номенклатура</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="СписокНоменклатурыНоменклатураКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="СписокНоменклатурыНоменклатураРасширеннаяПодсказка" id="85"/>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыХарактеристика" id="153">
+							<DataPath>СписокНоменклатуры.Характеристика</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="СписокНоменклатурыХарактеристикаКонтекстноеМеню" id="154"/>
+							<ExtendedTooltip name="СписокНоменклатурыХарактеристикаРасширеннаяПодсказка" id="155"/>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыКоличество" id="80">
+							<DataPath>СписокНоменклатуры.Количество</DataPath>
+							<ContextMenu name="СписокНоменклатурыКоличествоКонтекстноеМеню" id="81"/>
+							<ExtendedTooltip name="СписокНоменклатурыКоличествоРасширеннаяПодсказка" id="82"/>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыЦена" id="321">
+							<DataPath>СписокНоменклатуры.Цена</DataPath>
+							<ContextMenu name="СписокНоменклатурыЦенаКонтекстноеМеню" id="322"/>
+							<ExtendedTooltip name="СписокНоменклатурыЦенаРасширеннаяПодсказка" id="323"/>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыСвободныйОстаток" id="86">
+							<DataPath>СписокНоменклатуры.СвободныйОстаток</DataPath>
+							<ContextMenu name="СписокНоменклатурыСвободныйОстатокКонтекстноеМеню" id="87"/>
+							<ExtendedTooltip name="СписокНоменклатурыСвободныйОстатокРасширеннаяПодсказка" id="88"/>
+						</LabelField>
+						<LabelField name="СписокНоменклатурыЗаказ" id="77">
+							<DataPath>СписокНоменклатуры.Заказ</DataPath>
+							<ContextMenu name="СписокНоменклатурыЗаказКонтекстноеМеню" id="78"/>
+							<ExtendedTooltip name="СписокНоменклатурыЗаказРасширеннаяПодсказка" id="79"/>
+						</LabelField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.goods_ОбработкаЗаказов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокНоменклатуры" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	1 КАК НомерСтроки,
+	1 КАК Заказ,
+	1 КАК Номенклатура,
+	1 КАК Количество,
+	1 КАК Цена,
+	1 КАК Артикул,
+	1 КАК КоличествоДляПодтверждения,
+	1 КАК СозданВозврат,
+	1 КАК Характеристика,
+	1 КАК СвободныйОстаток</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Статус" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.goods_Статус</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Статус</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПериодС" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>С</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ПериодС</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПериодПо" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ПериодПо</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СтатусСтрокой" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус строкой</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>СтатусСтрокой</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВсегдаТекущейдатой" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всегда текущей датой</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ВсегдаТекущейдатой</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Магазин" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<Save>
+				<Field>Магазин</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПечатьМЛПослеКомплектации" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать МЛ после комплектации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВБраузере" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В браузере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СвойМ" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Свой М</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокСхемРаботы" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список схем работы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:EnumRef.goods_СхемаРаботы</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="Реквизит1" id="13">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаОтгрузкиДляПечатиРеестра" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата отгрузки для печати реестра</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаРО" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата РО</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<Save>
+				<Field>ДатаРО</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СтатусВыдачи" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус выдачи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.goods_СтатусыЗаказовВРаботе</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяКонфигурации" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя конфигурации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УпрощеннаяСхемаСборкиОтгрузки" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Упрощенная схема сборки отгрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусПриОтмене" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус при отмене</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СоглашениеНеИспользуется" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Соглашение не используется</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрПартнер" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр партнер</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПричинаОтменыСНашейСтороны" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Причина отмены с нашей стороны</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="УникальныйИдентификаторФормы" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уникальный идентификатор формы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьОплатаНаСайте" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть оплата на сайте</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусОбеспечения" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус обеспечения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборНапечатан" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напечатан</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>3</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборНаименованиеТовара" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование товара</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборКоличествоВЗаказе" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор количества равно</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьОбщуюРеализацию" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать общую реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>СоздаватьОбщуюРеализацию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="НеПерезаписыватьРеализацию" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не перезаписывать реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>НеПерезаписыватьРеализацию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СхемаПродажСтрокой" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Схема продаж строкой</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОбновлятьЗаказ" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновлять заказ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НеПерезаписыватьПередачу" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не перезаписывать передачу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьОбщуюПередачу" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать общую передачу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>СоздаватьОбщуюПередачу</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПунктВыдачи" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пункт выдачи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_ПунктыВыдачиЗаказов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяКонфигурацииUV" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя конфигурации UV</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.ЗаказОплачен</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#CCFFCC</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.ЕстьПоступление</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#CCFFCC</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.ЕстьЗаказПоставщику</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#F0FF00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.Статус</dcsset:left>
+						<dcsset:comparisonType>Contains</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:string">Отменён со стороны goods</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FFADAD</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.Статус</dcsset:left>
+						<dcsset:comparisonType>Contains</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:string">Отгружен</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#CCFFCC</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.Состояние</dcsset:left>
+						<dcsset:comparisonType>Contains</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:string">В процессе отгрузки</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#CCFFFF</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыМагазин</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыBaseZakaz</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыshipmentId</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатус</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЖелаемаяДатаОтгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСозданВозврат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказОплачен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыЗаказПоставщику</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыОбеспечение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыРеализация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоГрузовыхМест</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПроведен</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНомерСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыПечатьРО1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСтатусПредыдущий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыСостояние</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыНапечатан1</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыКоличествоВЗаказе</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Заказы.Статус</dcsset:left>
+						<dcsset:comparisonType>Contains</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:string">Доставлен</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#C0C0C0</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ОтметитьВсе" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтметитьВсе</Action>
+		</Command>
+		<Command name="СнятьВсе" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СнятьВсе</Action>
+		</Command>
+		<Command name="ЗаполнитьКоличествоПоОстатку" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить количество по остатку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить количество по остатку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьКоличествоПоОстатку</Action>
+		</Command>
+		<Command name="ОтправитьПодтверждение" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подтвердить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить подтверждение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьПодтверждение</Action>
+		</Command>
+		<Command name="ОтменитьЗаказИПометитьНаУдаление" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить заказ и пометить на удаление</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить заказ и пометить на удаление</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьЗаказИПометитьНаУдаление</Action>
+		</Command>
+		<Command name="Обновить" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="Комплектация" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Комплектация</Action>
+		</Command>
+		<Command name="Отгружен" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отгружен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отгружен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отгружен</Action>
+		</Command>
+		<Command name="СнятьБлокировкуКнопок" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять блокировку кнопок</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять блокировку кнопок</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СнятьБлокировкуКнопок</Action>
+		</Command>
+		<Command name="Т" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить этикетку api</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить этикетку api</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.EndEdit</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Т</Action>
+		</Command>
+		<Command name="РазукомплектоватьОтмененныйЗаказ" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разукомплектовать отмененный заказ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разукомплектовать отмененный заказ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.AppearanceCross</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>РазукомплектоватьОтмененныйЗаказ</Action>
+		</Command>
+		<Command name="МЛ" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этикетка по API</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Этикетка по API</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Properties</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>МЛ</Action>
+		</Command>
+		<Command name="ОдноМесто" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одно место</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одно место</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОдноМесто</Action>
+		</Command>
+		<Command name="ЗаполнитьРегПоМЛ" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить рег по МЛ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить рег по МЛ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>0:ab1ccb10-a38e-4a37-9480-b8f4a728bad3</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗаполнитьРегПоМЛ</Action>
+		</Command>
+		<Command name="ПечатьГр" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать собственной этикетки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать собственной этикетки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьГр</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="Команда1" id="16"/>
+		<Command name="ПечатьТоварногоЧека" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать товарного чека</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать товарного чека</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьТоварногоЧека</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ПечатьРО" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать РО</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать РО</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.PrintImmediately</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьРО</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ОтменитьСР" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить (СР)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить СР</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьСР</Action>
+		</Command>
+		<Command name="ВыдачаЗаказа" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдача</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдача заказа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыдачаЗаказа</Action>
+		</Command>
+		<Command name="ОтказОтВыдачи" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказ от выдачи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказ от выдачи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтказОтВыдачи</Action>
+		</Command>
+		<Command name="ПечатьЛистаПодбора" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать листа подбора</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать листа подбора</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьЛистаПодбора</Action>
+		</Command>
+		<Command name="РазложитьЗаказыПоЯчейкам" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разложить заказы по ячейкам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разложить заказы по ячейкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РазложитьЗаказыПоЯчейкам</Action>
+		</Command>
+		<Command name="КомплектацияГотовыхЗаказов" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация готовых заказов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация готовых заказов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомплектацияГотовыхЗаказов</Action>
+		</Command>
+		<Command name="ЧастичныйВыкуп" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичный выкуп</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧастичныйВыкуп</Action>
+		</Command>
+		<Command name="КомплектацияДСМ" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комплектация ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомплектацияДСМ</Action>
+		</Command>
+		<Command name="ВыдачаДСМ" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдача</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выдача ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыдачаДСМ</Action>
+		</Command>
+		<Command name="ПодтвертитьДСМ" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить дату доставки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подтвертить ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодтвертитьДСМ</Action>
+		</Command>
+		<Command name="ОтменитьПоСрокуРезерваДСМ" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить по (СР)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить по сроку резерва ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьПоСрокуРезерваДСМ</Action>
+		</Command>
+		<Command name="ОтменитьПоЗапросуДСМ" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить по запросу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить по запросу ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ОтказДСМ" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказ от всего заказа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказ ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтказДСМ</Action>
+		</Command>
+		<Command name="ЧастичныйВыкупДСМ" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичный выкуп</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичный выкуп ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧастичныйВыкупДСМ</Action>
+		</Command>
+		<Command name="ОтменитьДСМ" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить ДСМ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить ДСМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьДСМ</Action>
+		</Command>
+		<Command name="ЧастичнаяКомплектацияЗиЗ" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичная комплектация </v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧастичнаяКомплектацияЗиЗ</Action>
+		</Command>
+		<Command name="ЧастичнаяОтменаПослеКомплектации" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частичная отмена после комплектации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧастичнаяОтменаПослеКомплектации</Action>
+		</Command>
+		<Command name="ТестСерверПечать" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест сервер печать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест сервер печать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТестСерверПечать</Action>
+		</Command>
+		<Command name="ПечатьЛП" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ЛП</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать листа подбора</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>0:ab1ccb10-a38e-4a37-9480-b8f4a728bad3</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьЛП</Action>
+		</Command>
+		<Command name="ПроверкаЗаказаПриСборке" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка заказа при сборке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка заказа при сборке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.QueryWizardReplaceTable</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПроверкаЗаказаПриСборке</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ЧастичноЭкспресс" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частично</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частично экспресс</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧастичноЭкспресс</Action>
+		</Command>
+		<Command name="ЗиЗПодтвердитьОтмену" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подтвердить отмену</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зи з подтвердить отмену</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗиЗПодтвердитьОтмену</Action>
+		</Command>
+		<Command name="ЗиЗОпровергнутьОтмену" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Опровергнуть отмену</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зи з опровергнуть отмену</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗиЗОпровергнутьОтмену</Action>
+		</Command>
+		<Command name="ПеренестиДО" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести ДО</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести дату отгрузки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПеренестиДО</Action>
+		</Command>
+		<Command name="СоздатьОрдер" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать ордер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать ордер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьОрдер</Action>
+		</Command>
+		<Command name="ОстаткиИДоступностьОтчет" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки и доступность отчет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки и доступность отчет</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>0:dc7348ca-1cf5-47f4-816a-40b8e6cac97e</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОстаткиИДоступностьОтчет</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ПечатьЛППоЗаказам" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать листа подбора по заказам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать листа подбора по заказам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.FixTable</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПечатьЛППоЗаказам</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ЛистСборкиГР" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лист сборки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лист сборки ГР</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЛистСборкиГР</Action>
+		</Command>
+		<Command name="ОтменитьПроведение" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить проведение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить проведение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтменитьПроведение</Action>
+		</Command>
+		<Command name="Команда2" id="48"/>
+		<Command name="Напечатан" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напечатан</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напечатан</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Напечатан</Action>
+		</Command>
+		<Command name="НеНапечатан" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не напечатан</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не напечатан</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НеНапечатан</Action>
+		</Command>
+		<Command name="ОбновитьСтатусы" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы с маркетплейса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.RotateClockwise</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьСтатусы</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="Проверка" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Проверка</Action>
+		</Command>
+		<Command name="СоздатьРеализацию" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать реализации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать реализацию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьРеализацию</Action>
+		</Command>
+		<Command name="ЗагрузитьЗаказы" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить заказы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить заказы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.RotateClockwise</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьЗаказы</Action>
+		</Command>
+		<Command name="ПрочитатьPDF" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать PDF</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать PDF</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПрочитатьPDF</Action>
+		</Command>
+		<Command name="СоздатьПередачуНаКомиссию" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать передачу на комиссию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать передачу на комиссию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьПередачуНаКомиссию</Action>
+		</Command>
+	</Commands>
+</Form>

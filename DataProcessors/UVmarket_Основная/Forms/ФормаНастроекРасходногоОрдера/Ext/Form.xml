@@ -1,0 +1,385 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="1">
+			<DataPath>Магазин</DataPath>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Получатель" id="15">
+			<DataPath>Получатель</DataPath>
+			<ContextMenu name="ПолучательКонтекстноеМеню" id="16"/>
+			<ExtendedTooltip name="ПолучательРасширеннаяПодсказка" id="17"/>
+			<Events>
+				<Event name="StartChoice">ПолучательНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Склад" id="18">
+			<DataPath>Склад</DataPath>
+			<ContextMenu name="СкладКонтекстноеМеню" id="19"/>
+			<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="20"/>
+			<Events>
+				<Event name="StartChoice">СкладНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Статус" id="24">
+			<DataPath>Статус</DataPath>
+			<ContextMenu name="СтатусКонтекстноеМеню" id="25"/>
+			<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="26"/>
+			<Events>
+				<Event name="StartChoice">СтатусНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="ЗонаОтгрузки" id="21">
+			<DataPath>ЗонаОтгрузки</DataPath>
+			<ContextMenu name="ЗонаОтгрузкиКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="ЗонаОтгрузкиРасширеннаяПодсказка" id="23"/>
+			<Events>
+				<Event name="StartChoice">ЗонаОтгрузкиНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Приоритет" id="27">
+			<DataPath>Приоритет</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПриоритетКонтекстноеМеню" id="28"/>
+			<ExtendedTooltip name="ПриоритетРасширеннаяПодсказка" id="29"/>
+			<Events>
+				<Event name="StartChoice">ПриоритетНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Помещение" id="30">
+			<DataPath>Помещение</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПомещениеКонтекстноеМеню" id="31"/>
+			<ExtendedTooltip name="ПомещениеРасширеннаяПодсказка" id="32"/>
+			<Events>
+				<Event name="StartChoice">ПомещениеНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<CheckBoxField name="СброситьФильтрТипа" id="63">
+			<DataPath>СброситьФильтрТипа</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="СброситьФильтрТипаКонтекстноеМеню" id="64"/>
+			<ExtendedTooltip name="СброситьФильтрТипаРасширеннаяПодсказка" id="65"/>
+			<Events>
+				<Event name="OnChange">СброситьФильтрТипаПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<UsualGroup name="Группа1" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Опционально, не обязательно для заполнения</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="37"/>
+			<ChildItems>
+				<CheckBoxField name="АвтоматическиФормироватьОрдера" id="57">
+					<DataPath>АвтоматическиФормироватьОрдера</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="АвтоматическиФормироватьОрдераКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="АвтоматическиФормироватьОрдераРасширеннаяПодсказка" id="59"/>
+				</CheckBoxField>
+				<InputField name="ИмяДопРеквизитаВЗаказеГруппировки" id="60">
+					<DataPath>ИмяДопРеквизитаВЗаказеГруппировки</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИмяДопРеквизитаВЗаказеГруппировкиКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ИмяДопРеквизитаВЗаказеГруппировкиРасширеннаяПодсказка" id="62"/>
+				</InputField>
+				<InputField name="ДатаНачалаАвтоматическогоСоздания" id="33">
+					<DataPath>ДатаНачалаАвтоматическогоСоздания</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаНачалаАвтоматическогоСозданияКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ДатаНачалаАвтоматическогоСозданияРасширеннаяПодсказка" id="35"/>
+				</InputField>
+				<InputField name="ПереодичностьвСекундах" id="68">
+					<DataPath>ПереодичностьвСекундах</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПереодичностьвСекундахКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ПереодичностьвСекундахРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<Table name="ПериодыДокументов" id="38">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ПериодыДокументов</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ПериодыДокументовКонтекстноеМеню" id="39"/>
+					<AutoCommandBar name="ПериодыДокументовКоманднаяПанель" id="40">
+						<ChildItems>
+							<Button name="ПериодыДокументовЗаполнить" id="66">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.Заполнить</CommandName>
+								<ExtendedTooltip name="ПериодыДокументовЗаполнитьРасширеннаяПодсказка" id="67"/>
+							</Button>
+						</ChildItems>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ПериодыДокументовРасширеннаяПодсказка" id="41"/>
+					<SearchStringAddition name="ПериодыДокументовСтрокаПоиска" id="42">
+						<AdditionSource>
+							<Item>ПериодыДокументов</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ПериодыДокументовСтрокаПоискаКонтекстноеМеню" id="43"/>
+						<ExtendedTooltip name="ПериодыДокументовСтрокаПоискаРасширеннаяПодсказка" id="44"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ПериодыДокументовСостояниеПросмотра" id="45">
+						<AdditionSource>
+							<Item>ПериодыДокументов</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ПериодыДокументовСостояниеПросмотраКонтекстноеМеню" id="46"/>
+						<ExtendedTooltip name="ПериодыДокументовСостояниеПросмотраРасширеннаяПодсказка" id="47"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ПериодыДокументовУправлениеПоиском" id="48">
+						<AdditionSource>
+							<Item>ПериодыДокументов</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ПериодыДокументовУправлениеПоискомКонтекстноеМеню" id="49"/>
+						<ExtendedTooltip name="ПериодыДокументовУправлениеПоискомРасширеннаяПодсказка" id="50"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ПериодыДокументовВремяНачала" id="51">
+							<DataPath>ПериодыДокументов.ВремяНачала</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодыДокументовВремяНачалаКонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="ПериодыДокументовВремяНачалаРасширеннаяПодсказка" id="53"/>
+						</InputField>
+						<InputField name="ПериодыДокументовВремяОкончания" id="54">
+							<DataPath>ПериодыДокументов.ВремяОкончания</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодыДокументовВремяОкончанияКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="ПериодыДокументовВремяОкончанияРасширеннаяПодсказка" id="56"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="Сохранить" id="13">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Сохранить</CommandName>
+			<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="14"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Магазин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Получатель" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получатель</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Склад" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ЗонаОтгрузки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зона отгрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Статус" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Приоритет" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Приоритет</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Помещение" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Помещение</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ДатаНачалаАвтоматическогоСоздания" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала автоматического создания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодыДокументов" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Периоды документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ВремяНачала" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время начала</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Time</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВремяОкончания" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время окончания</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Time</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="АвтоматическиФормироватьОрдера" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Автоматически формировать ордера</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяДопРеквизитаВЗаказеГруппировки" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя доп реквизита в заказе группировки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СброситьФильтрТипа" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сбросить фильтр типа и указать строкой наименование помещения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПереодичностьвСекундах" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переодичностьв секундах</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+		</Command>
+		<Command name="Заполнить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+	</Commands>
+</Form>

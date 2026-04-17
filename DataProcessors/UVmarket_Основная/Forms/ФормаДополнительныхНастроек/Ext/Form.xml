@@ -1,0 +1,2304 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Общие дополнительные настройки</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ВидНастройки" id="1">
+			<DataPath>ВидНастройки</DataPath>
+			<ListChoiceMode>true</ListChoiceMode>
+			<ChoiceList>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Путь к каталогу "Poppler"</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ПутьККаталогуPoppler</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Документ ввода остатков комплектов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ДокументВводаОстатковКомплектов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Использовать обеспечение в обработке заказов СММ</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ИспользоватьОбеспечениеВОбработкеЗаказовСММ</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Настройки OZON Маржинальность</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">НастройкиOZONМаржинальность</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Использовать запись поставок FBO в заказах</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ИспользоватьЗаписьПоставокFBOВЗаказах</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Папка кэша файлов выгрузки этикеток на фтп </v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ПапкаКэшаДляВыгрузкиЭтикетокНаФТП</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>WB_АвтоматическоеЗакрытиеПоставокПоВремени</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">WB_АвтоматическоеЗакрытиеПоставокПоВремени</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>WB_АвтоНазначениеСкидок</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">WB_АвтоНазначениеСкидок</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegtam оповещения количество заказов по складу</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegtamОповещенияКоличествоЗаказовПоСкладу</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegtam оповещение при создание заказа на перемещение</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegtamОповещениеПриСозданиеЗаказаНаПеремещение</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения завис новый заказ</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияЗависНовыйЗаказ</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения закрылась поставка ОЗОН</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияЗакрыласьПоставкаОЗОН</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения изменилась поставка у заказа</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияИзмениласьПоставкаУЗаказа</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения при создании производство без заказа</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияПриСозданииПроизводствоБезЗаказа</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения при создании задание на сборку</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияПриСозданииЗаданиеНаСборку</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Telegram оповещения при создании реализации</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">TelegramОповещенияПриСозданииРеализации</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выводить артикула в обработку заказов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ВыводитьАртикулаВОбработкуЗаказов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выводить наименование в обработку заказов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ВыводитьНаименованиеВОбработкуЗаказов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Шаблоны этикеток</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ШаблоныЭтикеток</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Особености учета маркируемых товаров</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ОсобеностиУчетаМаркируемыхТоваров</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Печатать этикетки Озон из присоединенных файлов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ПечататьЭтикеткиОзонИзПрисоединенныхФайлов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выполнение операций в потоках</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ВыполнениеОперацийВПотоках</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ВыводитьОрдерВОбработкеЗаказов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ВыводитьОрдерВОбработкеЗаказов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Запрещать закрывать поставку</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ЗапрещатьЗакрыватьПоставку</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Маркировка code mark</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">МаркировкаCodeMark</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выводить коды маркировки в обработку заказов</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ВыводитьКодыМаркировкиВОбработкуЗаказов</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Категория вид номенклатуры</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">КатегорияВидНоменклатуры</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Авито_КатегорииАвтозаполнения</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">Авито_КатегорииАвтозаполнения</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Заполнение регистра остатков по комплектам</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ЗаполнениеРегистраОстатковПоКомплектам</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>UV_ПодчиненныеМагазины</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">UV_ПодчиненныеМагазины</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>UV_ПечатныеФормы</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">UV_ПечатныеФормы</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>WB_СкладыДляОтчетаПоРК</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">WB_СкладыДляОтчетаПоРК</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Количество для выгрузки нулевого остатка</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">КоличествоДляВыгрузкиНулевогоОстатка</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Ответственные за производство</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">ОтветственныеЗаПроизводство</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Склады отправления и приема для перемещений</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">СкладыОтправленияИПриемаДляПеремещений</Value>
+					</xr:Value>
+				</xr:Item>
+			</ChoiceList>
+			<ContextMenu name="ВидНастройкиКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ВидНастройкиРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">ВидНастройкиПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ЗначениеНастройки" id="4">
+			<DataPath>ЗначениеНастройки</DataPath>
+			<ContextMenu name="ЗначениеНастройкиКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ЗначениеНастройкиРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="ТаблицаНастроек" id="13">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТаблицаНастроек</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаНастроекКонтекстноеМеню" id="14"/>
+			<AutoCommandBar name="ТаблицаНастроекКоманднаяПанель" id="15"/>
+			<ExtendedTooltip name="ТаблицаНастроекРасширеннаяПодсказка" id="16"/>
+			<SearchStringAddition name="ТаблицаНастроекСтрокаПоиска" id="17">
+				<AdditionSource>
+					<Item>ТаблицаНастроек</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаНастроекСтрокаПоискаКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ТаблицаНастроекСтрокаПоискаРасширеннаяПодсказка" id="19"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаНастроекСостояниеПросмотра" id="20">
+				<AdditionSource>
+					<Item>ТаблицаНастроек</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаНастроекСостояниеПросмотраКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="ТаблицаНастроекСостояниеПросмотраРасширеннаяПодсказка" id="22"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаНастроекУправлениеПоиском" id="23">
+				<AdditionSource>
+					<Item>ТаблицаНастроек</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаНастроекУправлениеПоискомКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="ТаблицаНастроекУправлениеПоискомРасширеннаяПодсказка" id="25"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТаблицаНастроекМаркетПлейс" id="35">
+					<DataPath>ТаблицаНастроек.МаркетПлейс</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаНастроекМаркетПлейсКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ТаблицаНастроекМаркетПлейсРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ТаблицаНастроекПроизводитель" id="26">
+					<DataPath>ТаблицаНастроек.Производитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаНастроекПроизводительКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТаблицаНастроекПроизводительРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТаблицаНастроекМаржа" id="29">
+					<DataPath>ТаблицаНастроек.Маржа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаНастроекМаржаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТаблицаНастроекМаржаРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТаблицаНастроекМаржаПроцент" id="32">
+					<DataPath>ТаблицаНастроек.Маржинальность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаНастроекМаржаПроцентКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТаблицаНастроекМаржаПроцентРасширеннаяПодсказка" id="34"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<LabelDecoration name="Декорация2" id="252">
+			<Visible>false</Visible>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Картинка ШК, обязательно должна называться "Штрихкод_UVmarket"</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация2КонтекстноеМеню" id="253"/>
+			<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="254"/>
+		</LabelDecoration>
+		<InputField name="Параметр1" id="38">
+			<DataPath>Параметр1</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="Параметр1КонтекстноеМеню" id="39"/>
+			<ExtendedTooltip name="Параметр1РасширеннаяПодсказка" id="40"/>
+			<Events>
+				<Event name="StartChoice">Параметр1НачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Параметр2" id="41">
+			<DataPath>Параметр2</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="Параметр2КонтекстноеМеню" id="42"/>
+			<ExtendedTooltip name="Параметр2РасширеннаяПодсказка" id="43"/>
+			<Events>
+				<Event name="StartChoice">Параметр2НачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Параметр3" id="44">
+			<DataPath>Параметр3</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="Параметр3КонтекстноеМеню" id="45"/>
+			<ExtendedTooltip name="Параметр3РасширеннаяПодсказка" id="46"/>
+			<Events>
+				<Event name="StartChoice">Параметр3НачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Параметр4" id="80">
+			<DataPath>Параметр4</DataPath>
+			<Visible>false</Visible>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="Параметр4КонтекстноеМеню" id="81"/>
+			<ExtendedTooltip name="Параметр4РасширеннаяПодсказка" id="82"/>
+			<Events>
+				<Event name="StartChoice">Параметр4НачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="Параметр5" id="83">
+			<DataPath>Параметр5</DataPath>
+			<Visible>false</Visible>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="Параметр5КонтекстноеМеню" id="84"/>
+			<ExtendedTooltip name="Параметр5РасширеннаяПодсказка" id="85"/>
+			<Events>
+				<Event name="StartChoice">Параметр5НачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа5" id="261">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="262"/>
+			<ChildItems>
+				<InputField name="Параметр6" id="249">
+					<DataPath>Параметр6</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="Параметр6КонтекстноеМеню" id="250"/>
+					<ExtendedTooltip name="Параметр6РасширеннаяПодсказка" id="251"/>
+					<Events>
+						<Event name="StartChoice">Параметр6НачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Параметр7" id="258">
+					<DataPath>Параметр7</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="Параметр7КонтекстноеМеню" id="259"/>
+					<ExtendedTooltip name="Параметр7РасширеннаяПодсказка" id="260"/>
+					<Events>
+						<Event name="StartChoice">Параметр7НачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Параметр8" id="266">
+					<DataPath>Параметр8</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="Параметр8КонтекстноеМеню" id="267"/>
+					<ExtendedTooltip name="Параметр8РасширеннаяПодсказка" id="268"/>
+					<Events>
+						<Event name="StartChoice">Параметр8НачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Параметр9" id="269">
+					<DataPath>Параметр9</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="Параметр9КонтекстноеМеню" id="270"/>
+					<ExtendedTooltip name="Параметр9РасширеннаяПодсказка" id="271"/>
+					<Events>
+						<Event name="StartChoice">Параметр9НачалоВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="ШаблоныИзСправочникаХранилищеШаблонов" id="263">
+			<DataPath>ШаблоныИзСправочникаХранилищеШаблонов</DataPath>
+			<Visible>false</Visible>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ШаблоныИзСправочникаХранилищеШаблоновКонтекстноеМеню" id="264"/>
+			<ExtendedTooltip name="ШаблоныИзСправочникаХранилищеШаблоновРасширеннаяПодсказка" id="265"/>
+		</CheckBoxField>
+		<InputField name="СкладыХраненияКомплетов" id="55">
+			<DataPath>СкладыХраненияКомплетов</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="СкладыХраненияКомплетовКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="СкладыХраненияКомплетовРасширеннаяПодсказка" id="57"/>
+		</InputField>
+		<UsualGroup name="Группа2" id="50">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<InputField name="СписокИсключенияКомплектов" id="47">
+					<DataPath>СписокИсключенияКомплектов</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СписокИсключенияКомплектовКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="СписокИсключенияКомплектовРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<LabelDecoration name="Декорация1" id="52">
+					<Visible>false</Visible>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> тип "Номенклатура"</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="54"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="107">
+			<Visible>false</Visible>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="108"/>
+			<ChildItems>
+				<Button name="ПодобратьВидыНоменклатуры" id="109">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПодобратьВидНоменклатуры</CommandName>
+					<ExtendedTooltip name="ПодобратьВидыНоменклатурыРасширеннаяПодсказка" id="110"/>
+				</Button>
+				<Table name="ВидНоменклатурыПоКатегориям" id="88">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ВидНоменклатурыПоКатегориям</DataPath>
+					<CommandSet>
+						<ExcludedCommand>Add</ExcludedCommand>
+						<ExcludedCommand>MoveDown</ExcludedCommand>
+						<ExcludedCommand>MoveUp</ExcludedCommand>
+					</CommandSet>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ВидНоменклатурыПоКатегориямКонтекстноеМеню" id="89"/>
+					<AutoCommandBar name="ВидНоменклатурыПоКатегориямКоманднаяПанель" id="90"/>
+					<ExtendedTooltip name="ВидНоменклатурыПоКатегориямРасширеннаяПодсказка" id="91"/>
+					<SearchStringAddition name="ВидНоменклатурыПоКатегориямСтрокаПоиска" id="92">
+						<AdditionSource>
+							<Item>ВидНоменклатурыПоКатегориям</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидНоменклатурыПоКатегориямСтрокаПоискаКонтекстноеМеню" id="93"/>
+						<ExtendedTooltip name="ВидНоменклатурыПоКатегориямСтрокаПоискаРасширеннаяПодсказка" id="94"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ВидНоменклатурыПоКатегориямСостояниеПросмотра" id="95">
+						<AdditionSource>
+							<Item>ВидНоменклатурыПоКатегориям</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидНоменклатурыПоКатегориямСостояниеПросмотраКонтекстноеМеню" id="96"/>
+						<ExtendedTooltip name="ВидНоменклатурыПоКатегориямСостояниеПросмотраРасширеннаяПодсказка" id="97"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ВидНоменклатурыПоКатегориямУправлениеПоиском" id="98">
+						<AdditionSource>
+							<Item>ВидНоменклатурыПоКатегориям</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидНоменклатурыПоКатегориямУправлениеПоискомКонтекстноеМеню" id="99"/>
+						<ExtendedTooltip name="ВидНоменклатурыПоКатегориямУправлениеПоискомРасширеннаяПодсказка" id="100"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="ChoiceProcessing">ВидНоменклатурыПоКатегориямОбработкаВыбора</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="ВидНоменклатурыПоКатегориямНомерКатегории" id="101">
+							<DataPath>ВидНоменклатурыПоКатегориям.НомерКатегории</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямНомерКатегорииКонтекстноеМеню" id="102"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямНомерКатегорииРасширеннаяПодсказка" id="103"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямВидыНоменклатуры" id="104">
+							<DataPath>ВидНоменклатурыПоКатегориям.ВидНоменклатуры</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямВидыНоменклатурыКонтекстноеМеню" id="105"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямВидыНоменклатурыРасширеннаяПодсказка" id="106"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямОтветственный" id="111">
+							<DataPath>ВидНоменклатурыПоКатегориям.Ответственный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямОтветственныйКонтекстноеМеню" id="112"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямОтветственныйРасширеннаяПодсказка" id="113"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямПечатнаяФорма" id="114">
+							<DataPath>ВидНоменклатурыПоКатегориям.ПечатнаяФорма</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямПечатнаяФормаКонтекстноеМеню" id="115"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямПечатнаяФормаРасширеннаяПодсказка" id="116"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямПринтер" id="117">
+							<DataPath>ВидНоменклатурыПоКатегориям.Принтер</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямПринтерКонтекстноеМеню" id="118"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямПринтерРасширеннаяПодсказка" id="119"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямЭкземплярПечати" id="120">
+							<DataPath>ВидНоменклатурыПоКатегориям.ЭкземплярПечати</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямЭкземплярПечатиКонтекстноеМеню" id="121"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямЭкземплярПечатиРасширеннаяПодсказка" id="122"/>
+						</InputField>
+						<InputField name="ВидНоменклатурыПоКатегориямОтветственныйТелеграмБот" id="123">
+							<DataPath>ВидНоменклатурыПоКатегориям.ОтветственныйТелеграмБот</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВидНоменклатурыПоКатегориямОтветственныйТелеграмБотКонтекстноеМеню" id="124"/>
+							<ExtendedTooltip name="ВидНоменклатурыПоКатегориямОтветственныйТелеграмБотРасширеннаяПодсказка" id="125"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ПериодыЗакрытияПоставок" id="58">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ПериодыЗакрытияПоставок</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПериодыЗакрытияПоставокКонтекстноеМеню" id="59"/>
+			<AutoCommandBar name="ПериодыЗакрытияПоставокКоманднаяПанель" id="60"/>
+			<ExtendedTooltip name="ПериодыЗакрытияПоставокРасширеннаяПодсказка" id="61"/>
+			<SearchStringAddition name="ПериодыЗакрытияПоставокСтрокаПоиска" id="62">
+				<AdditionSource>
+					<Item>ПериодыЗакрытияПоставок</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПериодыЗакрытияПоставокСтрокаПоискаКонтекстноеМеню" id="63"/>
+				<ExtendedTooltip name="ПериодыЗакрытияПоставокСтрокаПоискаРасширеннаяПодсказка" id="64"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПериодыЗакрытияПоставокСостояниеПросмотра" id="65">
+				<AdditionSource>
+					<Item>ПериодыЗакрытияПоставок</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПериодыЗакрытияПоставокСостояниеПросмотраКонтекстноеМеню" id="66"/>
+				<ExtendedTooltip name="ПериодыЗакрытияПоставокСостояниеПросмотраРасширеннаяПодсказка" id="67"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПериодыЗакрытияПоставокУправлениеПоиском" id="68">
+				<AdditionSource>
+					<Item>ПериодыЗакрытияПоставок</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПериодыЗакрытияПоставокУправлениеПоискомКонтекстноеМеню" id="69"/>
+				<ExtendedTooltip name="ПериодыЗакрытияПоставокУправлениеПоискомРасширеннаяПодсказка" id="70"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ПериодыЗакрытияПоставокДеньНедели" id="71">
+					<DataPath>ПериодыЗакрытияПоставок.ДеньНедели</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПериодыЗакрытияПоставокДеньНеделиКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ПериодыЗакрытияПоставокДеньНеделиРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ПериодыЗакрытияПоставокВремяЗакрытия" id="74">
+					<DataPath>ПериодыЗакрытияПоставок.ВремяЗакрытия</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПериодыЗакрытияПоставокВремяЗакрытияКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ПериодыЗакрытияПоставокВремяЗакрытияРасширеннаяПодсказка" id="76"/>
+				</InputField>
+				<InputField name="ПериодыЗакрытияПоставокМагазины" id="77">
+					<DataPath>ПериодыЗакрытияПоставок.Магазины</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПериодыЗакрытияПоставокМагазиныКонтекстноеМеню" id="78"/>
+					<ExtendedTooltip name="ПериодыЗакрытияПоставокМагазиныРасширеннаяПодсказка" id="79"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Группа4" id="145">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принадлежность, это группа номенклатуры, имя строкой, если указано все, то всегда подставляется эта категория </v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="146"/>
+			<ChildItems>
+				<Table name="ТЗКатегорииАвито" id="126">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ТЗКатегорииАвито</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ТЗКатегорииАвитоКонтекстноеМеню" id="127"/>
+					<AutoCommandBar name="ТЗКатегорииАвитоКоманднаяПанель" id="128"/>
+					<ExtendedTooltip name="ТЗКатегорииАвитоРасширеннаяПодсказка" id="129"/>
+					<SearchStringAddition name="ТЗКатегорииАвитоСтрокаПоиска" id="130">
+						<AdditionSource>
+							<Item>ТЗКатегорииАвито</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЗКатегорииАвитоСтрокаПоискаКонтекстноеМеню" id="131"/>
+						<ExtendedTooltip name="ТЗКатегорииАвитоСтрокаПоискаРасширеннаяПодсказка" id="132"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ТЗКатегорииАвитоСостояниеПросмотра" id="133">
+						<AdditionSource>
+							<Item>ТЗКатегорииАвито</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЗКатегорииАвитоСостояниеПросмотраКонтекстноеМеню" id="134"/>
+						<ExtendedTooltip name="ТЗКатегорииАвитоСостояниеПросмотраРасширеннаяПодсказка" id="135"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ТЗКатегорииАвитоУправлениеПоиском" id="136">
+						<AdditionSource>
+							<Item>ТЗКатегорииАвито</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ТЗКатегорииАвитоУправлениеПоискомКонтекстноеМеню" id="137"/>
+						<ExtendedTooltip name="ТЗКатегорииАвитоУправлениеПоискомРасширеннаяПодсказка" id="138"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ТЗКатегорииАвитоМагазин" id="147">
+							<DataPath>ТЗКатегорииАвито.Магазин</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТЗКатегорииАвитоМагазинКонтекстноеМеню" id="148"/>
+							<ExtendedTooltip name="ТЗКатегорииАвитоМагазинРасширеннаяПодсказка" id="149"/>
+						</InputField>
+						<InputField name="ТЗКатегорииАвитоКатегория" id="139">
+							<DataPath>ТЗКатегорииАвито.Категория</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТЗКатегорииАвитоКатегорияКонтекстноеМеню" id="140"/>
+							<ExtendedTooltip name="ТЗКатегорииАвитоКатегорияРасширеннаяПодсказка" id="141"/>
+							<Events>
+								<Event name="OnChange">ТЗКатегорииАвитоКатегорияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ТЗКатегорииАвитоПринадлежность" id="142">
+							<DataPath>ТЗКатегорииАвито.Принадлежность</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТЗКатегорииАвитоПринадлежностьКонтекстноеМеню" id="143"/>
+							<ExtendedTooltip name="ТЗКатегорииАвитоПринадлежностьРасширеннаяПодсказка" id="144"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТаблицаПодчиненныхМагазинов" id="180">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТаблицаПодчиненныхМагазинов</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаПодчиненныхМагазиновКонтекстноеМеню" id="181"/>
+			<AutoCommandBar name="ТаблицаПодчиненныхМагазиновКоманднаяПанель" id="182"/>
+			<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновРасширеннаяПодсказка" id="183"/>
+			<SearchStringAddition name="ТаблицаПодчиненныхМагазиновСтрокаПоиска" id="184">
+				<AdditionSource>
+					<Item>ТаблицаПодчиненныхМагазинов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаПодчиненныхМагазиновСтрокаПоискаКонтекстноеМеню" id="185"/>
+				<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновСтрокаПоискаРасширеннаяПодсказка" id="186"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаПодчиненныхМагазиновСостояниеПросмотра" id="187">
+				<AdditionSource>
+					<Item>ТаблицаПодчиненныхМагазинов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаПодчиненныхМагазиновСостояниеПросмотраКонтекстноеМеню" id="188"/>
+				<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновСостояниеПросмотраРасширеннаяПодсказка" id="189"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаПодчиненныхМагазиновУправлениеПоиском" id="190">
+				<AdditionSource>
+					<Item>ТаблицаПодчиненныхМагазинов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаПодчиненныхМагазиновУправлениеПоискомКонтекстноеМеню" id="191"/>
+				<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновУправлениеПоискомРасширеннаяПодсказка" id="192"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТаблицаПодчиненныхМагазиновМагазинВладелец" id="193">
+					<DataPath>ТаблицаПодчиненныхМагазинов.МагазинВладелец</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаПодчиненныхМагазиновМагазинВладелецКонтекстноеМеню" id="194"/>
+					<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновМагазинВладелецРасширеннаяПодсказка" id="195"/>
+				</InputField>
+				<InputField name="ТаблицаПодчиненныхМагазиновМагазиныПриема" id="196">
+					<DataPath>ТаблицаПодчиненныхМагазинов.МагазиныПриема</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаПодчиненныхМагазиновМагазиныПриемаКонтекстноеМеню" id="197"/>
+					<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновМагазиныПриемаРасширеннаяПодсказка" id="198"/>
+				</InputField>
+				<InputField name="ТаблицаПодчиненныхМагазиновВид" id="199">
+					<DataPath>ТаблицаПодчиненныхМагазинов.Вид</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ОстаткиFBO</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">ОстаткиFBO</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ТаблицаПодчиненныхМагазиновВидКонтекстноеМеню" id="200"/>
+					<ExtendedTooltip name="ТаблицаПодчиненныхМагазиновВидРасширеннаяПодсказка" id="201"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="ТЗПечатныеФормы" id="202">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЗПечатныеФормы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЗПечатныеФормыКонтекстноеМеню" id="203"/>
+			<AutoCommandBar name="ТЗПечатныеФормыКоманднаяПанель" id="204"/>
+			<ExtendedTooltip name="ТЗПечатныеФормыРасширеннаяПодсказка" id="205"/>
+			<SearchStringAddition name="ТЗПечатныеФормыСтрокаПоиска" id="206">
+				<AdditionSource>
+					<Item>ТЗПечатныеФормы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗПечатныеФормыСтрокаПоискаКонтекстноеМеню" id="207"/>
+				<ExtendedTooltip name="ТЗПечатныеФормыСтрокаПоискаРасширеннаяПодсказка" id="208"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЗПечатныеФормыСостояниеПросмотра" id="209">
+				<AdditionSource>
+					<Item>ТЗПечатныеФормы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗПечатныеФормыСостояниеПросмотраКонтекстноеМеню" id="210"/>
+				<ExtendedTooltip name="ТЗПечатныеФормыСостояниеПросмотраРасширеннаяПодсказка" id="211"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЗПечатныеФормыУправлениеПоиском" id="212">
+				<AdditionSource>
+					<Item>ТЗПечатныеФормы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗПечатныеФормыУправлениеПоискомКонтекстноеМеню" id="213"/>
+				<ExtendedTooltip name="ТЗПечатныеФормыУправлениеПоискомРасширеннаяПодсказка" id="214"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЗПечатныеФормыПечатнаяФорма" id="215">
+					<DataPath>ТЗПечатныеФормы.ПечатнаяФорма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЛистСборки</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">ЛистСборки</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Лист подбора с номером этикетки</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Лист подбора с номером этикетки</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ТЗПечатныеФормыПечатнаяФормаКонтекстноеМеню" id="216"/>
+					<ExtendedTooltip name="ТЗПечатныеФормыПечатнаяФормаРасширеннаяПодсказка" id="217"/>
+				</InputField>
+				<InputField name="ТЗПечатныеФормыНастройка" id="255">
+					<DataPath>ТЗПечатныеФормы.Настройка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Выводить код товара вместо артикула</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Выводить код товара вместо артикула</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Не выводить штрихкод</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Не выводить штрихкод</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Выводить количество из заказа</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Выводить количество из заказа</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Выводить доп свойство номенклатуры</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Выводить доп свойство номенклатуры</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Выводить реквизит номенклатуры</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Выводить реквизит номенклатуры</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ТЗПечатныеФормыНастройкаКонтекстноеМеню" id="256"/>
+					<ExtendedTooltip name="ТЗПечатныеФормыНастройкаРасширеннаяПодсказка" id="257"/>
+				</InputField>
+				<InputField name="ТЗПечатныеФормыИмяДопИнформации" id="218">
+					<DataPath>ТЗПечатныеФормы.ИмяДопИнформации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЗПечатныеФормыИмяДопИнформацииКонтекстноеМеню" id="219"/>
+					<ExtendedTooltip name="ТЗПечатныеФормыИмяДопИнформацииРасширеннаяПодсказка" id="220"/>
+				</InputField>
+				<InputField name="ТЗПечатныеФормыЗначениеДопИнформации" id="221">
+					<DataPath>ТЗПечатныеФормы.ЗначениеДопИнформации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЗПечатныеФормыЗначениеДопИнформацииКонтекстноеМеню" id="222"/>
+					<ExtendedTooltip name="ТЗПечатныеФормыЗначениеДопИнформацииРасширеннаяПодсказка" id="223"/>
+				</InputField>
+				<CheckBoxField name="ТЗПечатныеФормыСортировкаПоПолю" id="224">
+					<DataPath>ТЗПечатныеФормы.СортировкаПоПолю</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТЗПечатныеФормыСортировкаПоПолюКонтекстноеМеню" id="225"/>
+					<ExtendedTooltip name="ТЗПечатныеФормыСортировкаПоПолюРасширеннаяПодсказка" id="226"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+		<Table name="ТЗСкладыПеремещений" id="291">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЗСкладыПеремещений</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЗСкладыПеремещенийКонтекстноеМеню" id="292"/>
+			<AutoCommandBar name="ТЗСкладыПеремещенийКоманднаяПанель" id="293"/>
+			<ExtendedTooltip name="ТЗСкладыПеремещенийРасширеннаяПодсказка" id="294"/>
+			<SearchStringAddition name="ТЗСкладыПеремещенийСтрокаПоиска" id="295">
+				<AdditionSource>
+					<Item>ТЗСкладыПеремещений</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыПеремещенийСтрокаПоискаКонтекстноеМеню" id="296"/>
+				<ExtendedTooltip name="ТЗСкладыПеремещенийСтрокаПоискаРасширеннаяПодсказка" id="297"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЗСкладыПеремещенийСостояниеПросмотра" id="298">
+				<AdditionSource>
+					<Item>ТЗСкладыПеремещений</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыПеремещенийСостояниеПросмотраКонтекстноеМеню" id="299"/>
+				<ExtendedTooltip name="ТЗСкладыПеремещенийСостояниеПросмотраРасширеннаяПодсказка" id="300"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЗСкладыПеремещенийУправлениеПоиском" id="301">
+				<AdditionSource>
+					<Item>ТЗСкладыПеремещений</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыПеремещенийУправлениеПоискомКонтекстноеМеню" id="302"/>
+				<ExtendedTooltip name="ТЗСкладыПеремещенийУправлениеПоискомРасширеннаяПодсказка" id="303"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЗСкладыПеремещенийСкладОтправитель" id="304">
+					<DataPath>ТЗСкладыПеремещений.СкладОтправитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЗСкладыПеремещенийСкладОтправительКонтекстноеМеню" id="305"/>
+					<ExtendedTooltip name="ТЗСкладыПеремещенийСкладОтправительРасширеннаяПодсказка" id="306"/>
+				</InputField>
+				<InputField name="ТЗСкладыПеремещенийСкладПолучатель" id="307">
+					<DataPath>ТЗСкладыПеремещений.СкладПолучатель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЗСкладыПеремещенийСкладПолучательКонтекстноеМеню" id="308"/>
+					<ExtendedTooltip name="ТЗСкладыПеремещенийСкладПолучательРасширеннаяПодсказка" id="309"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="ТЗСклады" id="230">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЗСклады</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЗСкладыКонтекстноеМеню" id="231"/>
+			<AutoCommandBar name="ТЗСкладыКоманднаяПанель" id="232"/>
+			<ExtendedTooltip name="ТЗСкладыРасширеннаяПодсказка" id="233"/>
+			<SearchStringAddition name="ТЗСкладыСтрокаПоиска" id="234">
+				<AdditionSource>
+					<Item>ТЗСклады</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыСтрокаПоискаКонтекстноеМеню" id="235"/>
+				<ExtendedTooltip name="ТЗСкладыСтрокаПоискаРасширеннаяПодсказка" id="236"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЗСкладыСостояниеПросмотра" id="237">
+				<AdditionSource>
+					<Item>ТЗСклады</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыСостояниеПросмотраКонтекстноеМеню" id="238"/>
+				<ExtendedTooltip name="ТЗСкладыСостояниеПросмотраРасширеннаяПодсказка" id="239"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЗСкладыУправлениеПоиском" id="240">
+				<AdditionSource>
+					<Item>ТЗСклады</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЗСкладыУправлениеПоискомКонтекстноеМеню" id="241"/>
+				<ExtendedTooltip name="ТЗСкладыУправлениеПоискомРасширеннаяПодсказка" id="242"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЗСкладыСклад" id="243">
+					<DataPath>ТЗСклады.Склад</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЗСкладыСкладКонтекстноеМеню" id="244"/>
+					<ExtendedTooltip name="ТЗСкладыСкладРасширеннаяПодсказка" id="245"/>
+				</InputField>
+				<CheckBoxField name="ТЗСкладыАктивность" id="246">
+					<DataPath>ТЗСклады.Активность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТЗСкладыАктивностьКонтекстноеМеню" id="247"/>
+					<ExtendedTooltip name="ТЗСкладыАктивностьРасширеннаяПодсказка" id="248"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Группа1" id="11">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Button name="Сохранить" id="7">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Сохранить</CommandName>
+					<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="8"/>
+				</Button>
+				<Button name="Запустить" id="9">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Запустить</CommandName>
+					<ExtendedTooltip name="ЗапуститьРасширеннаяПодсказка" id="10"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ОтветственныеЗаПроизводство" id="272">
+			<Representation>List</Representation>
+			<Visible>false</Visible>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ОтветственныеЗаПроизводство</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОтветственныеЗаПроизводствоКонтекстноеМеню" id="273"/>
+			<AutoCommandBar name="ОтветственныеЗаПроизводствоКоманднаяПанель" id="274"/>
+			<ExtendedTooltip name="ОтветственныеЗаПроизводствоРасширеннаяПодсказка" id="275"/>
+			<SearchStringAddition name="ОтветственныеЗаПроизводствоСтрокаПоиска" id="276">
+				<AdditionSource>
+					<Item>ОтветственныеЗаПроизводство</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтветственныеЗаПроизводствоСтрокаПоискаКонтекстноеМеню" id="277"/>
+				<ExtendedTooltip name="ОтветственныеЗаПроизводствоСтрокаПоискаРасширеннаяПодсказка" id="278"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОтветственныеЗаПроизводствоСостояниеПросмотра" id="279">
+				<AdditionSource>
+					<Item>ОтветственныеЗаПроизводство</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтветственныеЗаПроизводствоСостояниеПросмотраКонтекстноеМеню" id="280"/>
+				<ExtendedTooltip name="ОтветственныеЗаПроизводствоСостояниеПросмотраРасширеннаяПодсказка" id="281"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОтветственныеЗаПроизводствоУправлениеПоиском" id="282">
+				<AdditionSource>
+					<Item>ОтветственныеЗаПроизводство</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтветственныеЗаПроизводствоУправлениеПоискомКонтекстноеМеню" id="283"/>
+				<ExtendedTooltip name="ОтветственныеЗаПроизводствоУправлениеПоискомРасширеннаяПодсказка" id="284"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ОтветственныеЗаПроизводствоУчасток" id="285">
+					<DataPath>ОтветственныеЗаПроизводство.Участок</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныеЗаПроизводствоУчастокКонтекстноеМеню" id="286"/>
+					<ExtendedTooltip name="ОтветственныеЗаПроизводствоУчастокРасширеннаяПодсказка" id="287"/>
+				</InputField>
+				<InputField name="ОтветственныеЗаПроизводствоОтветственный" id="288">
+					<DataPath>ОтветственныеЗаПроизводство.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОтветственныеЗаПроизводствоОтветственныйКонтекстноеМеню" id="289"/>
+					<ExtendedTooltip name="ОтветственныеЗаПроизводствоОтветственныйРасширеннаяПодсказка" id="290"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Button name="ПечатьСтикер1С" id="86">
+			<Type>UsualButton</Type>
+			<Visible>false</Visible>
+			<CommandName>Form.Command.ПечатьСтикер1С</CommandName>
+			<ExtendedTooltip name="ПечатьСтикер1СРасширеннаяПодсказка" id="87"/>
+		</Button>
+		<UsualGroup name="ГруппаТаблицаЗаполненияОстатковПоКомплектам" id="175">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа таблица заполнения остатков по комплектам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа таблица заполнения остатков по комплектам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаТаблицаЗаполненияОстатковПоКомплектамРасширеннаяПодсказка" id="176"/>
+			<ChildItems>
+				<Table name="ТаблицаЗаполненияОстатковПоКомплектам" id="150">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ТаблицаЗаполненияОстатковПоКомплектам</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамКонтекстноеМеню" id="151"/>
+					<AutoCommandBar name="ТаблицаЗаполненияОстатковПоКомплектамКоманднаяПанель" id="152"/>
+					<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамРасширеннаяПодсказка" id="153"/>
+					<SearchStringAddition name="ТаблицаЗаполненияОстатковПоКомплектамСтрокаПоиска" id="154">
+						<AdditionSource>
+							<Item>ТаблицаЗаполненияОстатковПоКомплектам</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамСтрокаПоискаКонтекстноеМеню" id="155"/>
+						<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамСтрокаПоискаРасширеннаяПодсказка" id="156"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ТаблицаЗаполненияОстатковПоКомплектамСостояниеПросмотра" id="157">
+						<AdditionSource>
+							<Item>ТаблицаЗаполненияОстатковПоКомплектам</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамСостояниеПросмотраКонтекстноеМеню" id="158"/>
+						<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамСостояниеПросмотраРасширеннаяПодсказка" id="159"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ТаблицаЗаполненияОстатковПоКомплектамУправлениеПоиском" id="160">
+						<AdditionSource>
+							<Item>ТаблицаЗаполненияОстатковПоКомплектам</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамУправлениеПоискомКонтекстноеМеню" id="161"/>
+						<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамУправлениеПоискомРасширеннаяПодсказка" id="162"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ТаблицаЗаполненияОстатковПоКомплектамМагазин" id="163">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.Магазин</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамМагазинКонтекстноеМеню" id="164"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамМагазинРасширеннаяПодсказка" id="165"/>
+						</InputField>
+						<InputField name="ТаблицаЗаполненияОстатковПоКомплектамСкладыИсточники" id="166">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.СкладыИсточники</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамСкладыИсточникиКонтекстноеМеню" id="167"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамСкладыИсточникиРасширеннаяПодсказка" id="168"/>
+						</InputField>
+						<InputField name="ТаблицаЗаполненияОстатковПоКомплектамВиртуальныйСклад" id="169">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.ВиртуальныйСклад</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамВиртуальныйСкладКонтекстноеМеню" id="170"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамВиртуальныйСкладРасширеннаяПодсказка" id="171"/>
+						</InputField>
+						<CheckBoxField name="ТаблицаЗаполненияОстатковПоКомплектамТолькоКомплекты" id="172">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.ТолькоКомплекты</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамТолькоКомплектыКонтекстноеМеню" id="173"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамТолькоКомплектыРасширеннаяПодсказка" id="174"/>
+						</CheckBoxField>
+						<InputField name="ТаблицаЗаполненияОстатковПоКомплектамСкладДляСборки" id="177">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.СкладДляСборки</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамСкладДляСборкиКонтекстноеМеню" id="178"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамСкладДляСборкиРасширеннаяПодсказка" id="179"/>
+						</InputField>
+						<CheckBoxField name="ТаблицаЗаполненияОстатковПоКомплектамАвтоПеремещения" id="227">
+							<DataPath>ТаблицаЗаполненияОстатковПоКомплектам.АвтоПеремещения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТаблицаЗаполненияОстатковПоКомплектамАвтоПеремещенияКонтекстноеМеню" id="228"/>
+							<ExtendedTooltip name="ТаблицаЗаполненияОстатковПоКомплектамАвтоПеремещенияРасширеннаяПодсказка" id="229"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ВидНастройки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначениеНастройки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ТаблицаНастроек" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица настроек</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Производитель" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Производитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="Маржа" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маржа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Маржинальность" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маржинальность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МаркетПлейс" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маркетплейс</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.UVmarket_Маркетплейс</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="НаименованиеДополнительногоРеквизитаПоставки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование дополнительного реквизита поставки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Параметр1" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр1</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Параметр2" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр2</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Параметр3" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр3</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СписокИсключенияКомплектов" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список исключения комплектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="СкладыХраненияКомплетов" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склады хранения комплетов, тип "Склад (складская территория)"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПериодыЗакрытияПоставок" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Периоды закрытия поставок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ДеньНедели" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>День недели</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВремяЗакрытия" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время закрытия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Time</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Магазины" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазины</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Параметр4" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр4</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Параметр5" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр5</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ВидНоменклатурыПоКатегориям" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид номенклатуры по категориям</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерКатегории" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер категории</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>2</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидНоменклатуры" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид номенклатуры</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ПечатнаяФорма" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Печатная форма</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЭкземплярПечати" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Экземпляр печати</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>2</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОтветственныйТелеграмБот" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный телеграм бот</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Принтер" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принтер</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТЗКатегорииАвито" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЗ категории авито</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Категория" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Категория</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.UVmarket_Категории</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Принадлежность" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принадлежность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Магазин" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазин</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТаблицаЗаполненияОстатковПоКомплектам" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица заполнения остатков по комплектам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Магазин" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазин</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СкладыИсточники" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады источники</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВиртуальныйСклад" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Виртуальный склад</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТолькоКомплекты" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только комплекты</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СкладДляСборки" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад для сборки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="АвтоПеремещения" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Авто перемещения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ИмяКонфигурацииUV" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя конфигурации UV</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаПодчиненныхМагазинов" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица подчиненных магазинов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="МагазинВладелец" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазин владелец</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+					</Type>
+				</Column>
+				<Column name="МагазиныПриема" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазины приема</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Вид" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТЗПечатныеФормы" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЗПечатные формы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ПечатнаяФорма" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Печатная форма</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИмяДопИнформации" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя доп информации</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеДопИнформации" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение доп информации</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+						<v8:Type>cfg:ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СортировкаПоПолю" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сортировка по полю</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Настройка" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТЗСклады" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЗСклады</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Склад" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Активность" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Параметр6" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр6</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Параметр7" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр7</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="МожноПечататьКИЗВОбработкеЗаказов" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Можно печатать КИЗВОбработке заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ШаблоныИзСправочникаХранилищеШаблонов" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шаблоны из справочника хранилище шаблонов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Параметр8" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр8</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Параметр9" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр9</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ОтветственныеЗаПроизводство" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственные за производство</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Участок" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Участок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТЗСкладыПеремещений" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склады перемещений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="СкладОтправитель" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад отправитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СкладПолучатель" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад получатель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+		</Command>
+		<Command name="Запустить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запустить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запустить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Запустить</Action>
+		</Command>
+		<Command name="ПечатьСтикер1С" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать стикер 1 С</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать стикер1 С</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьСтикер1С</Action>
+		</Command>
+		<Command name="ПодобратьВидНоменклатуры" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать вид номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать вид номенклатуры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодобратьВидНоменклатуры</Action>
+		</Command>
+	</Commands>
+</Form>

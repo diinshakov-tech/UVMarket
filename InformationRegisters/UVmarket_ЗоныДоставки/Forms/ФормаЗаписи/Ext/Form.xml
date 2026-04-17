@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="7">
+			<DataPath>Запись.Магазин</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ПунктВыдачи" id="1">
+			<DataPath>Запись.ПунктВыдачи</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПунктВыдачиКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПунктВыдачиРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Полигон" id="4">
+			<DataPath>Запись.Полигон</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПолигонКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ПолигонРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ПунктОтправки" id="10">
+			<DataPath>Запись.ПунктОтправки</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПунктОтправкиКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПунктОтправкиРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ПунктПриемки" id="13">
+			<DataPath>Запись.ПунктПриемки</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПунктПриемкиКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПунктПриемкиРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Стоимость" id="16">
+			<DataPath>Запись.Стоимость</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СтоимостьКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="СтоимостьРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="КоличествоЧасов" id="19">
+			<DataPath>Запись.КоличествоЧасов</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КоличествоЧасовКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КоличествоЧасовРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="МинимальнаяСтоимостьКорзины" id="22">
+			<DataPath>Запись.МинимальнаяСтоимостьКорзины</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МинимальнаяСтоимостьКорзиныКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="МинимальнаяСтоимостьКорзиныРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="КоличествоДней" id="25">
+			<DataPath>Запись.КоличествоДней</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КоличествоДнейКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="КоличествоДнейРасширеннаяПодсказка" id="27"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.UVmarket_ЗоныДоставки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

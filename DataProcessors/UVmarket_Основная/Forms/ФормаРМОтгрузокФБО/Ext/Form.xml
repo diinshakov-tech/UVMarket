@@ -1,0 +1,456 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: РМ отгрузок ФБО</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="РеализацияПроверки" id="29">
+			<DataPath>РеализацияПроверки</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РеализацияПроверкиКонтекстноеМеню" id="30"/>
+			<ExtendedTooltip name="РеализацияПроверкиРасширеннаяПодсказка" id="31"/>
+			<Events>
+				<Event name="OnChange">РеализацияПроверкиПриИзменении</Event>
+				<Event name="StartChoice">РеализацияПроверкиНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа1" id="38">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="39"/>
+			<ChildItems>
+				<CheckBoxField name="ВыводитьНаПринтерДубльКИЗ" id="35">
+					<DataPath>ВыводитьНаПринтерДубльКИЗ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыводитьНаПринтерДубльКИЗКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ВыводитьНаПринтерДубльКИЗРасширеннаяПодсказка" id="37"/>
+				</CheckBoxField>
+				<CheckBoxField name="СразуДобавлятьКИЗВРеализацию" id="40">
+					<DataPath>СразуДобавлятьКИЗВРеализацию</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СразуДобавлятьКИЗВРеализациюКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="СразуДобавлятьКИЗВРеализациюРасширеннаяПодсказка" id="42"/>
+				</CheckBoxField>
+				<CheckBoxField name="ВыводитьЛог" id="64">
+					<DataPath>ВыводитьЛог</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыводитьЛогКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ВыводитьЛогРасширеннаяПодсказка" id="66"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="60">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="61"/>
+			<ChildItems>
+				<InputField name="ПоследнееСканирование" id="57">
+					<DataPath>ПоследнееСканирование</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПоследнееСканированиеКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="ПоследнееСканированиеРасширеннаяПодсказка" id="59"/>
+				</InputField>
+				<Button name="ДобавитьКИЗПоСтроке" id="62">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ДобавитьКИЗПоСтроке</CommandName>
+					<ExtendedTooltip name="ДобавитьКИЗПоСтрокеРасширеннаяПодсказка" id="63"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТЧОтгрузки" id="1">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТЧОтгрузки</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТЧОтгрузкиКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ТЧОтгрузкиКоманднаяПанель" id="3">
+				<ChildItems>
+					<Button name="ТЧОтгрузкиДобавитьКИЗв1С" id="51">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ДобавитьКИЗв1С</CommandName>
+						<ExtendedTooltip name="ТЧОтгрузкиДобавитьКИЗв1СРасширеннаяПодсказка" id="52"/>
+					</Button>
+					<Button name="ТЧОтгрузкиПечатьКИЗ" id="46">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПечатьКИЗ</CommandName>
+						<ExtendedTooltip name="ТЧОтгрузкиПечатьКИЗРасширеннаяПодсказка" id="47"/>
+					</Button>
+					<Button name="ТЧОтгрузкиПеренестиКИЗВРеализацию" id="53">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПеренестиКИЗВРеализацию</CommandName>
+						<ExtendedTooltip name="ТЧОтгрузкиПеренестиКИЗВРеализациюРасширеннаяПодсказка" id="54"/>
+					</Button>
+					<Button name="ТЧОтгрузкиДобавитьКИЗПоСтроке" id="55">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.ДобавитьКИЗПоСтроке</CommandName>
+						<ExtendedTooltip name="ТЧОтгрузкиДобавитьКИЗПоСтрокеРасширеннаяПодсказка" id="56"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТЧОтгрузкиРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ТЧОтгрузкиСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ТЧОтгрузки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧОтгрузкиСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ТЧОтгрузкиСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТЧОтгрузкиСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ТЧОтгрузки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧОтгрузкиСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ТЧОтгрузкиСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТЧОтгрузкиУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ТЧОтгрузки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТЧОтгрузкиУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ТЧОтгрузкиУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТЧОтгрузкиНомерПП" id="14">
+					<DataPath>ТЧОтгрузки.НомерПП</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>3</Width>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиНомерППКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ТЧОтгрузкиНомерППРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<CheckBoxField name="ТЧОтгрузкиОтработан" id="43">
+					<DataPath>ТЧОтгрузки.Отработан</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТЧОтгрузкиОтработанКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ТЧОтгрузкиОтработанРасширеннаяПодсказка" id="45"/>
+				</CheckBoxField>
+				<InputField name="ТЧОтгрузкиНоменклатура" id="17">
+					<DataPath>ТЧОтгрузки.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиНоменклатураКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ТЧОтгрузкиНоменклатураРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ТЧОтгрузкиХарактеристика" id="20">
+					<DataPath>ТЧОтгрузки.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиХарактеристикаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ТЧОтгрузкиХарактеристикаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ТЧОтгрузкиШтрихкоды" id="32">
+					<DataPath>ТЧОтгрузки.Штрихкоды</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиШтрихкодыКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТЧОтгрузкиШтрихкодыРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ТЧОтгрузкиКИЗ" id="26">
+					<DataPath>ТЧОтгрузки.КИЗ</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиКИЗКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТЧОтгрузкиКИЗРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТЧОтгрузкиКИЗСтрокой" id="48">
+					<DataPath>ТЧОтгрузки.КИЗСтрокой</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТЧОтгрузкиКИЗСтрокойКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="ТЧОтгрузкиКИЗСтрокойРасширеннаяПодсказка" id="50"/>
+					<Events>
+						<Event name="OnChange">ТЧОтгрузкиКИЗСтрокойПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТЧОтгрузки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧОтгрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Штрихкоды" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкоды</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КИЗ" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КИЗ</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="Отработан" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>V</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КИЗСтрокой" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КИЗСтрокой</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="РеализацияПроверки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реализация</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>РеализацияПроверки</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИмяКонфигурацииUV" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя конфигурации UV</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыводитьНаПринтерДубльКИЗ" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выводить на принтер дубль КИЗ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ВыводитьНаПринтерДубльКИЗ</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СразуДобавлятьКИЗВРеализацию" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сразу добавлять КИЗ в реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>СразуДобавлятьКИЗВРеализацию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="УникальныйИдентификаторФормы" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уникальный идентификатор формы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоследнееСканирование" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последнее сканирование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыводитьЛог" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выводить лог</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПечатьКИЗ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать КИЗ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать КИЗ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьКИЗ</Action>
+		</Command>
+		<Command name="ДобавитьКИЗв1С" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить КИЗ в 1С по строке </v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить КИЗв1 С</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьКИЗв1С</Action>
+		</Command>
+		<Command name="ПеренестиКИЗВРеализацию" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести КИЗы в реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести КИЗВРеализацию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПеренестиКИЗВРеализацию</Action>
+		</Command>
+		<Command name="ДобавитьКИЗПоСтроке" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить КИЗ по строке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить КИЗПо строке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьКИЗПоСтроке</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,827 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<InputField name="Магазин" id="1">
+					<DataPath>Магазин</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Магазин (Учетная запись)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+					<Events>
+						<Event name="OnChange">МагазинПриИзменении</Event>
+					</Events>
+				</InputField>
+				<Button name="Сохранить" id="14">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.Сохранить</CommandName>
+					<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="15"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОсновныеРеквизиты" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основные реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основные реквизиты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновныеРеквизитыРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<CheckBoxField name="СоздаватьПоДатеЗабора" id="39">
+					<DataPath>СоздаватьПоДатеЗабора</DataPath>
+					<TitleLocation>Left</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СоздаватьПоДатеЗабораКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="СоздаватьПоДатеЗабораРасширеннаяПодсказка" id="41"/>
+				</CheckBoxField>
+				<InputField name="ДатаНачалаОтбораДанных" id="42">
+					<DataPath>ДатаНачалаОтбораДанных</DataPath>
+					<TitleLocation>Left</TitleLocation>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаНачалаОтбораДанныхКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="ДатаНачалаОтбораДанныхРасширеннаяПодсказка" id="44"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаФильтрыОзон" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтры создания возвратов (Озон)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтры озон</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаФильтрыОзонРасширеннаяПодсказка" id="49"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаФильтрыОзонФлажки" id="83">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры озон флажки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры озон флажки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаФильтрыОзонФлажкиРасширеннаяПодсказка" id="84"/>
+					<ChildItems>
+						<CheckBoxField name="ТолькоФБО" id="50">
+							<DataPath>ТолькоФБО</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТолькоФБОКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="ТолькоФБОРасширеннаяПодсказка" id="52"/>
+						</CheckBoxField>
+						<CheckBoxField name="СоздаватьПоСтатусам" id="53">
+							<DataPath>СоздаватьПоСтатусам</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьПоСтатусамКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="СоздаватьПоСтатусамРасширеннаяПодсказка" id="55"/>
+						</CheckBoxField>
+						<CheckBoxField name="СоздаватьПоТипам" id="144">
+							<DataPath>СоздаватьПоТипам</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьПоТипамКонтекстноеМеню" id="145"/>
+							<ExtendedTooltip name="СоздаватьПоТипамРасширеннаяПодсказка" id="146"/>
+						</CheckBoxField>
+						<CheckBoxField name="СоздаватьВозвратыПоРеализациям" id="106">
+							<DataPath>СоздаватьВозвратыПоРеализациям</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьВозвратыПоРеализациямКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="СоздаватьВозвратыПоРеализациямРасширеннаяПодсказка" id="108"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<Table name="СтатусыОтбора" id="64">
+					<Representation>List</Representation>
+					<TitleLocation>Auto</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Header>false</Header>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<HorizontalStretch>false</HorizontalStretch>
+					<DataPath>СтатусыОтбора</DataPath>
+					<RowPictureDataPath>СтатусыОтбора.Picture</RowPictureDataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статусы отбора</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СтатусыОтбораКонтекстноеМеню" id="65"/>
+					<AutoCommandBar name="СтатусыОтбораКоманднаяПанель" id="66">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СтатусыОтбораРасширеннаяПодсказка" id="67"/>
+					<SearchStringAddition name="СтатусыОтбораСтрокаПоиска" id="68">
+						<AdditionSource>
+							<Item>СтатусыОтбора</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбораСтрокаПоискаКонтекстноеМеню" id="69"/>
+						<ExtendedTooltip name="СтатусыОтбораСтрокаПоискаРасширеннаяПодсказка" id="70"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СтатусыОтбораСостояниеПросмотра" id="71">
+						<AdditionSource>
+							<Item>СтатусыОтбора</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбораСостояниеПросмотраКонтекстноеМеню" id="72"/>
+						<ExtendedTooltip name="СтатусыОтбораСостояниеПросмотраРасширеннаяПодсказка" id="73"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СтатусыОтбораУправлениеПоиском" id="74">
+						<AdditionSource>
+							<Item>СтатусыОтбора</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбораУправлениеПоискомКонтекстноеМеню" id="75"/>
+						<ExtendedTooltip name="СтатусыОтбораУправлениеПоискомРасширеннаяПодсказка" id="76"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<CheckBoxField name="СтатусыОтбораПометка" id="80">
+							<DataPath>СтатусыОтбора.Check</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СтатусыОтбораПометкаКонтекстноеМеню" id="81"/>
+							<ExtendedTooltip name="СтатусыОтбораПометкаРасширеннаяПодсказка" id="82"/>
+						</CheckBoxField>
+						<InputField name="СтатусыОтбораЗначение" id="77">
+							<DataPath>СтатусыОтбора.Value</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СтатусыОтбораЗначениеКонтекстноеМеню" id="78"/>
+							<ExtendedTooltip name="СтатусыОтбораЗначениеРасширеннаяПодсказка" id="79"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+				<Table name="ТипыВозвратов" id="125">
+					<Representation>List</Representation>
+					<TitleLocation>Auto</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Header>false</Header>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<HorizontalStretch>false</HorizontalStretch>
+					<DataPath>ТипыВозвратов</DataPath>
+					<RowPictureDataPath>ТипыВозвратов.Picture</RowPictureDataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Типы возвратов</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТипыВозвратовКонтекстноеМеню" id="126"/>
+					<AutoCommandBar name="ТипыВозвратовКоманднаяПанель" id="127">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ТипыВозвратовРасширеннаяПодсказка" id="128"/>
+					<SearchStringAddition name="ТипыВозвратовСтрокаПоиска" id="129">
+						<AdditionSource>
+							<Item>ТипыВозвратов</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТипыВозвратовСтрокаПоискаКонтекстноеМеню" id="130"/>
+						<ExtendedTooltip name="ТипыВозвратовСтрокаПоискаРасширеннаяПодсказка" id="131"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ТипыВозвратовСостояниеПросмотра" id="132">
+						<AdditionSource>
+							<Item>ТипыВозвратов</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТипыВозвратовСостояниеПросмотраКонтекстноеМеню" id="133"/>
+						<ExtendedTooltip name="ТипыВозвратовСостояниеПросмотраРасширеннаяПодсказка" id="134"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ТипыВозвратовУправлениеПоиском" id="135">
+						<AdditionSource>
+							<Item>ТипыВозвратов</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ТипыВозвратовУправлениеПоискомКонтекстноеМеню" id="136"/>
+						<ExtendedTooltip name="ТипыВозвратовУправлениеПоискомРасширеннаяПодсказка" id="137"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<CheckBoxField name="ТипыВозвратовПометка" id="141">
+							<DataPath>ТипыВозвратов.Check</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТипыВозвратовПометкаКонтекстноеМеню" id="142"/>
+							<ExtendedTooltip name="ТипыВозвратовПометкаРасширеннаяПодсказка" id="143"/>
+						</CheckBoxField>
+						<InputField name="ТипыВозвратовЗначение" id="138">
+							<DataPath>ТипыВозвратов.Value</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТипыВозвратовЗначениеКонтекстноеМеню" id="139"/>
+							<ExtendedTooltip name="ТипыВозвратовЗначениеРасширеннаяПодсказка" id="140"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаФильтрыЯндекс" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтры создания возвратов (Яндекс)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтры яндекс</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаФильтрыЯндексРасширеннаяПодсказка" id="57"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаФильтрыЯндексФлажки" id="104">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры яндекс флажки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры яндекс флажки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаФильтрыЯндексФлажкиРасширеннаяПодсказка" id="105"/>
+					<ChildItems>
+						<CheckBoxField name="СоздаватьПоСтатусам1" id="58">
+							<DataPath>СоздаватьПоСтатусам</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьПоСтатусам1КонтекстноеМеню" id="59"/>
+							<ExtendedTooltip name="СоздаватьПоСтатусам1РасширеннаяПодсказка" id="60"/>
+						</CheckBoxField>
+						<CheckBoxField name="ТолькоВозвраты" id="61">
+							<DataPath>ТолькоВозвраты</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТолькоВозвратыКонтекстноеМеню" id="62"/>
+							<ExtendedTooltip name="ТолькоВозвратыРасширеннаяПодсказка" id="63"/>
+						</CheckBoxField>
+						<CheckBoxField name="СоздаватьВозвратыПоРеализациям1" id="109">
+							<DataPath>СоздаватьВозвратыПоРеализациям</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьВозвратыПоРеализациям1КонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="СоздаватьВозвратыПоРеализациям1РасширеннаяПодсказка" id="111"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<Table name="СтатусыОтбора1" id="85">
+					<Representation>List</Representation>
+					<TitleLocation>Auto</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Header>false</Header>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<HorizontalStretch>false</HorizontalStretch>
+					<DataPath>СтатусыОтбора</DataPath>
+					<RowPictureDataPath>СтатусыОтбора.Picture</RowPictureDataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статусы отбора</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СтатусыОтбора1КонтекстноеМеню" id="86"/>
+					<AutoCommandBar name="СтатусыОтбора1КоманднаяПанель" id="87">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СтатусыОтбора1РасширеннаяПодсказка" id="88"/>
+					<SearchStringAddition name="СтатусыОтбора1СтрокаПоиска" id="89">
+						<AdditionSource>
+							<Item>СтатусыОтбора1</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбора1СтрокаПоискаКонтекстноеМеню" id="90"/>
+						<ExtendedTooltip name="СтатусыОтбора1СтрокаПоискаРасширеннаяПодсказка" id="91"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СтатусыОтбора1СостояниеПросмотра" id="92">
+						<AdditionSource>
+							<Item>СтатусыОтбора1</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбора1СостояниеПросмотраКонтекстноеМеню" id="93"/>
+						<ExtendedTooltip name="СтатусыОтбора1СостояниеПросмотраРасширеннаяПодсказка" id="94"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СтатусыОтбора1УправлениеПоиском" id="95">
+						<AdditionSource>
+							<Item>СтатусыОтбора1</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СтатусыОтбора1УправлениеПоискомКонтекстноеМеню" id="96"/>
+						<ExtendedTooltip name="СтатусыОтбора1УправлениеПоискомРасширеннаяПодсказка" id="97"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<CheckBoxField name="СтатусыОтбораПометка1" id="98">
+							<DataPath>СтатусыОтбора.Check</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СтатусыОтбораПометка1КонтекстноеМеню" id="99"/>
+							<ExtendedTooltip name="СтатусыОтбораПометка1РасширеннаяПодсказка" id="100"/>
+						</CheckBoxField>
+						<InputField name="СтатусыОтбораЗначение1" id="101">
+							<DataPath>СтатусыОтбора.Value</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СтатусыОтбораЗначение1КонтекстноеМеню" id="102"/>
+							<ExtendedTooltip name="СтатусыОтбораЗначение1РасширеннаяПодсказка" id="103"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаФильтрыWB" id="112">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтры создания возвратов (WB)</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтры яндекс</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаФильтрыWBРасширеннаяПодсказка" id="113"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаФильтрыWBФлажки" id="114">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры WB флажки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа фильтры яндекс флажки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаФильтрыWBФлажкиРасширеннаяПодсказка" id="115"/>
+					<ChildItems>
+						<CheckBoxField name="СоздаватьВозвратыПоРеализациям2" id="122">
+							<DataPath>СоздаватьВозвратыПоРеализациям</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СоздаватьВозвратыПоРеализациям2КонтекстноеМеню" id="123"/>
+							<ExtendedTooltip name="СоздаватьВозвратыПоРеализациям2РасширеннаяПодсказка" id="124"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРеквизитыВозврата" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты заполнения возврата товаров от клиента</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа реквизиты возврата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ExtendedTooltip name="ГруппаРеквизитыВозвратаРасширеннаяПодсказка" id="7"/>
+			<ChildItems>
+				<InputField name="ТипСоздаваемогоДокумента" id="147">
+					<DataPath>ТипСоздаваемогоДокумента</DataPath>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Возврат товаров от клиента</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">ВозвратТоваровОтКлиента</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Поступление товаров с хранения</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">ПоступлениеТоваровОтХранителя</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ТипСоздаваемогоДокументаКонтекстноеМеню" id="148"/>
+					<ExtendedTooltip name="ТипСоздаваемогоДокументаРасширеннаяПодсказка" id="149"/>
+				</InputField>
+				<InputField name="Склад" id="8">
+					<DataPath>Склад</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СкладКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="Организация" id="11">
+					<DataPath>Организация</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<InputField name="Клиент" id="16">
+					<DataPath>Клиент</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КлиентКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="18"/>
+					<Events>
+						<Event name="StartChoice">КлиентНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Контрагент" id="19">
+					<DataPath>Контрагент</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="21"/>
+					<Events>
+						<Event name="StartChoice">КонтрагентНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Подразделение" id="34">
+					<DataPath>Подразделение</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="36"/>
+					<Events>
+						<Event name="StartChoice">ПодразделениеНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Соглашение" id="22">
+					<DataPath>Соглашение</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СоглашениеКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СоглашениеРасширеннаяПодсказка" id="24"/>
+					<Events>
+						<Event name="StartChoice">СоглашениеНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Договор" id="25">
+					<DataPath>Договор</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДоговорКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="27"/>
+					<Events>
+						<Event name="StartChoice">ДоговорНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ХозяйственнаяОперация" id="28">
+					<DataPath>ХозяйственнаяОперация</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ХозяйственнаяОперацияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ХозяйственнаяОперацияРасширеннаяПодсказка" id="30"/>
+					<Events>
+						<Event name="StartChoice">ХозяйственнаяОперацияНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Валюта" id="31">
+					<DataPath>Валюта</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВалютаКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ВалютаРасширеннаяПодсказка" id="33"/>
+					<Events>
+						<Event name="StartChoice">ВалютаНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТипВозврата" id="45">
+					<DataPath>ТипВозврата</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТипВозвратаКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="ТипВозвратаРасширеннаяПодсказка" id="47"/>
+					<Events>
+						<Event name="StartChoice">ТипВозвратаНачалоВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Основная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Магазин" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Склад" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Организация" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Клиент" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Клиент</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Контрагент" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Соглашение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Соглашение</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ХозяйственнаяОперация" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Хозяйственная операция</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Валюта" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Подразделение" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Договор" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СоздаватьПоДатеЗабора" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать по дате забора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаНачалаОтбораДанных" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала отбора данных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипВозврата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип возврата в ТЧ Товары</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ТолькоФБО" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только ФБО</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьПоСтатусам" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать по статусам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусыОтбора" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы отбора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоВозвраты" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только возвраты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="МаркетПлейс" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Маркет плейс</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.UVmarket_Маркетплейс</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьВозвратыПоРеализациям" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать возвраты по реализациям</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипыВозвратов" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Типы возвратов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьПоТипам" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать по типам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипСоздаваемогоДокумента" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип создаваемого документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>120</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="АдресФайлаНаСервере" id="1">
+			<DataPath>АдресФайлаНаСервере</DataPath>
+			<Visible>false</Visible>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="АдресФайлаНаСервереКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="АдресФайлаНаСервереРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="StartChoice">АдресФайлаНаСервереНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="ЛокальнаяПапкаСКартинками" id="4">
+			<DataPath>ЛокальнаяПапкаСКартинками</DataPath>
+			<Visible>false</Visible>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="ЛокальнаяПапкаСКартинкамиКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ЛокальнаяПапкаСКартинкамиРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="StartChoice">ЛокальнаяПапкаСКартинкамиНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="АдресВСети" id="7">
+			<DataPath>АдресВСети</DataPath>
+			<ContextMenu name="АдресВСетиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="АдресВСетиРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Button name="Выгрузить" id="10">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Выгрузить</CommandName>
+			<ExtendedTooltip name="ВыгрузитьРасширеннаяПодсказка" id="11"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.goods_Настройки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="АдресФайлаНаСервере" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес файла на сервере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>АдресФайлаНаСервере</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ЛокальнаяПапкаСКартинками" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Локальная папка с картинками</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>ЛокальнаяПапкаСКартинками</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="АдресВСети" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес в сети</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>АдресВСети</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выгрузить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Выгрузить</Action>
+		</Command>
+	</Commands>
+</Form>

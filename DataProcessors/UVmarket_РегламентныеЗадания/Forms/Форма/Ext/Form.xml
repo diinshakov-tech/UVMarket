@@ -1,0 +1,781 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="6">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="7"/>
+			<ChildItems>
+				<Page name="Группа10" id="68">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1с</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="69"/>
+					<ChildItems>
+						<Button name="Остатки" id="70">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Остатки</CommandName>
+							<ExtendedTooltip name="ОстаткиРасширеннаяПодсказка" id="71"/>
+						</Button>
+						<Button name="ПолучитьСтикерыUV" id="78">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьСтикерыUV</CommandName>
+							<ExtendedTooltip name="ПолучитьСтикерыUVРасширеннаяПодсказка" id="79"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="UVmarketфункции" id="74">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>U vmarketфункции</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>U vmarketфункции</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="UVmarketфункцииРасширеннаяПодсказка" id="75"/>
+					<ChildItems>
+						<Button name="UVmarket_АвтоматическоеФормированиеРасходныхОрдеров" id="76">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.UVmarket_АвтоматическоеФормированиеРасходныхОрдеров</CommandName>
+							<ExtendedTooltip name="UVmarket_АвтоматическоеФормированиеРасходныхОрдеровРасширеннаяПодсказка" id="77"/>
+						</Button>
+						<Button name="UVmarket_ЗагрузкаКартинокНоменклатуры" id="91">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.UVmarket_ЗагрузкаКартинокНоменклатуры</CommandName>
+							<ExtendedTooltip name="UVmarket_ЗагрузкаКартинокНоменклатурыРасширеннаяПодсказка" id="92"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа8" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ОЗОН</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="53"/>
+					<ChildItems>
+						<Button name="Получитьданныефбо" id="54">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Получитьданныефбо</CommandName>
+							<ExtendedTooltip name="ПолучитьданныефбоРасширеннаяПодсказка" id="55"/>
+						</Button>
+						<Button name="OZON_ОбменЗаказами" id="82">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.OZON_ОбменЗаказами</CommandName>
+							<ExtendedTooltip name="OZON_ОбменЗаказамиРасширеннаяПодсказка" id="83"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа7" id="40">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ВБ</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="41"/>
+					<ChildItems>
+						<Button name="Команда4" id="93">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Команда4</CommandName>
+							<ExtendedTooltip name="Команда4РасширеннаяПодсказка" id="94"/>
+						</Button>
+						<Button name="WBАвтоматическоеЗакрытиеПоставокПоВремени" id="84">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.WBАвтоматическоеЗакрытиеПоставокПоВремени</CommandName>
+							<ExtendedTooltip name="WBАвтоматическоеЗакрытиеПоставокПоВремениРасширеннаяПодсказка" id="85"/>
+						</Button>
+						<Button name="Команда1" id="42">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Команда1</CommandName>
+							<ExtendedTooltip name="Команда1РасширеннаяПодсказка" id="43"/>
+						</Button>
+						<Button name="WB_ПолучениеСтатусовИСтикеровВозвратов" id="44">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.WB_ПолучениеСтатусовИСтикеровВозвратов</CommandName>
+							<ExtendedTooltip name="WB_ПолучениеСтатусовИСтикеровВозвратовРасширеннаяПодсказка" id="45"/>
+						</Button>
+						<Button name="Команда2" id="46">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.WB_ЗагрузкаВФонеДанныхОПродажахПоРеализации</CommandName>
+							<ExtendedTooltip name="Команда2РасширеннаяПодсказка" id="47"/>
+						</Button>
+						<Button name="WB_КопированиеДанныхFBOНаПодчиненныеМагазины" id="50">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.WB_КопированиеДанныхFBOНаПодчиненныеМагазины</CommandName>
+							<ExtendedTooltip name="WB_КопированиеДанныхFBOНаПодчиненныеМагазиныРасширеннаяПодсказка" id="51"/>
+						</Button>
+						<Button name="WB_СоздаватьРеализациюКогдаСтатусНаСборке" id="56">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.WB_СоздаватьРеализациюКогдаСтатусНаСборке</CommandName>
+							<ExtendedTooltip name="WB_СоздаватьРеализациюКогдаСтатусНаСборкеРасширеннаяПодсказка" id="57"/>
+						</Button>
+						<UsualGroup name="Группа9" id="58">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>WB данные по заказам ФБС ФБО</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="59"/>
+							<ChildItems>
+								<InputField name="Магазин1" id="60">
+									<DataPath>Магазин</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Магазин1КонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="Магазин1РасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="Период" id="63">
+									<DataPath>Период</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПериодКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<Button name="WB_ДанныеПоЗаказамФБСФБО" id="66">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.WB_ДанныеПоЗаказамФБСФБО</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Загрузить данные</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="WB_ДанныеПоЗаказамФБСФБОРасширеннаяПодсказка" id="67"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="Группа2" id="8">
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="9"/>
+					<ChildItems>
+						<Button name="ОчиститьСберШКИГудсID" id="1">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.ОчиститьСберШКИГудсID</CommandName>
+							<ExtendedTooltip name="ОчиститьСберШКИГудсIDРасширеннаяПодсказка" id="2"/>
+						</Button>
+						<InputField name="Магазин" id="3">
+							<DataPath>Магазин</DataPath>
+							<Visible>false</Visible>
+							<ContextMenu name="МагазинКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="5"/>
+						</InputField>
+						<Button name="UVmarket_ДобавлениеЧЗВРегистрГрузовыеМестаИзРасходника" id="20">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.UVmarket_ДобавлениеЧЗВРегистрГрузовыеМестаИзРасходника</CommandName>
+							<ExtendedTooltip name="UVmarket_ДобавлениеЧЗВРегистрГрузовыеМестаИзРасходникаРасширеннаяПодсказка" id="21"/>
+						</Button>
+						<Button name="UVmarket_АвтоматическоеДобавлениеКарточек" id="22">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.UVmarket_АвтоматическоеДобавлениеКарточек</CommandName>
+							<ExtendedTooltip name="UVmarket_АвтоматическоеДобавлениеКарточекРасширеннаяПодсказка" id="23"/>
+						</Button>
+						<Button name="YM_ПовторнаяАвтосборка" id="30">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.YM_ПовторнаяАвтосборка</CommandName>
+							<ExtendedTooltip name="YM_ПовторнаяАвтосборкаРасширеннаяПодсказка" id="31"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа3" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пост запрос</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="11"/>
+					<ChildItems>
+						<Button name="ПостЗапросВБазу" id="12">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПостЗапросВБазу</CommandName>
+							<ExtendedTooltip name="ПостЗапросВБазуРасширеннаяПодсказка" id="13"/>
+						</Button>
+						<InputField name="Адрес" id="14">
+							<DataPath>Адрес</DataPath>
+							<ContextMenu name="АдресКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="16"/>
+						</InputField>
+						<InputField name="ОтветЗапросаПоЗаказу" id="17">
+							<DataPath>ОтветЗапросаПоЗаказу</DataPath>
+							<ContextMenu name="ОтветЗапросаПоЗаказуКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ОтветЗапросаПоЗаказуРасширеннаяПодсказка" id="19"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="Группа4" id="24">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Купер</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="25"/>
+					<ChildItems>
+						<Button name="Купер_ВыгрузкаОстатков" id="26">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Купер_ВыгрузкаОстатков</CommandName>
+							<ExtendedTooltip name="Купер_ВыгрузкаОстатковРасширеннаяПодсказка" id="27"/>
+						</Button>
+						<Button name="Купер_ВыгрузкаЦен" id="28">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Купер_ВыгрузкаЦен</CommandName>
+							<ExtendedTooltip name="Купер_ВыгрузкаЦенРасширеннаяПодсказка" id="29"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа5" id="32">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Яндекс</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="33"/>
+					<ChildItems>
+						<Button name="YM_ПовторнаяАвтосборка1" id="34">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.YM_ПовторнаяАвтосборка</CommandName>
+							<ExtendedTooltip name="YM_ПовторнаяАвтосборка1РасширеннаяПодсказка" id="35"/>
+						</Button>
+						<Button name="ЯндексПолучитьОбновитьЗаказы" id="72">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЯндексПолучитьОбновитьЗаказы</CommandName>
+							<ExtendedTooltip name="ЯндексПолучитьОбновитьЗаказыРасширеннаяПодсказка" id="73"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="Группа6" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вызов функций</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<Button name="ПолучитьОбщиеОстаткиНеХЗависимоОтМагаза" id="38">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьОбщиеОстаткиНеХЗависимоОтМагаза</CommandName>
+							<ExtendedTooltip name="ПолучитьОбщиеОстаткиНеХЗависимоОтМагазаРасширеннаяПодсказка" id="39"/>
+						</Button>
+						<Button name="ОчиститьФинансовыйОтчетПолностьюй" id="48">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ОчиститьФинансовыйОтчетПолностьюй</CommandName>
+							<ExtendedTooltip name="ОчиститьФинансовыйОтчетПолностьюйРасширеннаяПодсказка" id="49"/>
+						</Button>
+						<Button name="УбратьФлагНужноОбновить" id="80">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.УбратьФлагНужноОбновить</CommandName>
+							<ExtendedTooltip name="УбратьФлагНужноОбновитьРасширеннаяПодсказка" id="81"/>
+						</Button>
+						<InputField name="СтрокаПреобразовВчисло" id="86">
+							<DataPath>СтрокаПреобразовВчисло</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СтрокаПреобразовВчислоКонтекстноеМеню" id="87"/>
+							<ExtendedTooltip name="СтрокаПреобразовВчислоРасширеннаяПодсказка" id="88"/>
+						</InputField>
+						<Button name="Преобразовать" id="89">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.Преобразовать</CommandName>
+							<ExtendedTooltip name="ПреобразоватьРасширеннаяПодсказка" id="90"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_РегламентныеЗадания</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Реквизит1" id="2">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Магазин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="Адрес" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтветЗапросаПоЗаказу" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответ запроса по заказу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Период" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+			<Save>
+				<Field>Период</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СтрокаПреобразовВчисло" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строка преобразов вчисло</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОчиститьСберШКИГудсID" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить сбер ШКИГудс ID</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить сбер ШКИГудс ID</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьСберШКИГудсID</Action>
+		</Command>
+		<Command name="ПостЗапросВБазу" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пост запрос в базу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пост запрос в базу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПостЗапросВБазу</Action>
+		</Command>
+		<Command name="UVmarket_ДобавлениеЧЗВРегистрГрузовыеМестаИзРасходника" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket добавление ЧЗВРегистр грузовые места из расходника</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket добавление ЧЗВРегистр грузовые места из расходника</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>UVmarket_ДобавлениеЧЗВРегистрГрузовыеМестаИзРасходника</Action>
+		</Command>
+		<Command name="UVmarket_АвтоматическоеДобавлениеКарточек" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket автоматическое добавление карточек</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket автоматическое добавление карточек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>UVmarket_АвтоматическоеДобавлениеКарточек</Action>
+		</Command>
+		<Command name="Купер_ВыгрузкаОстатков" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Купер выгрузка остатков</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Купер выгрузка остатков</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Купер_ВыгрузкаОстатков</Action>
+		</Command>
+		<Command name="Купер_ВыгрузкаЦен" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Купер выгрузка цен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Купер выгрузка цен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Купер_ВыгрузкаЦен</Action>
+		</Command>
+		<Command name="YM_ПовторнаяАвтосборка" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Y m повторная автосборка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Y m повторная автосборка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>YM_ПовторнаяАвтосборка</Action>
+		</Command>
+		<Command name="ПолучитьОбщиеОстаткиНеХЗависимоОтМагаза" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить общие остатки не х зависимо от магаза</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить общие остатки не х зависимо от магаза</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьОбщиеОстаткиНеХЗависимоОтМагаза</Action>
+		</Command>
+		<Command name="Команда1" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WB: Заполнить данные FBO (остатки NEW)</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Команда1</Action>
+		</Command>
+		<Command name="WB_ПолучениеСтатусовИСтикеровВозвратов" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b получение статусов и стикеров возвратов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b получение статусов и стикеров возвратов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>WB_ПолучениеСтатусовИСтикеровВозвратов</Action>
+		</Command>
+		<Command name="WB_ЗагрузкаВФонеДанныхОПродажахПоРеализации" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b загрузка в фоне данных о продажах по реализации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b загрузка в фоне данных о продажах по реализации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Команда2</Action>
+		</Command>
+		<Command name="ОчиститьФинансовыйОтчетПолностьюй" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить финансовый отчет полностьюй</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить финансовый отчет полностьюй</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьФинансовыйОтчетПолностьюй</Action>
+		</Command>
+		<Command name="WB_КопированиеДанныхFBOНаПодчиненныеМагазины" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b копирование данных FBOНа подчиненные магазины</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b копирование данных FBOНа подчиненные магазины</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>WB_КопированиеДанныхFBOНаПодчиненныеМагазины</Action>
+		</Command>
+		<Command name="Получитьданныефбо" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получитьданныефбо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получитьданныефбо</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Получитьданныефбо</Action>
+		</Command>
+		<Command name="WB_СоздаватьРеализациюКогдаСтатусНаСборке" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b создавать реализацию когда статус на сборке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b создавать реализацию когда статус на сборке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>WB_СоздаватьРеализациюКогдаСтатусНаСборке</Action>
+		</Command>
+		<Command name="WB_ДанныеПоЗаказамФБСФБО" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WB данные по заказам ФБСФБО</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>W b данные по заказам ФБСФБО</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>WB_ДанныеПоЗаказамФБСФБО</Action>
+		</Command>
+		<Command name="Остатки" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Остатки</Action>
+		</Command>
+		<Command name="ЯндексПолучитьОбновитьЗаказы" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Яндекс получить обновить заказы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Яндекс получить обновить заказы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЯндексПолучитьОбновитьЗаказы</Action>
+		</Command>
+		<Command name="UVmarket_АвтоматическоеФормированиеРасходныхОрдеров" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket автоматическое формирование расходных ордеров</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket автоматическое формирование расходных ордеров</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>UVmarket_АвтоматическоеФормированиеРасходныхОрдеров</Action>
+		</Command>
+		<Command name="ПолучитьСтикерыUV" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить стикеры UV</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить стикеры UV</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьСтикерыUV</Action>
+		</Command>
+		<Command name="УбратьФлагНужноОбновить" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Убрать флаг нужно обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Убрать флаг нужно обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УбратьФлагНужноОбновить</Action>
+		</Command>
+		<Command name="OZON_ОбменЗаказами" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OZON: Обмен заказами FBS</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OZON обмен заказами</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>OZON_ОбменЗаказами</Action>
+		</Command>
+		<Command name="WBАвтоматическоеЗакрытиеПоставокПоВремени" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WB: Автоматическое закрытие поставок по времени</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WBАвтоматическое закрытие поставок по времени</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>WBАвтоматическоеЗакрытиеПоставокПоВремени</Action>
+		</Command>
+		<Command name="Преобразовать" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Преобразовать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Преобразовать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Преобразовать</Action>
+		</Command>
+		<Command name="UVmarket_ЗагрузкаКартинокНоменклатуры" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>UVmarket загрузка картинок номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>U vmarket загрузка картинок номенклатуры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>UVmarket_ЗагрузкаКартинокНоменклатуры</Action>
+		</Command>
+		<Command name="Команда2" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WB: Обмен заказами FBS</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Команда2</Action>
+		</Command>
+		<Command name="Команда3" id="27"/>
+		<Command name="Команда4" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>WB: Обмен заказами FBS</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Команда4</Action>
+		</Command>
+	</Commands>
+</Form>

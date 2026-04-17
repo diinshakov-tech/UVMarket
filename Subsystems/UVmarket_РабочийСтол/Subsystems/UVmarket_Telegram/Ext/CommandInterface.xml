@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<CommandsOrder>
+		<Command name="0:5b81e1e1-e210-0129-d412-ae5b14aa678a">
+			<CommandGroup>5b81e1e1-e210-0129-d412-ae5b14aa678a</CommandGroup>
+		</Command>
+		<Command name="0:5b81e1e1-e210-0129-d412-ae5ba0659627">
+			<CommandGroup>5b81e1e1-e210-0129-d412-ae5ba0659627</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<GroupsOrder>
+		<Group>5b81e1e1-e210-0129-d412-ae5ba0659627</Group>
+	</GroupsOrder>
+</CommandInterface>

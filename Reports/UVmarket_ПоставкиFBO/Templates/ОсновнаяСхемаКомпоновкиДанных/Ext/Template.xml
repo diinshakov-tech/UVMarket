@@ -1,0 +1,510 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаПриемки</dataPath>
+			<field>ДатаПриемки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата приемки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Поставка</dataPath>
+			<field>Поставка</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>излишек</dataPath>
+			<field>излишек</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Излишек</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Статус</dataPath>
+			<field>Статус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладОтгрузки</dataPath>
+			<field>СкладОтгрузки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад отгрузки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ID</dataPath>
+			<field>ID</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отгружено</dataPath>
+			<field>Отгружено</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отгружено</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОтгрузки</dataPath>
+			<field>ДатаОтгрузки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата отгрузки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаЗавершенияПриемки</dataPath>
+			<field>ДатаЗавершенияПриемки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата завершения приемки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Принято</dataPath>
+			<field>Принято</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принято</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладПриемки</dataPath>
+			<field>СкладПриемки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад приемки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Магазин</dataPath>
+			<field>Магазин</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номенклатура</dataPath>
+			<field>Номенклатура</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Характеристика</dataPath>
+			<field>Характеристика</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>недостача</dataPath>
+			<field>недостача</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Недостача</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Заказ</dataPath>
+			<field>Заказ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерЗаказа</dataPath>
+			<field>НомерЗаказа</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер заказа</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Артикул</dataPath>
+			<field>Артикул</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Артикул</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	UVmarket_Поставки.Поставка КАК Поставка,
+	UVmarket_Поставки.ID КАК ID,
+	UVmarket_Поставки.Количество КАК Отгружено,
+	UVmarket_Поставки.ДатаПоставки КАК ДатаОтгрузки,
+	UVmarket_Поставки.Склад КАК СкладОтгрузки,
+	UVmarket_Поставки.Магазин КАК Магазин,
+	UVmarket_Поставки.Заказ КАК Заказ
+ПОМЕСТИТЬ ВТ_Постаки_Отгруженные
+ИЗ
+	РегистрСведений.UVmarket_Поставки КАК UVmarket_Поставки
+ГДЕ
+	UVmarket_Поставки.Магазин = &amp;Магазин
+	И UVmarket_Поставки.Вид = "РасходСНашегоСклада"
+	И UVmarket_Поставки.ДатаПоставки МЕЖДУ &amp;ДатаПоставки1 И &amp;ДатаПоставки2
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	UVmarket_Поставки.Поставка КАК Поставка,
+	UVmarket_Поставки.ID КАК ID,
+	UVmarket_Поставки.Количество КАК Принято,
+	UVmarket_Поставки.ДатаПоставки КАК ДатаПриемки,
+	UVmarket_Поставки.Статус КАК Статус,
+	UVmarket_Поставки.ДатаЗакрытия КАК ДатаЗавершенияПриемки,
+	UVmarket_Поставки.Склад КАК СкладПриемки,
+	UVmarket_Поставки.Магазин КАК Магазин,
+	UVmarket_Поставки.Штрихкод КАК Штрихкод,
+	UVmarket_Поставки.Заказ КАК Заказ
+ПОМЕСТИТЬ ВТ_Поставки_Принятые
+ИЗ
+	РегистрСведений.UVmarket_Поставки КАК UVmarket_Поставки
+ГДЕ
+	UVmarket_Поставки.ДатаПоставки &gt; &amp;ДатаПоставки1
+	И UVmarket_Поставки.Магазин = &amp;Магазин
+	И UVmarket_Поставки.Вид = "ПриходНаМП"
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Постаки_Отгруженные.Поставка КАК Поставка,
+	ВТ_Постаки_Отгруженные.ID КАК ID,
+	ВТ_Постаки_Отгруженные.Отгружено КАК Отгружено,
+	ВТ_Постаки_Отгруженные.ДатаОтгрузки КАК ДатаОтгрузки,
+	ВТ_Постаки_Отгруженные.СкладОтгрузки КАК СкладОтгрузки,
+	ВТ_Поставки_Принятые.Принято КАК Принято,
+	ВТ_Поставки_Принятые.ДатаПриемки КАК ДатаПриемки,
+	ВТ_Поставки_Принятые.Статус КАК Статус,
+	ВТ_Поставки_Принятые.ДатаЗавершенияПриемки КАК ДатаЗавершенияПриемки,
+	ВТ_Поставки_Принятые.СкладПриемки КАК СкладПриемки,
+	ВТ_Постаки_Отгруженные.Магазин КАК Магазин,
+	ВТ_Поставки_Принятые.Штрихкод КАК Штрихкод,
+	ВТ_Постаки_Отгруженные.Заказ КАК Заказ
+ПОМЕСТИТЬ ВТ_ПоставкиОбъед
+ИЗ
+	ВТ_Постаки_Отгруженные КАК ВТ_Постаки_Отгруженные
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Поставки_Принятые КАК ВТ_Поставки_Принятые
+		ПО ВТ_Постаки_Отгруженные.Поставка = ВТ_Поставки_Принятые.Поставка
+			И ВТ_Постаки_Отгруженные.ID = ВТ_Поставки_Принятые.ID
+			И ВТ_Постаки_Отгруженные.Магазин = ВТ_Поставки_Принятые.Магазин
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	UVmarket_Поставки.Поставка КАК Поставка,
+	UVmarket_Поставки.ID КАК ID,
+	UVmarket_Поставки.Количество КАК Принято,
+	UVmarket_Поставки.ДатаПоставки КАК ДатаПриемки,
+	UVmarket_Поставки.Склад КАК СкладПриемки,
+	UVmarket_Поставки.Магазин КАК Магазин,
+	UVmarket_Поставки.Статус КАК Статус,
+	UVmarket_Поставки.Штрихкод КАК Штрихкод,
+	UVmarket_Поставки.ДатаЗакрытия КАК ДатаЗакрытия,
+	UVmarket_Поставки.Заказ КАК Заказ
+ПОМЕСТИТЬ ВТ_ПоставкиВиртуальные
+ИЗ
+	РегистрСведений.UVmarket_Поставки КАК UVmarket_Поставки
+ГДЕ
+	UVmarket_Поставки.Магазин = &amp;Магазин
+	И UVmarket_Поставки.ДатаПоставки МЕЖДУ &amp;ДатаПоставки1 И &amp;ДатаПоставки2
+	И UVmarket_Поставки.Вид = "ПриходНаМП"
+	И НЕ UVmarket_Поставки.Поставка В
+				(ВЫБРАТЬ
+					ВТ_ПоставкиОбъед.Поставка КАК Поставка
+				ИЗ
+					ВТ_ПоставкиОбъед КАК ВТ_ПоставкиОбъед)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПоставкиОбъед.ID КАК ID,
+	ВТ_ПоставкиОбъед.Отгружено КАК Отгружено,
+	ВТ_ПоставкиОбъед.ДатаОтгрузки КАК ДатаОтгрузки,
+	ВТ_ПоставкиОбъед.СкладОтгрузки КАК СкладОтгрузки,
+	ВЫБОР
+		КОГДА ВТ_ПоставкиОбъед.Принято ЕСТЬ NULL
+			ТОГДА 0
+		ИНАЧЕ ВТ_ПоставкиОбъед.Принято
+	КОНЕЦ КАК Принято,
+	ВТ_ПоставкиОбъед.ДатаПриемки КАК ДатаПриемки,
+	ВТ_ПоставкиОбъед.Статус КАК Статус,
+	ВТ_ПоставкиОбъед.ДатаЗавершенияПриемки КАК ДатаЗавершенияПриемки,
+	ВТ_ПоставкиОбъед.СкладПриемки КАК СкладПриемки,
+	ВТ_ПоставкиОбъед.Магазин КАК Магазин,
+	ВТ_ПоставкиОбъед.Поставка КАК Поставка,
+	ВТ_ПоставкиОбъед.Штрихкод КАК Штрихкод,
+	ВТ_ПоставкиОбъед.Заказ КАК Заказ
+ПОМЕСТИТЬ ВТ_НашиПост_И_Вирт
+ИЗ
+	ВТ_ПоставкиОбъед КАК ВТ_ПоставкиОбъед
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_ПоставкиВиртуальные.ID,
+	NULL,
+	NULL,
+	NULL,
+	ВЫБОР
+		КОГДА ВТ_ПоставкиВиртуальные.Принято ЕСТЬ NULL
+			ТОГДА 0
+		ИНАЧЕ ВТ_ПоставкиВиртуальные.Принято
+	КОНЕЦ КАК Принято,
+	ВТ_ПоставкиВиртуальные.ДатаПриемки,
+	ВТ_ПоставкиВиртуальные.Статус,
+	ВТ_ПоставкиВиртуальные.ДатаЗакрытия,
+	ВТ_ПоставкиВиртуальные.СкладПриемки,
+	ВТ_ПоставкиВиртуальные.Магазин,
+	ВТ_ПоставкиВиртуальные.Поставка,
+	ВТ_ПоставкиВиртуальные.Штрихкод,
+	ВТ_ПоставкиВиртуальные.Заказ
+ИЗ
+	ВТ_ПоставкиВиртуальные КАК ВТ_ПоставкиВиртуальные
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_НашиПост_И_Вирт.Поставка КАК Поставка,
+	ВТ_НашиПост_И_Вирт.ID КАК ID,
+	ВТ_НашиПост_И_Вирт.Отгружено КАК Отгружено,
+	ВТ_НашиПост_И_Вирт.ДатаОтгрузки КАК ДатаОтгрузки,
+	ВТ_НашиПост_И_Вирт.СкладОтгрузки КАК СкладОтгрузки,
+	ВТ_НашиПост_И_Вирт.Принято КАК Принято,
+	ВТ_НашиПост_И_Вирт.ДатаПриемки КАК ДатаПриемки,
+	ВТ_НашиПост_И_Вирт.Статус КАК Статус,
+	ВТ_НашиПост_И_Вирт.ДатаЗавершенияПриемки КАК ДатаЗавершенияПриемки,
+	ВТ_НашиПост_И_Вирт.СкладПриемки КАК СкладПриемки,
+	ВТ_НашиПост_И_Вирт.Магазин КАК Магазин,
+	goods_Товары.Номенклатура КАК Номенклатура,
+	goods_Товары.Характеристика КАК Характеристика,
+	ВЫБОР
+		КОГДА ВТ_НашиПост_И_Вирт.Отгружено - ВТ_НашиПост_И_Вирт.Принято &gt; 0
+			ТОГДА ВТ_НашиПост_И_Вирт.Отгружено - ВТ_НашиПост_И_Вирт.Принято
+		ИНАЧЕ 0
+	КОНЕЦ КАК недостача,
+	ВЫБОР
+		КОГДА ВТ_НашиПост_И_Вирт.Принято - ВТ_НашиПост_И_Вирт.Отгружено &gt; 0
+			ТОГДА ВТ_НашиПост_И_Вирт.Принято - ВТ_НашиПост_И_Вирт.Отгружено
+		ИНАЧЕ 0
+	КОНЕЦ КАК излишек,
+	ВТ_НашиПост_И_Вирт.Заказ КАК Заказ,
+	ВТ_НашиПост_И_Вирт.Заказ.Номер КАК НомерЗаказа,
+	goods_Товары.Номенклатура.Артикул КАК Артикул
+ИЗ
+	ВТ_НашиПост_И_Вирт КАК ВТ_НашиПост_И_Вирт
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.goods_Товары КАК goods_Товары
+		ПО ВТ_НашиПост_И_Вирт.Магазин = goods_Товары.Магазин
+			И ВТ_НашиПост_И_Вирт.ID = goods_Товары.АртикулМП</query>
+	</dataSet>
+	<totalField>
+		<dataPath>Отгружено</dataPath>
+		<expression>Сумма(Отгружено)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Принято</dataPath>
+		<expression>Сумма(Принято)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>недостача</dataPath>
+		<expression>Сумма(недостача)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>излишек</dataPath>
+		<expression>Сумма(излишек)</expression>
+	</totalField>
+	<parameter>
+		<name>ДатаПоставки1</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала отгрузки заказов</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаПоставки2</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания отгрузки заказов</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>Магазин</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Магазин</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.goods_Магазины</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Поставка</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Артикул</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Номенклатура</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерЗаказа</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Отгружено</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Принято</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>недостача</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>излишек</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаОтгрузки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаПриемки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Статус</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДатаПоставки1</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>9e19a082-b288-45f4-b75a-0ba469b27920</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДатаПоставки2</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>50b9e64c-a329-4408-a497-c7068aaee5e6</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Магазин</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>a8d3e6f4-18cd-4ec2-a113-ee9a14975133</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</dcscor:value>
+					<dcsset:userSettingID>459cf139-78b6-47f9-be3f-1019e94ac823</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Поставка</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

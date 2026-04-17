@@ -1,0 +1,625 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа6" id="71">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<Page name="Группа7" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рабочее место</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<UsualGroup name="Группа4" id="58">
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="59"/>
+							<ChildItems>
+								<UsualGroup name="Группа5" id="69">
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="70"/>
+									<ChildItems>
+										<InputField name="Магазин" id="1">
+											<DataPath>Магазин</DataPath>
+											<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+											<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+										</InputField>
+										<Button name="Заполнить" id="56">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.Заполнить</CommandName>
+											<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="57"/>
+										</Button>
+										<CheckBoxField name="ОтобразитьДиаграмму" id="66">
+											<DataPath>ОтобразитьДиаграмму</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ОтобразитьДиаграммуКонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="ОтобразитьДиаграммуРасширеннаяПодсказка" id="68"/>
+											<Events>
+												<Event name="OnChange">ОтобразитьДиаграммуПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа1" id="41">
+									<Group>AlwaysHorizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="42"/>
+									<ChildItems>
+										<UsualGroup name="Группа2" id="43">
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="44"/>
+											<ChildItems>
+												<UsualGroup name="Группа9" id="81">
+													<Representation>StrongSeparation</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа9РасширеннаяПодсказка" id="82"/>
+													<ChildItems>
+														<Button name="ТЧТоварыВывестиСписок" id="79">
+															<Type>UsualButton</Type>
+															<CommandName>Form.Item.ТЧТовары.StandardCommand.OutputList</CommandName>
+															<ExtendedTooltip name="ТЧТоварыВывестиСписокРасширеннаяПодсказка" id="80"/>
+														</Button>
+														<Button name="Найти" id="83">
+															<Type>UsualButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>Form.Item.ТЧТовары.StandardCommand.Find</CommandName>
+															<ExtendedTooltip name="НайтиРасширеннаяПодсказка" id="84"/>
+														</Button>
+														<Button name="ОтменитьПоиск" id="85">
+															<Type>UsualButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>Form.Item.ТЧТовары.StandardCommand.CancelSearch</CommandName>
+															<ExtendedTooltip name="ОтменитьПоискРасширеннаяПодсказка" id="86"/>
+														</Button>
+														<Button name="ПоискПоТекущемуЗначению" id="87">
+															<Type>UsualButton</Type>
+															<Representation>Text</Representation>
+															<CommandName>Form.Item.ТЧТовары.StandardCommand.FindByCurrentValue</CommandName>
+															<ExtendedTooltip name="ПоискПоТекущемуЗначениюРасширеннаяПодсказка" id="88"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<InputField name="ПериодОстатков" id="53">
+													<DataPath>ПериодОстатка</DataPath>
+													<Visible>false</Visible>
+													<ContextMenu name="ПериодОстатковКонтекстноеМеню" id="54"/>
+													<ExtendedTooltip name="ПериодОстатковРасширеннаяПодсказка" id="55"/>
+												</InputField>
+												<Table name="ТЧТовары" id="4">
+													<Representation>List</Representation>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<DataPath>ТЧТовары</DataPath>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ТЧТоварыКонтекстноеМеню" id="5"/>
+													<AutoCommandBar name="ТЧТоварыКоманднаяПанель" id="6">
+														<Autofill>false</Autofill>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ТЧТоварыРасширеннаяПодсказка" id="7"/>
+													<SearchStringAddition name="ТЧТоварыСтрокаПоиска" id="8">
+														<AdditionSource>
+															<Item>ТЧТовары</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ТЧТоварыСтрокаПоискаКонтекстноеМеню" id="9"/>
+														<ExtendedTooltip name="ТЧТоварыСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ТЧТоварыСостояниеПросмотра" id="11">
+														<AdditionSource>
+															<Item>ТЧТовары</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ТЧТоварыСостояниеПросмотраКонтекстноеМеню" id="12"/>
+														<ExtendedTooltip name="ТЧТоварыСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ТЧТоварыУправлениеПоиском" id="14">
+														<AdditionSource>
+															<Item>ТЧТовары</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ТЧТоварыУправлениеПоискомКонтекстноеМеню" id="15"/>
+														<ExtendedTooltip name="ТЧТоварыУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<InputField name="ТЧТоварыНомерПП" id="60">
+															<DataPath>ТЧТовары.НомерПП</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<Width>4</Width>
+															<ContextMenu name="ТЧТоварыНомерППКонтекстноеМеню" id="61"/>
+															<ExtendedTooltip name="ТЧТоварыНомерППРасширеннаяПодсказка" id="62"/>
+														</InputField>
+														<InputField name="ТЧТоварыАртикул1С" id="17">
+															<DataPath>ТЧТовары.Артикул1С</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыАртикул1СКонтекстноеМеню" id="18"/>
+															<ExtendedTooltip name="ТЧТоварыАртикул1СРасширеннаяПодсказка" id="19"/>
+														</InputField>
+														<InputField name="ТЧТоварыНоменклатура" id="38">
+															<DataPath>ТЧТовары.Номенклатура</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыНоменклатураКонтекстноеМеню" id="39"/>
+															<ExtendedTooltip name="ТЧТоварыНоменклатураРасширеннаяПодсказка" id="40"/>
+														</InputField>
+														<InputField name="ТЧТоварыНаименование" id="20">
+															<DataPath>ТЧТовары.Наименование</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыНаименованиеКонтекстноеМеню" id="21"/>
+															<ExtendedTooltip name="ТЧТоварыНаименованиеРасширеннаяПодсказка" id="22"/>
+														</InputField>
+														<InputField name="ТЧТоварыАртикулWB" id="23">
+															<DataPath>ТЧТовары.АртикулWB</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыАртикулWBКонтекстноеМеню" id="24"/>
+															<ExtendedTooltip name="ТЧТоварыАртикулWBРасширеннаяПодсказка" id="25"/>
+														</InputField>
+														<InputField name="ТЧТоварыКатегория" id="26">
+															<DataPath>ТЧТовары.Категория</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыКатегорияКонтекстноеМеню" id="27"/>
+															<ExtendedTooltip name="ТЧТоварыКатегорияРасширеннаяПодсказка" id="28"/>
+														</InputField>
+														<InputField name="ТЧТоварыБренд" id="89">
+															<DataPath>ТЧТовары.Бренд</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыБрендКонтекстноеМеню" id="90"/>
+															<ExtendedTooltip name="ТЧТоварыБрендРасширеннаяПодсказка" id="91"/>
+														</InputField>
+														<InputField name="ТЧТоварыШтрихкод" id="63">
+															<DataPath>ТЧТовары.Штрихкод</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыШтрихкодКонтекстноеМеню" id="64"/>
+															<ExtendedTooltip name="ТЧТоварыШтрихкодРасширеннаяПодсказка" id="65"/>
+														</InputField>
+														<InputField name="ТЧТоварыОстатокFBO" id="29">
+															<DataPath>ТЧТовары.ОстатокFBO</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыОстатокFBOКонтекстноеМеню" id="30"/>
+															<ExtendedTooltip name="ТЧТоварыОстатокFBOРасширеннаяПодсказка" id="31"/>
+														</InputField>
+														<InputField name="ТЧТоварыОстатокFBS" id="32">
+															<DataPath>ТЧТовары.ОстатокFBS</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыОстатокFBSКонтекстноеМеню" id="33"/>
+															<ExtendedTooltip name="ТЧТоварыОстатокFBSРасширеннаяПодсказка" id="34"/>
+														</InputField>
+														<InputField name="ТЧТоварыДатаИзмененияКарточки" id="35">
+															<DataPath>ТЧТовары.ДатаИзмененияКарточки</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыДатаИзмененияКарточкиКонтекстноеМеню" id="36"/>
+															<ExtendedTooltip name="ТЧТоварыДатаИзмененияКарточкиРасширеннаяПодсказка" id="37"/>
+														</InputField>
+														<InputField name="ТЧТоварыРейтинг" id="92">
+															<DataPath>ТЧТовары.Рейтинг</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыРейтингКонтекстноеМеню" id="93"/>
+															<ExtendedTooltip name="ТЧТоварыРейтингРасширеннаяПодсказка" id="94"/>
+														</InputField>
+														<InputField name="ТЧТоварыКоличествоОценок" id="95">
+															<DataPath>ТЧТовары.КоличествоОценок</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыКоличествоОценокКонтекстноеМеню" id="96"/>
+															<ExtendedTooltip name="ТЧТоварыКоличествоОценокРасширеннаяПодсказка" id="97"/>
+														</InputField>
+														<InputField name="ТЧТоварыchrtID" id="100">
+															<DataPath>ТЧТовары.chrtID</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТЧТоварыchrtIDКонтекстноеМеню" id="101"/>
+															<ExtendedTooltip name="ТЧТоварыchrtIDРасширеннаяПодсказка" id="102"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Группа3" id="45">
+											<Visible>false</Visible>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="46"/>
+											<ChildItems>
+												<InputField name="ПериодПродаж" id="50">
+													<DataPath>ПериодПродаж</DataPath>
+													<ContextMenu name="ПериодПродажКонтекстноеМеню" id="51"/>
+													<ExtendedTooltip name="ПериодПродажРасширеннаяПодсказка" id="52"/>
+													<Events>
+														<Event name="OnChange">ПериодПродажПриИзменении</Event>
+													</Events>
+												</InputField>
+												<ChartField name="ДиаграммаПродаж" id="47">
+													<DataPath>ДиаграммаПродаж</DataPath>
+													<ContextMenu name="ДиаграммаПродажКонтекстноеМеню" id="48"/>
+													<ExtendedTooltip name="ДиаграммаПродажРасширеннаяПодсказка" id="49"/>
+												</ChartField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="Группа8" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Служебная</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<Button name="ПолучитьОстатокFBO" id="77">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПолучитьОстатокFBO</CommandName>
+							<ExtendedTooltip name="ПолучитьОстатокFBOРасширеннаяПодсказка" id="78"/>
+						</Button>
+						<Button name="ТестРейтинг" id="98">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ТестРейтинг</CommandName>
+							<ExtendedTooltip name="ТестРейтингРасширеннаяПодсказка" id="99"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Wildberries</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Магазин" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТЧТовары" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ТЧ товары</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Артикул1С" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул 1С</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="АртикулWB" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Артикул WB</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Категория" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Категория</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОстатокFBO" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток FBO</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОстатокFBS" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток FBS</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаИзмененияКарточки" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата изменения карточки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Номенклатура" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерПП" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="nmID" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Nm ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Штрихкод" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрихкод</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Бренд" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бренд</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Рейтинг" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рейтинг</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоОценок" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во оценок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="chrtID" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Chrt ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ДиаграммаПродаж" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма продаж</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодПродаж" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период продаж</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодОстатка" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период остатка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтобразитьДиаграмму" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+		<Command name="ПолучитьОстатокFBO" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить остаток FBO</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить остаток FBO</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьОстатокFBO</Action>
+		</Command>
+		<Command name="ТестРейтинг" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест рейтинг</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест рейтинг</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТестРейтинг</Action>
+		</Command>
+	</Commands>
+</Form>

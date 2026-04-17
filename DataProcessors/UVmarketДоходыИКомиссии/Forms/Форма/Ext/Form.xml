@@ -1,0 +1,847 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа2" id="57">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="58"/>
+			<ChildItems>
+				<InputField name="Период" id="1">
+					<DataPath>Период</DataPath>
+					<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Контрагент" id="54">
+					<DataPath>Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="56"/>
+				</InputField>
+				<InputField name="ОтборВПроцентах" id="62">
+					<DataPath>ОтборВПроцентах</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доход меньше </v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОтборВПроцентахКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ОтборВПроцентахРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<LabelDecoration name="Декорация1" id="67">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>%</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="69"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="65">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<LabelDecoration name="Декорация3" id="89">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цветовая гамма:
+Оранжевый - не загружен отчет
+Красный - доход в рублях меньше нуля
+Белый - доход в рублях выше нуля
+</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация3КонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="91"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="50">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="51"/>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="73">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Опционально</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="74"/>
+			<ChildItems>
+				<UsualGroup name="Группа5" id="103">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="104"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация2" id="75">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Если вид цен не заполнен, тогда стоимость закупки берется из регистра закупки на конец периода отчета</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Декорация2КонтекстноеМеню" id="76"/>
+							<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="77"/>
+						</LabelDecoration>
+						<InputField name="ВидЦенЗакупки" id="70">
+							<DataPath>ВидЦенЗакупки</DataPath>
+							<ContextMenu name="ВидЦенЗакупкиКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="ВидЦенЗакупкиРасширеннаяПодсказка" id="72"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа6" id="105">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="106"/>
+					<ChildItems>
+						<CheckBoxField name="СтоимостьДляРасчетаБратьИзПеречисленнойСуммы" id="100">
+							<DataPath>СтоимостьДляРасчетаБратьИзПеречисленнойСуммы</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СтоимостьДляРасчетаБратьИзПеречисленнойСуммыКонтекстноеМеню" id="101"/>
+							<ExtendedTooltip name="СтоимостьДляРасчетаБратьИзПеречисленнойСуммыРасширеннаяПодсказка" id="102"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ЗаказыИПоказатели" id="4">
+			<Representation>List</Representation>
+			<Footer>true</Footer>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ЗаказыИПоказатели</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗаказыИПоказателиКонтекстноеМеню" id="5"/>
+			<AutoCommandBar name="ЗаказыИПоказателиКоманднаяПанель" id="6">
+				<ChildItems>
+					<Button name="Сформировать" id="52">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Сформировать</CommandName>
+						<ExtendedTooltip name="СформироватьРасширеннаяПодсказка" id="53"/>
+					</Button>
+					<Button name="ЗаказыИПоказателиРазнестиПоЗаявкам" id="95">
+						<Type>CommandBarButton</Type>
+						<Visible>false</Visible>
+						<CommandName>Form.Command.РазнестиПоЗаявкам</CommandName>
+						<ExtendedTooltip name="ЗаказыИПоказателиРазнестиПоЗаявкамРасширеннаяПодсказка" id="96"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ЗаказыИПоказателиРасширеннаяПодсказка" id="7"/>
+			<SearchStringAddition name="ЗаказыИПоказателиСтрокаПоиска" id="8">
+				<AdditionSource>
+					<Item>ЗаказыИПоказатели</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыИПоказателиСтрокаПоискаКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ЗаказыИПоказателиСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗаказыИПоказателиСостояниеПросмотра" id="11">
+				<AdditionSource>
+					<Item>ЗаказыИПоказатели</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыИПоказателиСостояниеПросмотраКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ЗаказыИПоказателиСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗаказыИПоказателиУправлениеПоиском" id="14">
+				<AdditionSource>
+					<Item>ЗаказыИПоказатели</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаказыИПоказателиУправлениеПоискомКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ЗаказыИПоказателиУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ЗаказыИПоказателиНомерПП" id="17">
+					<DataPath>ЗаказыИПоказатели.НомерПП</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиНомерППКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиНомерППРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<CheckBoxField name="ЗаказыИПоказателиДанныеРазнесены" id="97">
+					<DataPath>ЗаказыИПоказатели.ДанныеРазнесены</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаказыИПоказателиДанныеРазнесеныКонтекстноеМеню" id="98"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиДанныеРазнесеныРасширеннаяПодсказка" id="99"/>
+				</CheckBoxField>
+				<InputField name="ЗаказыИПоказателиЗаказ" id="92">
+					<DataPath>ЗаказыИПоказатели.Заказ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиЗаказКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиЗаказРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиНомерЗаказа" id="20">
+					<DataPath>ЗаказыИПоказатели.НомерЗаказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиНомерЗаказаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиНомерЗаказаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиНомерЗаказаСММ" id="59">
+					<DataPath>ЗаказыИПоказатели.НомерЗаказаСММ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиНомерЗаказаСММКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиНомерЗаказаСММРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиСуммаДокумента" id="86">
+					<DataPath>ЗаказыИПоказатели.СуммаДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиСуммаДокументаКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиСуммаДокументаРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиТовары" id="23">
+					<DataPath>ЗаказыИПоказатели.Товары</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиТоварыКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиТоварыРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиКоличество" id="26">
+					<DataPath>ЗаказыИПоказатели.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Items.ЗаказыИПоказатели.CurrentData.Количество</FooterDataPath>
+					<ContextMenu name="ЗаказыИПоказателиКоличествоКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиКоличествоРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиЗакупачнаяСтоимость" id="29">
+					<DataPath>ЗаказыИПоказатели.ЗакупачнаяСтоимость</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиЗакупачнаяСтоимостьКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиЗакупачнаяСтоимостьРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиСтоимостьЗаказа" id="32">
+					<DataPath>ЗаказыИПоказатели.СтоимостьЗаказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиСтоимостьЗаказаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиСтоимостьЗаказаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиПеречисленнаяСумма" id="35">
+					<DataPath>ЗаказыИПоказатели.ПеречисленнаяСумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиПеречисленнаяСуммаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиПеречисленнаяСуммаРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<ColumnGroup name="ЗаказыИПоказателиГруппа1" id="78">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЗаказыИПоказателиГруппа1РасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<InputField name="ЗаказыИПоказателиРубли" id="80">
+							<DataPath>ЗаказыИПоказатели.Рубли</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ЗаказыИПоказателиРублиКонтекстноеМеню" id="81"/>
+							<ExtendedTooltip name="ЗаказыИПоказателиРублиРасширеннаяПодсказка" id="82"/>
+						</InputField>
+						<InputField name="ЗаказыИПоказателиБонусы" id="83">
+							<DataPath>ЗаказыИПоказатели.Бонусы</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ЗаказыИПоказателиБонусыКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="ЗаказыИПоказателиБонусыРасширеннаяПодсказка" id="85"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ЗаказыИПоказателиСуммаКомиссий" id="38">
+					<DataPath>ЗаказыИПоказатели.СуммаКомиссий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиСуммаКомиссийКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиСуммаКомиссийРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиСтоимостьУпаковки" id="41">
+					<DataPath>ЗаказыИПоказатели.СтоимостьУпаковки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиСтоимостьУпаковкиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиСтоимостьУпаковкиРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиДоходВРублевомЭквиваленте" id="44">
+					<DataPath>ЗаказыИПоказатели.ДоходВРублевомЭквиваленте</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗаказыИПоказателиДоходВРублевомЭквивалентеКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиДоходВРублевомЭквивалентеРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ЗаказыИПоказателиДоходВПроцентах" id="47">
+					<DataPath>ЗаказыИПоказатели.ДоходВПроцентах</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</Format>
+					<EditFormat>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</EditFormat>
+					<ContextMenu name="ЗаказыИПоказателиДоходВПроцентахКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ЗаказыИПоказателиДоходВПроцентахРасширеннаяПодсказка" id="49"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarketДоходыИКомиссии</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Период" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Период</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ЗаказыИПоказатели" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказы и показатели</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерПП" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерЗаказа" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер заказа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Товары" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Количество" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗакупачнаяСтоимость" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закупочная стоимость</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьЗаказа" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость заказа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПеречисленнаяСумма" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Перечисленная сумма</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаКомиссий" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма комиссий</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СтоимостьУпаковки" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стоимость упаковки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДоходВРублевомЭквиваленте" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доход в рублевом эквиваленте</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДоходВПроцентах" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доход в %</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерЗаказаСММ" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер заказа СММ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Рубли" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рубли</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Бонусы" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бонусы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаДокумента" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма документа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Заказ" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДанныеРазнесены" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные разнесены</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Контрагент" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+			<Save>
+				<Field>Контрагент</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СтоимостьУпаковкиКонстанта" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стоимость упаковки константа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборВПроцентах" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор в процентах</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ОтборВПроцентах</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВидЦенЗакупки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен закупки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ВидЦенЗакупки</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ЭтоНик" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это ник</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтоимостьДляРасчетаБратьИзПеречисленнойСуммы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стоимость для расчета брать из перечисленной суммы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>СтоимостьДляРасчетаБратьИзПеречисленнойСуммы</Field>
+			</Save>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерЗаказаСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерЗаказа</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиТовары</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиКоличество</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСтоимостьЗаказа</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиПеречисленнаяСумма</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСуммаКомиссий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСтоимостьУпаковки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДоходВРублевомЭквиваленте</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДоходВПроцентах</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиЗакупачнаяСтоимость</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиРубли</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиБонусы</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСуммаДокумента</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДанныеРазнесены</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ЗаказыИПоказатели.ДоходВРублевомЭквиваленте</dcsset:left>
+						<dcsset:comparisonType>Less</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">1</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FF6600</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерПП</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерЗаказаСММ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиНомерЗаказа</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиТовары</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиКоличество</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСтоимостьЗаказа</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиПеречисленнаяСумма</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСуммаКомиссий</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСтоимостьУпаковки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДоходВРублевомЭквиваленте</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДоходВПроцентах</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиЗакупачнаяСтоимость</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиРубли</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиБонусы</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиСуммаДокумента</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиЗаказ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ЗаказыИПоказателиДанныеРазнесены</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ЗаказыИПоказатели.ПеречисленнаяСумма</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FFCC00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="Сформировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сформировать</Action>
+		</Command>
+		<Command name="РазнестиПоЗаявкам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разнести по заявкам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разнести по заявкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РазнестиПоЗаявкам</Action>
+		</Command>
+	</Commands>
+</Form>

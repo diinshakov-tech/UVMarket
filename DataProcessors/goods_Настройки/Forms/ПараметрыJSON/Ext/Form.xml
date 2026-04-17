@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: МегаМаркет выгрузка json</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="1">
+			<DataPath>Магазин</DataPath>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="FTP" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>FTP</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>FTP</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="FTPРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<UsualGroup name="Группа2" id="27">
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<CheckBoxField name="АктивностьОбъект" id="29">
+							<DataPath>АктивностьОбъект</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="АктивностьОбъектКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="АктивностьОбъектРасширеннаяПодсказка" id="31"/>
+						</CheckBoxField>
+						<InputField name="НастройкаДляОбъектов" id="19">
+							<DataPath>НастройкаДляОбъектов</DataPath>
+							<ContextMenu name="НастройкаДляОбъектовКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="НастройкаДляОбъектовРасширеннаяПодсказка" id="21"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа3" id="32">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="33"/>
+					<ChildItems>
+						<CheckBoxField name="АктивностьОиЦ" id="34">
+							<DataPath>АктивностьОиЦ</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="АктивностьОиЦКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="АктивностьОиЦРасширеннаяПодсказка" id="36"/>
+						</CheckBoxField>
+						<InputField name="НастройкаДляЦенИОстатков" id="22">
+							<DataPath>НастройкаДляЦенИОстатков</DataPath>
+							<ContextMenu name="НастройкаДляЦенИОстатковКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="НастройкаДляЦенИОстатковРасширеннаяПодсказка" id="24"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаHTTP" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>HTTP</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа HTTP</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаHTTPРасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<CheckBoxField name="НовыйФорматВыгрузкиТТ" id="56">
+					<DataPath>НовыйФорматВыгрузкиТТ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НовыйФорматВыгрузкиТТКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="НовыйФорматВыгрузкиТТРасширеннаяПодсказка" id="58"/>
+				</CheckBoxField>
+				<InputField name="АдресВыгрузкиТТ" id="53">
+					<DataPath>АдресВыгрузкиТТ</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АдресВыгрузкиТТКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="АдресВыгрузкиТТРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<CheckBoxField name="РежимОбновленияТТ" id="59">
+					<DataPath>РежимОбновленияТТ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="РежимОбновленияТТКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="РежимОбновленияТТРасширеннаяПодсказка" id="61"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ТорговыеТочки" id="13">
+			<DataPath>ТорговыеТочки</DataPath>
+			<ContextMenu name="ТорговыеТочкиКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ТорговыеТочкиРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ПолеДляВыгрузкиOfferID" id="37">
+			<DataPath>ПолеДляВыгрузкиOfferID</DataPath>
+			<DropListButton>true</DropListButton>
+			<ListChoiceMode>true</ListChoiceMode>
+			<ChoiceList>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Код</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">Код</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Артикул</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">Артикул</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>GoodsID</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">GoodsID</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>SearchGoods</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">SearchGoods</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>SearchGoodsCH</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">SearchGoodsCH</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>GoodsIDCH</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:string">GoodsIDCH</Value>
+					</xr:Value>
+				</xr:Item>
+			</ChoiceList>
+			<ContextMenu name="ПолеДляВыгрузкиOfferIDКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="ПолеДляВыгрузкиOfferIDРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<LabelDecoration name="Декорация1" id="43">
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть возможность указания персональных настроек по пункту выдачи. Для этого необходимо зайти в справочник и на вкладке обособленные настройки добавить значения и указать галочку "Использовать обособленные настройки"</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="45"/>
+		</LabelDecoration>
+		<UsualGroup name="Группа4" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Общие настройки выгрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="47"/>
+			<ChildItems>
+				<InputField name="ВидЦены" id="10">
+					<DataPath>ВидЦены</DataPath>
+					<ContextMenu name="ВидЦеныКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ВидЦеныРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ВидЦенOld" id="48">
+					<DataPath>ВидЦенOld</DataPath>
+					<ContextMenu name="ВидЦенOldКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="ВидЦенOldРасширеннаяПодсказка" id="50"/>
+				</InputField>
+				<InputField name="Склады" id="16">
+					<DataPath>Склады</DataPath>
+					<ContextMenu name="СкладыКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СкладыРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<CheckBoxField name="ТолькоСОстатком" id="40">
+					<DataPath>ТолькоСОстатком</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТолькоСОстаткомКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ТолькоСОстаткомРасширеннаяПодсказка" id="42"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="8">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="9"/>
+			<ChildItems>
+				<Button name="Сохранить" id="4">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Сохранить</CommandName>
+					<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="5"/>
+				</Button>
+				<Button name="Выгрузить" id="6">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Выгрузить</CommandName>
+					<ExtendedTooltip name="ВыгрузитьРасширеннаяПодсказка" id="7"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.goods_Настройки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Магазин" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_Магазины</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ВидЦены" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТорговыеТочки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Торговые точки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.goods_ПунктыВыдачиЗаказов</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="Склады" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склады</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="НастройкаДляОбъектов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка для объектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_НастройкиФТП</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="НастройкаДляЦенИОстатков" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка для цен и остатков</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.goods_НастройкиФТП</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="АктивностьОбъект" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активность</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АктивностьОиЦ" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активность</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПолеДляВыгрузкиOfferID" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле для выгрузки offer ID</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ТолькоСОстатком" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только с остатком</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦенOld" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен old (необязательно)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресВыгрузкиТТ" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес выгрузки ТТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НовыйФорматВыгрузкиТТ" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новый формат выгрузки ТТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимОбновленияТТ" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Режим обновления ТТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+		</Command>
+		<Command name="Выгрузить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Выгрузить</Action>
+		</Command>
+	</Commands>
+</Form>

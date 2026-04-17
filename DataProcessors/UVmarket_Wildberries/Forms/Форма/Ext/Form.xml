@@ -1,0 +1,376 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>UVmarket: Wildberries общие настройки</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="Декорация1" id="9">
+			<Visible>false</Visible>
+			<TextColor>#C311A8</TextColor>
+			<Font height="20" kind="AutoFont"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>UVmarket: Wildberries</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="Декорация1КонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="11"/>
+		</LabelDecoration>
+		<Button name="Магазины" id="3">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПараметрыПодключения</CommandName>
+			<ExtendedTooltip name="МагазиныРасширеннаяПодсказка" id="4"/>
+		</Button>
+		<Button name="НастройкиСозданияЗаказов" id="12">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастройкиСозданияЗаказов</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки обмена заказами</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="НастройкиСозданияЗаказовРасширеннаяПодсказка" id="13"/>
+		</Button>
+		<Button name="ДополнительныеНастройки" id="14">
+			<Type>UsualButton</Type>
+			<Visible>false</Visible>
+			<CommandName>Form.Command.ДополнительныеНастройки</CommandName>
+			<ExtendedTooltip name="ДополнительныеНастройкиРасширеннаяПодсказка" id="15"/>
+		</Button>
+		<Button name="НастройкиОтчетаКомиссионера" id="20">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастройкиОтчетаКомиссионера</CommandName>
+			<ExtendedTooltip name="НастройкиОтчетаКомиссионераРасширеннаяПодсказка" id="21"/>
+		</Button>
+		<Button name="НастройкиРасходногоОрдера" id="26">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастройкиРасходногоОрдера</CommandName>
+			<ExtendedTooltip name="НастройкиРасходногоОрдераРасширеннаяПодсказка" id="27"/>
+		</Button>
+		<Button name="НастройкиЗаказаНаПроизводство" id="28">
+			<Type>UsualButton</Type>
+			<Visible>false</Visible>
+			<CommandName>Form.Command.НастройкиЗаказаНаПроизводство</CommandName>
+			<ExtendedTooltip name="НастройкиЗаказаНаПроизводствоРасширеннаяПодсказка" id="29"/>
+		</Button>
+		<Button name="НастройкиВыводаИзОборота" id="32">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастройкиВыводаИзОборота</CommandName>
+			<ExtendedTooltip name="НастройкиВыводаИзОборотаРасширеннаяПодсказка" id="33"/>
+		</Button>
+		<Button name="НастройкиВозвратовПоЗаказам" id="34">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастройкиВозвратовПоЗаказам</CommandName>
+			<ExtendedTooltip name="НастройкиВозвратовПоЗаказамРасширеннаяПодсказка" id="35"/>
+		</Button>
+		<Button name="ОстаткиИЦеныПоAPI" id="7">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОстаткиИЦеныПоAPI</CommandName>
+			<ExtendedTooltip name="ОстаткиИЦеныПоAPIРасширеннаяПодсказка" id="8"/>
+		</Button>
+		<Button name="ЗагрузитьДанныеПоСтатистике" id="16">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗагрузитьДанныеПоСтатистике</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить отчет комиссионера</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ЗагрузитьДанныеПоСтатистикеРасширеннаяПодсказка" id="17"/>
+		</Button>
+		<Button name="СопоставлениеХарактеристик" id="18">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.СопоставленияХарактеристик</CommandName>
+			<ExtendedTooltip name="СопоставлениеХарактеристикРасширеннаяПодсказка" id="19"/>
+		</Button>
+		<Button name="РасчетЦенПродажи" id="22">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.РасчетЦенПродажи</CommandName>
+			<ExtendedTooltip name="РасчетЦенПродажиРасширеннаяПодсказка" id="23"/>
+		</Button>
+		<Button name="РаботаСПоставкамиFBO" id="24">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.РаботаСПоставкамиFBO</CommandName>
+			<ExtendedTooltip name="РаботаСПоставкамиFBOРасширеннаяПодсказка" id="25"/>
+		</Button>
+		<Button name="НастрокиТеста" id="5">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НастрокиТеста</CommandName>
+			<ExtendedTooltip name="НастрокиТестаРасширеннаяПодсказка" id="6"/>
+		</Button>
+		<Button name="ТестЗапроса" id="1">
+			<Type>UsualButton</Type>
+			<Visible>false</Visible>
+			<CommandName>Form.Command.ТестЗапроса</CommandName>
+			<ExtendedTooltip name="ТестЗапросаРасширеннаяПодсказка" id="2"/>
+		</Button>
+		<Button name="ЗагрузитьДанныеПоЗаказамФБСФБО" id="30">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗагрузитьДанныеПоЗаказамФБСФБО</CommandName>
+			<ExtendedTooltip name="ЗагрузитьДанныеПоЗаказамФБСФБОРасширеннаяПодсказка" id="31"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.UVmarket_Wildberries</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ТестЗапроса" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест запроса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест запроса</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТестЗапроса</Action>
+		</Command>
+		<Command name="ПараметрыПодключения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПараметрыПодключения</Action>
+		</Command>
+		<Command name="НастрокиТеста" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Служебная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроки теста</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастрокиТеста</Action>
+		</Command>
+		<Command name="ОстаткиИЦеныПоAPI" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки и цены по API</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки и цены по API</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОстаткиИЦеныПоAPI</Action>
+		</Command>
+		<Command name="НастройкиСозданияЗаказов" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки создания заказов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки создания заказов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиСозданияЗаказов</Action>
+		</Command>
+		<Command name="ДополнительныеНастройки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДополнительныеНастройки</Action>
+		</Command>
+		<Command name="ЗагрузитьДанныеПоСтатистике" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные по статистике</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные по статистике</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДанныеПоСтатистике</Action>
+		</Command>
+		<Command name="СопоставленияХарактеристик" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сопоставления характеристик </v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сопоставления характеристик</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СопоставленияХарактеристик</Action>
+		</Command>
+		<Command name="НастройкиОтчетаКомиссионера" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки отчета комиссионера</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки отчета комиссионера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиОтчетаКомиссионера</Action>
+		</Command>
+		<Command name="РасчетЦенПродажи" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет цен продажи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет цен продажи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РасчетЦенПродажи</Action>
+		</Command>
+		<Command name="РаботаСПоставкамиFBO" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с поставками FBO</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа с поставками FBO</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаботаСПоставкамиFBO</Action>
+		</Command>
+		<Command name="НастройкиРасходногоОрдера" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки расходного ордера</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки расходного ордера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиРасходногоОрдера</Action>
+		</Command>
+		<Command name="НастройкиЗаказаНаПроизводство" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки заказа на производство</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки расходного ордера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиЗаказаНаПроизводство</Action>
+		</Command>
+		<Command name="ЗагрузитьДанныеПоЗаказамФБСФБО" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные ФБС ФБО</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные по заказам ФБСФБО</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьДанныеПоЗаказамФБСФБО</Action>
+		</Command>
+		<Command name="НастройкиВыводаИзОборота" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки вывода из оборота</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки вывода из оборота</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиВыводаИзОборота</Action>
+		</Command>
+		<Command name="НастройкиВозвратовПоЗаказам" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки возвратов по заказам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки возвратов по заказам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиВозвратовПоЗаказам</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Магазин" id="25">
+			<DataPath>Запись.Магазин</DataPath>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ContextMenu name="МагазинКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="МагазинРасширеннаяПодсказка" id="27"/>
+			<Events>
+				<Event name="OnChange">МагазинПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Номенклатура" id="4">
+			<DataPath>Запись.Номенклатура</DataPath>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ContextMenu name="НоменклатураКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Характеристика" id="7">
+			<DataPath>Запись.Характеристика</DataPath>
+			<ContextMenu name="ХарактеристикаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ХарактеристикаРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ЕдИзмСтр" id="79">
+			<DataPath>Запись.ЕдИзмСтр</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЕдИзмСтрКонтекстноеМеню" id="80"/>
+			<ExtendedTooltip name="ЕдИзмСтрРасширеннаяПодсказка" id="81"/>
+		</InputField>
+		<InputField name="МаркетПлейс" id="10">
+			<DataPath>Запись.МаркетПлейс</DataPath>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ContextMenu name="МаркетПлейсКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="МаркетПлейсРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="OfferID" id="1">
+			<DataPath>Запись.OfferID</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уникальный код товара в 1С (Код товара продавца, OfferId, chrtId, id)</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="OfferIDКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="OfferIDРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="АртикулМП" id="19">
+			<DataPath>Запись.АртикулМП</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Артикул МП (nmId, Артикул WB)</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="АртикулМПКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="АртикулМПРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ШтрихкодМП" id="16">
+			<DataPath>Запись.ШтрихкодМП</DataPath>
+			<ContextMenu name="ШтрихкодМПКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ШтрихкодМПРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="НаименованиеМП" id="22">
+			<DataPath>Запись.НаименованиеМП</DataPath>
+			<ContextMenu name="НаименованиеМПКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="НаименованиеМПРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="GoodsID" id="13">
+			<DataPath>Запись.GoodsID</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор товара на МП (Goods_Id, product_id, AvitoId, Артикул СберМегаМаркет, Артикул продавца)</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="GoodsIDКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="GoodsIDРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Размер" id="85">
+			<DataPath>Запись.Размер</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РазмерКонтекстноеМеню" id="86"/>
+			<ExtendedTooltip name="РазмерРасширеннаяПодсказка" id="87"/>
+		</InputField>
+		<InputField name="Цвет" id="93">
+			<DataPath>Запись.Цвет</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЦветКонтекстноеМеню" id="94"/>
+			<ExtendedTooltip name="ЦветРасширеннаяПодсказка" id="95"/>
+		</InputField>
+		<CheckBoxField name="ТребуетсяСГ" id="96">
+			<DataPath>Запись.ТребуетсяСГ</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ТребуетсяСГКонтекстноеМеню" id="97"/>
+			<ExtendedTooltip name="ТребуетсяСГРасширеннаяПодсказка" id="98"/>
+		</CheckBoxField>
+		<CheckBoxField name="ОднаПозицияОдинЗаказ" id="102">
+			<DataPath>Запись.ОднаПозицияОдинЗаказ</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ОднаПозицияОдинЗаказКонтекстноеМеню" id="103"/>
+			<ExtendedTooltip name="ОднаПозицияОдинЗаказРасширеннаяПодсказка" id="104"/>
+		</CheckBoxField>
+		<InputField name="ДополнительныеРеквизиты" id="28">
+			<DataPath>Запись.ДополнительныеРеквизиты</DataPath>
+			<ContextMenu name="ДополнительныеРеквизитыКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ДополнительныеРеквизитыРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<UsualGroup name="КоэффициентыВыгрузки" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коэффициенты выгрузки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коэффициенты выгрузки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="КоэффициентыВыгрузкиРасширеннаяПодсказка" id="53"/>
+			<ChildItems>
+				<InputField name="КоэффициентОстатка" id="54">
+					<DataPath>Запись.КоэффициентОстатка</DataPath>
+					<ContextMenu name="КоэффициентОстаткаКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="КоэффициентОстаткаРасширеннаяПодсказка" id="56"/>
+				</InputField>
+				<InputField name="КоэффициентЦены" id="57">
+					<DataPath>Запись.КоэффициентЦены</DataPath>
+					<ContextMenu name="КоэффициентЦеныКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="КоэффициентЦеныРасширеннаяПодсказка" id="59"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="47">
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<CheckBoxField name="Выгружать" id="44">
+					<DataPath>Запись.Выгружать</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыгружатьКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ВыгружатьРасширеннаяПодсказка" id="46"/>
+				</CheckBoxField>
+				<CheckBoxField name="НеВыгружатьОстаток" id="38">
+					<DataPath>Запись.НеВыгружатьОстаток</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не выгружает, т.е. если на маркетплейсе установили значение вручную, то он не будет перезатирать</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеВыгружатьОстатокКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="НеВыгружатьОстатокРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">НеВыгружатьОстатокПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<CheckBoxField name="ВыгружатьНоль" id="49">
+					<DataPath>Запись.ВыгружатьОстатокНоль</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыгружатьНольКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ВыгружатьНольРасширеннаяПодсказка" id="51"/>
+				</CheckBoxField>
+				<CheckBoxField name="НеВыгружатьЦену" id="41">
+					<DataPath>Запись.НеВыгружатьЦену</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеВыгружатьЦенуКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="НеВыгружатьЦенуРасширеннаяПодсказка" id="43"/>
+				</CheckBoxField>
+				<InputField name="НеСнижаемыйОстаток" id="65">
+					<DataPath>Запись.НеСнижаемыйОстаток</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгружать ноль, если остаток будет меньше данного значения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>2</Width>
+					<ContextMenu name="НеСнижаемыйОстатокКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="НеСнижаемыйОстатокРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<InputField name="ПорогОстатка" id="82">
+					<DataPath>Запись.ПорогОстатка</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Порог остатка (только ММ, ВБ, ОЗ, ЯМ)</v8:content>
+						</v8:item>
+					</Title>
+					<Width>3</Width>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПорогОстаткаКонтекстноеМеню" id="83"/>
+					<ExtendedTooltip name="ПорогОстаткаРасширеннаяПодсказка" id="84"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="88">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="89"/>
+			<ChildItems>
+				<InputField name="ЛимитFBO" id="90">
+					<DataPath>Запись.ЛимитFBO</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЛимитFBOКонтекстноеМеню" id="91"/>
+					<ExtendedTooltip name="ЛимитFBOРасширеннаяПодсказка" id="92"/>
+				</InputField>
+				<InputField name="ОстатокПриоритетногоМагазина" id="105">
+					<DataPath>Запись.ОстатокПриоритетногоМагазина</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОстатокПриоритетногоМагазинаКонтекстноеМеню" id="106"/>
+					<ExtendedTooltip name="ОстатокПриоритетногоМагазинаРасширеннаяПодсказка" id="107"/>
+				</InputField>
+				<InputField name="Маржинальность" id="108">
+					<DataPath>Запись.Маржинальность</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МаржинальностьКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="МаржинальностьРасширеннаяПодсказка" id="110"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Индивидуальные настройки цен</v8:content>
+				</v8:item>
+			</Title>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="69"/>
+			<ChildItems>
+				<InputField name="ЦеныТипРасчета" id="70">
+					<DataPath>Запись.ЦеныТипРасчета</DataPath>
+					<ContextMenu name="ЦеныТипРасчетаКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ЦеныТипРасчетаРасширеннаяПодсказка" id="72"/>
+				</InputField>
+				<InputField name="ЗначениеТипаРасчета" id="73">
+					<DataPath>Запись.ЗначениеТипаРасчета</DataPath>
+					<ContextMenu name="ЗначениеТипаРасчетаКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ЗначениеТипаРасчетаРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<InputField name="Цена" id="76">
+					<DataPath>Запись.Цена</DataPath>
+					<ContextMenu name="ЦенаКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ЦенаРасширеннаяПодсказка" id="78"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Служебная</v8:content>
+				</v8:item>
+			</Title>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<InputField name="СлужебнаяИнформация" id="60">
+					<DataPath>Запись.СлужебнаяИнформация</DataPath>
+					<ContextMenu name="СлужебнаяИнформацияКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="СлужебнаяИнформацияРасширеннаяПодсказка" id="62"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="ПоказатьОписаниеРеквизитов" id="36">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПоказатьОписаниеРеквизитов</CommandName>
+			<ExtendedTooltip name="ПоказатьОписаниеРеквизитовРасширеннаяПодсказка" id="37"/>
+		</Button>
+		<UsualGroup name="ОписаниеРеквизитов" id="31">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание реквизитов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание реквизитов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ОписаниеРеквизитовРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<LabelDecoration name="Декорация2" id="99">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Порог остатка - это значение, которое мы устанавливаем для того, чтобы не выгружать полное количсетво, которое у нас на складе. Соответсвенно если например остаток на складах 103 штуки, а тут укажем 11, то будет выгружаться 11. Если остаток станет 10 или 9, то будет уже реальное значение выгружаться.
+НеСнижаемыйОстаток - это значение, которое устанавливаем, когда остаток реальный становится меньше установленного, то будет выгружаться 0. Пример установили 10, если остаток реальный 11, то выгружается 11, если остаток становится 9 реальный, то выгружается 0. </v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация2КонтекстноеМеню" id="100"/>
+					<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="101"/>
+				</LabelDecoration>
+				<LabelDecoration name="Декорация1" id="33">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;fontsize 12&gt;Обязательные реквизиты:&lt;/&gt;
+&lt;fontsize 10&gt;&lt;i&gt;&lt;u&gt;Для СберМегаМаркета:&lt;/&gt;&lt;/&gt;&lt;/&gt;
+1. "Уникальный код товара в 1С (OfferId, chrtId, id)" - поиск номенклатуры при создании заказа, выгрузка остатков и цен.
+&lt;fontsize 10&gt;&lt;i&gt;&lt;bgcolorstyle -1&gt;&lt;u&gt;Для Wildberries:&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
+1. "Артикул МП (nmId)" - выгрузка цен;
+2. "Штрихкод МП" - поиск номенклатуры при создании заказа, выгрузка остатков.
+
+&lt;fontsize 10&gt;&lt;i&gt;&lt;u&gt;Для ОЗОН:&lt;/&gt;&lt;/&gt;&lt;/&gt;
+1. SKU - нужен для обмена статусами заказов, при изменении статуса, мы это поле передаем в данных по заказу.
+2.  Offer_ID - выгрузка цен и остатков
+
+&lt;fontsize 10&gt;&lt;i&gt;&lt;u&gt;Для Авито:&lt;/&gt;&lt;/&gt;&lt;/&gt;
+1."Уникальный код товара в 1С (OfferId, chrtId, id)" - уникальный идентификатор объявления 
+&lt;fontsize 10&gt;&lt;i&gt;&lt;u&gt;Для VK:&lt;/&gt;&lt;/&gt;&lt;/&gt;
+&lt;fontsize 8&gt;1."Уникальный код товара в 1С (OfferId, chrtId, id)" - уникальный идентификатор объявления &lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="35"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.goods_Товары</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПоказатьОписаниеРеквизитов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать описание реквизитов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать описание реквизитов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьОписаниеРеквизитов</Action>
+		</Command>
+	</Commands>
+</Form>

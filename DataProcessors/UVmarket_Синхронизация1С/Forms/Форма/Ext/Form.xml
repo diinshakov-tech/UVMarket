@@ -1,0 +1,278 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ПериодОтбора" id="1">
+			<DataPath>ПериодОтбора</DataPath>
+			<ContextMenu name="ПериодОтбораКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПериодОтбораРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Организация" id="4">
+			<DataPath>Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="БазаПодключения" id="46">
+			<DataPath>БазаПодключения</DataPath>
+			<ContextMenu name="БазаПодключенияКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="БазаПодключенияРасширеннаяПодсказка" id="48"/>
+		</InputField>
+		<CheckBoxField name="Перезаписывать" id="10">
+			<DataPath>Перезаписывать</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПерезаписыватьКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПерезаписыватьРасширеннаяПодсказка" id="12"/>
+		</CheckBoxField>
+		<Button name="ПолучитьДокументы" id="13">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПолучитьДокументы</CommandName>
+			<ExtendedTooltip name="ПолучитьДокументыРасширеннаяПодсказка" id="14"/>
+		</Button>
+		<Table name="ТаблицаРезультатЗагрузки" id="15">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ТаблицаРезультатЗагрузки</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаРезультатЗагрузкиКонтекстноеМеню" id="16"/>
+			<AutoCommandBar name="ТаблицаРезультатЗагрузкиКоманднаяПанель" id="17"/>
+			<ExtendedTooltip name="ТаблицаРезультатЗагрузкиРасширеннаяПодсказка" id="18"/>
+			<SearchStringAddition name="ТаблицаРезультатЗагрузкиСтрокаПоиска" id="19">
+				<AdditionSource>
+					<Item>ТаблицаРезультатЗагрузки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатЗагрузкиСтрокаПоискаКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="ТаблицаРезультатЗагрузкиСтрокаПоискаРасширеннаяПодсказка" id="21"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаРезультатЗагрузкиСостояниеПросмотра" id="22">
+				<AdditionSource>
+					<Item>ТаблицаРезультатЗагрузки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатЗагрузкиСостояниеПросмотраКонтекстноеМеню" id="23"/>
+				<ExtendedTooltip name="ТаблицаРезультатЗагрузкиСостояниеПросмотраРасширеннаяПодсказка" id="24"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаРезультатЗагрузкиУправлениеПоиском" id="25">
+				<AdditionSource>
+					<Item>ТаблицаРезультатЗагрузки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатЗагрузкиУправлениеПоискомКонтекстноеМеню" id="26"/>
+				<ExtendedTooltip name="ТаблицаРезультатЗагрузкиУправлениеПоискомРасширеннаяПодсказка" id="27"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТаблицаРезультатЗагрузкиДокумент" id="28">
+					<DataPath>ТаблицаРезультатЗагрузки.Документ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиДокументКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиДокументРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<CheckBoxField name="ТаблицаРезультатЗагрузкиЗагруженНовый" id="31">
+					<DataPath>ТаблицаРезультатЗагрузки.ЗагруженНовый</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиЗагруженНовыйКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиЗагруженНовыйРасширеннаяПодсказка" id="33"/>
+				</CheckBoxField>
+				<CheckBoxField name="ТаблицаРезультатЗагрузкиЗагруженРанее" id="34">
+					<DataPath>ТаблицаРезультатЗагрузки.ЗагруженРанее</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиЗагруженРанееКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиЗагруженРанееРасширеннаяПодсказка" id="36"/>
+				</CheckBoxField>
+				<CheckBoxField name="ТаблицаРезультатЗагрузкиПерезаписан" id="37">
+					<DataPath>ТаблицаРезультатЗагрузки.Перезаписан</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиПерезаписанКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиПерезаписанРасширеннаяПодсказка" id="39"/>
+				</CheckBoxField>
+				<CheckBoxField name="ТаблицаРезультатЗагрузкиЕстьОшибки" id="40">
+					<DataPath>ТаблицаРезультатЗагрузки.ЕстьОшибки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиЕстьОшибкиКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиЕстьОшибкиРасширеннаяПодсказка" id="42"/>
+				</CheckBoxField>
+				<InputField name="ТаблицаРезультатЗагрузкиТекстОшибки" id="43">
+					<DataPath>ТаблицаРезультатЗагрузки.ТекстОшибки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаРезультатЗагрузкиТекстОшибкиКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ТаблицаРезультатЗагрузкиТекстОшибкиРасширеннаяПодсказка" id="45"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПериодОтбора" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период отбора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПериодОтбора</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Организация" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeId>2d20d600-0b83-4790-90f8-4faaeb5ec77b</v8:TypeId>
+			</Type>
+			<Save>
+				<Field>Организация</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Перезаписывать" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезаписывать</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>Перезаписывать</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТаблицаРезультатЗагрузки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица результат загрузки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Документ" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ЗагруженНовый" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загружен новый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗагруженРанее" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загружен ранее</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Перезаписан" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Перезаписан</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЕстьОшибки" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЕстьОшибки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТекстОшибки" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст ошибки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="БазаПодключения" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>База подключения</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+			<Save>
+				<Field>БазаПодключения</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПолучитьДокументы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить документы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьДокументы</Action>
+		</Command>
+	</Commands>
+</Form>

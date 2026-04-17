@@ -1,0 +1,715 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Enum uuid="10185a90-7f49-4350-8d9a-1c0379e8d597">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.goods_КлассификаторыМП" category="Ref">
+				<xr:TypeId>f8dafd32-3377-4c09-9551-b64bd1647ff5</xr:TypeId>
+				<xr:ValueId>1c9818d4-cfec-4365-94a2-e4b6bbfb9aba</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.goods_КлассификаторыМП" category="Manager">
+				<xr:TypeId>581b0b58-fd8b-4a6b-9c8f-4beae29d908e</xr:TypeId>
+				<xr:ValueId>15501fea-dda4-4946-908a-9682e51bb9ea</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.goods_КлассификаторыМП" category="List">
+				<xr:TypeId>a97bef15-b225-42b3-9b26-e4ed026738ae</xr:TypeId>
+				<xr:ValueId>5bb3ef45-708b-4868-9c0f-7e14a5a418c4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>goods_КлассификаторыМП</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Goods классификаторы МП</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="1cf90386-fceb-40a2-b157-5ffb50b3cd12">
+				<Properties>
+					<Name>КомиссияЗаТоварнуюКатегорию</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за товарную категорию</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e66e18f1-6c25-4c13-9831-e08583659366">
+				<Properties>
+					<Name>КоммисияЗаТранзакцию</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за транзакцию</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3a1b91b7-8e62-4a7d-b50b-8ea14f96f71c">
+				<Properties>
+					<Name>ТоварыПродавцов</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары продавцов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="977a3450-ab44-400d-8b3a-612840793ec3">
+				<Properties>
+					<Name>КоммисияЗаДоставку</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за доставку</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a68bc939-660c-4f5a-80e4-ed292042df27">
+				<Properties>
+					<Name>КоммисияЗаЛогистику</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за логистику</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ac375d99-8b96-46d3-afad-78ad46e119b9">
+				<Properties>
+					<Name>КоммисияЗаОтказПриКомплектации</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за отказ при комплектации</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="259d3828-e24d-475a-83cb-cb7638c8165b">
+				<Properties>
+					<Name>КоммисияЗаОтказПриПодтверждении</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за отказ при подтверждении</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="93fc19ef-683e-475e-bb8b-6c617bb24aed">
+				<Properties>
+					<Name>КомиссияЗаПереносДатыОтгрузки</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за перенос даты отгрузки</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0671091d-733e-433d-8e97-12c55476a983">
+				<Properties>
+					<Name>ВознаграждениеЗаПредоставлениеПоощрения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вознаграждение за предоставление поощрения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a6a07d29-3129-4fb2-909d-d3ebd23654ee">
+				<Properties>
+					<Name>ВознаграждениеОператораПЛ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вознаграждение оператора ПЛ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ee495de2-efd6-4166-ab14-32cd38f823c9">
+				<Properties>
+					<Name>КомиссияЗаОтсутствиеЭДО</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за отсутствие ЭДО</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="897b09be-dd64-4c92-a298-d110b136f6d2">
+				<Properties>
+					<Name>УслугиХраненияФФ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Услуги хранения ФФ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c0c022e3-30ce-4c4f-8c8e-5d19ad0ac5df">
+				<Properties>
+					<Name>УслугиСкладскойОбработкиФФ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Услуги складской обработки ФФ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="54f26beb-3cf0-4bf5-811d-fb4463fd0d70">
+				<Properties>
+					<Name>Неопределенно</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Неопределенно</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d618188e-c338-4f15-98b2-018018cb30a6">
+				<Properties>
+					<Name>ПлатнаяПриемкаМПНаСЦ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Платная приемка МП на СЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="23fe4c55-77e8-4172-b08c-e7c05b82ff94">
+				<Properties>
+					<Name>ВыявленныеРасхожденияВКарточкеТовараПослеПриемкиНаСкладе</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выявленные расхождения в карточке товара после приемки на складе</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="78d1feab-39e4-4e40-bae5-bf92e4835323">
+				<Properties>
+					<Name>ОплатаЗаПоставкуНаПриоритетныйСЦ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оплата за поставку на приоритетный СЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1fa7c4db-6fb6-4535-84fc-04787dea9119">
+				<Properties>
+					<Name>ПлатноеХранениеВозвратовНаПВЗБолее3Дней</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Платное хранение возвратов на ПВЗ более 3 дней</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="78e36b15-2ba3-4a9b-ab6d-1cf64d53a565">
+				<Properties>
+					<Name>ШтрафМПНевыполненныйЗаказОтменаКлиентомПослеНедовоза</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штраф МП. Невыполненный заказ (отмена клиентом после недовоза)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a19cf538-8d80-433b-8ea3-db9ab9c80cd5">
+				<Properties>
+					<Name>ШтрафМПНевыполненныйЗаказОтменаПродавцом</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штраф МП Невыполненный заказ отмена продавцом</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ac0fd5f5-0ce2-4e0d-83cb-fde461872f4f">
+				<Properties>
+					<Name>ШтрафМПНевыполненныйЗаказОтправкаТовараОтличногоОтЗаявленного</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штраф МП. Невыполненный заказ (отправка товара отличного от заявленного)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7d2a4eec-05a0-44e2-84ca-37a77480408e">
+				<Properties>
+					<Name>Продажа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Продажа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="74bc8fb3-5e39-4cfc-b70d-e4edfaef1a07">
+				<Properties>
+					<Name>Логистика</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Логистика</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6fb5b231-04c8-426d-90d4-b3db5c0fa3c2">
+				<Properties>
+					<Name>Возврат</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возврат</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3db77bdf-7372-4147-b798-3791ae7df517">
+				<Properties>
+					<Name>Доплаты</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доплаты</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3ae0eb6f-b872-4e73-89e2-d3f24ddac863">
+				<Properties>
+					<Name>КорректнаяПродажа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Корректная продажа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="33cd30b3-a2ff-4226-a0ca-694876d0c6ad">
+				<Properties>
+					<Name>ЛогистикаСторно</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Логистика сторно</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a3d7e8a4-a301-4ea7-a438-c63e421a4643">
+				<Properties>
+					<Name>ОплатаБрака</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оплата брака</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8d759ed4-e6fa-481e-8282-c1b3205577ca">
+				<Properties>
+					<Name>СторноПродаж</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сторно продаж</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7e0c785d-bac2-4821-a257-0a8a1488c37c">
+				<Properties>
+					<Name>Штрафы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Штрафы</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a2802490-1b66-4543-a8ac-9f5f5d6ae9b4">
+				<Properties>
+					<Name>КомиссияЗаДоставкуНаЛот</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за доставку на лот</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d1b6611f-9523-431c-9a00-49f2e5a463b9">
+				<Properties>
+					<Name>КомиссияЗаРегиональнуюДоставку</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за региональную доставку</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e43986a7-ccb3-474c-9625-dd835dcb43cd">
+				<Properties>
+					<Name>КомиссияЗаДоставкуВозврата</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за доставку возврата</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ccf93496-5d95-49f4-89d5-bd7b1c180df4">
+				<Properties>
+					<Name>КомиссияЗаЛогистикуВозврата</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за логистику возврата</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cb581fef-8042-43d8-a417-4cd01380d3ff">
+				<Properties>
+					<Name>КомиссияЗаДоставкуДоПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за доставку до покупателя</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0eb20c97-8365-4163-9ac6-20ae2feb8616">
+				<Properties>
+					<Name>КомиссияЗаЛогистику</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за логистику</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7d2deaba-5435-4cbd-8ffe-2043f6b82343">
+				<Properties>
+					<Name>КомиссияЗаОбработкуВозврата</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за обработку возврата</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4319d049-8efd-4395-b19b-8c736b239128">
+				<Properties>
+					<Name>КомиссияЗаОтменуПослеПодтверждения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за отмену после подтверждения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="10c0efd8-7a63-406d-9cd5-4c77d53d46ef">
+				<Properties>
+					<Name>КомиссияЗаПереносДатыОтгрузкиНеПовлекшийОтменуЗаказа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за перенос даты отгрузки не повлекший отмену заказа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fe8840ef-b3cb-4340-a04c-741989cb7d07">
+				<Properties>
+					<Name>КомиссияЗаПриездКурьера</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за приезд курьера</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bc3389fa-6fea-4f8c-8bc8-6ed1b1b1637c">
+				<Properties>
+					<Name>ОплатаПотерянногоТовара</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оплата потерянного товара</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6601c0c8-e754-4ce1-a78b-3a7de720ef21">
+				<Properties>
+					<Name>ВозмещениеИздержекПоПеревозке</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возмещение издержек по перевозке</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="375b4d70-54ee-4245-9520-1df5d8e3b26b">
+				<Properties>
+					<Name>АвансоваяОплатаЗаТоварБезДвижения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Авансовая оплата за товар без движения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a32677b1-8dc1-474d-a879-14588d211e59">
+				<Properties>
+					<Name>ЧастичнаяКомпенсацияБрака</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Частичная компенсация брака</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="915b4428-c597-4006-8121-dee1a3fed428">
+				<Properties>
+					<Name>ОплатаЭквайринга</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оплата эквайринга</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6d04709f-fda5-49c9-b40a-e37ba7a2dcc9">
+				<Properties>
+					<Name>ДоставкаИОбработкаВозвратаОтменыНевыкупа</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка и обработка возврата отмены невыкупа</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="209bb84d-bed0-4a57-a597-5f1e4bd74399">
+				<Properties>
+					<Name>ДоставкаПокупателю</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка покупателю</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a9f7f218-d613-429f-a045-4cf9019b29fa">
+				<Properties>
+					<Name>УслугиПродвиженияТоваров</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Услуги продвижения товаров</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="23c83f31-324d-4dbe-9b04-7428401b0821">
+				<Properties>
+					<Name>ДоставкаПокупателюОтменаНачисления</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка покупателю отмена начисления</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2efb39d8-41ff-4679-b191-5e77888a927f">
+				<Properties>
+					<Name>КомиссияЗаСортировкуОтправлений</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комиссия за сортировку отправлений</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3ad90518-8b12-4207-bef2-903e7fe52e82">
+				<Properties>
+					<Name>ДобровольнаяКомпенсацияПриВозврате</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Добровольная компенсация при возврате</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="956f802f-026f-4f5f-b9b9-d6135071e849">
+				<Properties>
+					<Name>КомпенсацияУщерба</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Компенсация ущерба</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="91464482-91ff-4960-bbe8-8a3c8705413f">
+				<Properties>
+					<Name>Хранение</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Хранение</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ee02dcbe-e50a-4eed-b9f3-836c1de2b015">
+				<Properties>
+					<Name>Удержание</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удержание</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d7ee558f-d7bc-4ab5-aa39-cb2a8d0e0bd2">
+				<Properties>
+					<Name>КоррекцияЛогистики</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Коррекция логистики</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="576897bb-f3d1-4c8f-8ac3-5a9c73d5d86d">
+				<Properties>
+					<Name>КоррекцияПродаж</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Коррекция продаж</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
